@@ -11142,5 +11142,45 @@
   "imagem": "https://live.staticflickr.com/4142/4931990114_c929552886_b.jpg",
   "credito": "Foto: Martin Cathrae / CC BY-SA 2.0",
   "credito_link": "https://www.flickr.com/photos/34067077@N00/4931990114"
+ },
+ "https://www.cbf.com.br/futebol-brasileiro/noticias/competicoes-copa-brasil-sub20/a/cbf-divulga-tabela-final-da-copa-do-brasil-sub-20": {
+  "recusado": true,
+  "criado": "2026-11-28T15:44:38.964286+00:00"
+ },
+ "https://www.estadao.com.br/esportes/futebol/manchester-united-x-brentford-na-premier-league-onde-assistir-ao-vivo-horario-e-escalacao/": {
+  "recusado": true,
+  "criado": "2026-11-28T15:44:38.964286+00:00"
+ },
+ "https://www1.folha.uol.com.br/ilustrada/2026/11/morre-ciro-fernandes-artista-plastico-e-ilustrador-aos-84-anos.shtml": {
+  "recusado": true,
+  "criado": "2026-11-28T15:44:38.964286+00:00"
+ },
+ "https://www.band.com.br/esportes/futebol/futebol-internacional/campeonato-saudita/cristiano-ronaldo-joga-hoje-veja-a-escalacao-do-al-nassr": {
+  "publicar": true,
+  "titulo": "Cristiano Ronaldo é titular do Al Nassr contra o Al Hazem neste sábado",
+  "linha_fina": "Jogo vale pela 13ª rodada do Campeonato Saudita, às 9h15 (horário de Brasília), fora de casa",
+  "paragrafos": [
+   "Neste sábado (28), a partir das 9h15 no horário de Brasília, Cristiano Ronaldo começa jogando pelo Al Nassr contra o Al Hazem, em partida da 13ª rodada do Campeonato Saudita. A equipe atua longe de casa e precisa de uma vitória para seguir na briga pela ponta da tabela.",
+   "Ange Postecoglou, técnico do time, também colocou os brasileiros Bento e Ângelo entre os titulares. No setor ofensivo, João Félix e Abdullah Al Hamdan formam a linha de frente ao lado do camisa 7.",
+   "A partida será transmitida ao vivo pela BandSports, pela Xsports e pelo Canal GOAT, sempre a partir das 9h15 do horário de Brasília."
+  ],
+  "tags": [
+   "Cristiano Ronaldo",
+   "Al Nassr",
+   "Campeonato Saudita"
+  ],
+  "pessoa": "Cristiano Ronaldo",
+  "busca_imagem": "soccer stadium match",
+  "criado": "2026-11-28T15:44:38.964286+00:00",
+  "slug": "cristiano-ronaldo-e-titular-do-al-nassr-contra-o-al-hazem-neste-sabado-f88c29",
+  "fonte": "Band",
+  "link": "https://www.band.com.br/esportes/futebol/futebol-internacional/campeonato-saudita/cristiano-ronaldo-joga-hoje-veja-a-escalacao-do-al-nassr",
+  "categoria": "em-alta",
+  "data": "2026-11-28T11:20:00+00:00",
+  "titulo_original": "Cristiano Ronaldo joga hoje? Veja a escalação do Al Nassr",
+  "post": null,
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/1280px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": ""
  }
 }
