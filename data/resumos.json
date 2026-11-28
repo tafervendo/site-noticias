@@ -11338,5 +11338,43 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/25/Retrato_oficial_Presidente_Milei.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: Gobierno de Argentina / CC BY 4.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Retrato_oficial_Presidente_Milei.png"
+ },
+ "https://www.estadao.com.br/pulsa/corpo-em-movimento/do-ironman-ao-turismo-nubank-ultravioleta-acompanha-a-jornada-dos-atletas/": {
+  "publicar": true,
+  "titulo": "Ironman Brasil fecha temporada em Aracaju e une esporte e turismo",
+  "linha_fina": "Parceria do Nubank Ultravioleta com a prova inclui benefícios para atletas e famílias que querem aproveitar a viagem",
+  "paragrafos": [
+   "O Nubank Ultravioleta, parceiro do Ironman, destaca como a participação em provas esportivas pode virar uma viagem completa, com passagens, hospedagem e tempo para conhecer novos lugares. O foco é Aracaju, onde a etapa final do circuito nacional do Ironman Brasil encerra a temporada.",
+   "A capital sergipana, conhecida pela qualidade de vida e pela estrutura de ciclovias, reúne condições que atraem atletas focados em desempenho e também visitantes que querem estender a estadia. O percurso tem natação na foz do Rio Vaza-Barris, em águas calmas e mornas, pedal praticamente plano com ventos costeiros e uma meia-maratona pela Praia de Atalaia, onde a família pode acompanhar a chegada.",
+   "Segundo a matéria, a viagem exige planejamento de custos como inscrição, transporte, equipamentos e hospedagem, inclusive para acompanhantes. O banco apresenta dois modos de benefícios no cartão Black, um com pontos e cashback e outro com milhas da LATAM, além de condições em hotéis e voos pelo Nu Viagens.",
+   "A conta também oferece atendimento 24 horas, conta para administrar mais de 40 moedas sem spread nas conversões e acesso ao Nubank Ultravioleta Lounge em Guarulhos. Para a marca, a ideia é que o cliente tenha mais tempo para aproveitar a experiência, inclusive depois da linha de chegada."
+  ],
+  "tags": [
+   "Ironman Brasil",
+   "Aracaju",
+   "Nubank Ultravioleta",
+   "triatlo"
+  ],
+  "pessoa": "",
+  "busca_imagem": "triathlon swimmers beach",
+  "criado": "2026-11-28T19:51:12.613455+00:00",
+  "slug": "ironman-brasil-fecha-temporada-em-aracaju-e-une-esporte-e-turismo-d7bc15",
+  "fonte": "Estadão",
+  "link": "https://www.estadao.com.br/pulsa/corpo-em-movimento/do-ironman-ao-turismo-nubank-ultravioleta-acompanha-a-jornada-dos-atletas/",
+  "categoria": "em-alta",
+  "data": "2026-11-28T19:30:00+00:00",
+  "titulo_original": "Do Ironman ao turismo, Nubank Ultravioleta acompanha a jornada dos atletas",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/3933/15249774668_8791e04e19_b.jpg",
+  "credito": "Foto: ph_micchei / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/21507974@N07/15249774668"
+ },
+ "https://www.uol.com.br/esporte/colunas/pvc/2026/11/28/palmeiras-mantem-duvida-andreas-x-evangelista-e-deve-se-impor-com-pressao.htm": {
+  "recusado": true,
+  "criado": "2026-11-28T19:51:12.613455+00:00"
+ },
+ "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17565024/carlos-miguel-revela-promessa-caso-palmeiras-seja-campeao-libertadores-admite-2025-engasgado": {
+  "recusado": true,
+  "criado": "2026-11-28T19:51:12.613455+00:00"
  }
 }
