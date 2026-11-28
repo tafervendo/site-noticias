@@ -11228,5 +11228,43 @@
  "https://projectn.com.br/guitarra-de-stage-tour-sera-vendida-no-brasil/": {
   "recusado": true,
   "criado": "2026-11-28T16:46:01.908301+00:00"
+ },
+ "https://www.band.com.br/esportes/futebol/futebol-internacional/campeonato-saudita/al-ahli-x-al-taawoun-assista-ao-vivo-e-com-imagens-jogo-da-liga-saudita": {
+  "recusado": true,
+  "criado": "2026-11-28T17:42:39.687104+00:00"
+ },
+ "https://www.estadao.com.br/tecmundo/voxel/gta-6-esta-proximo-de-rodar-no-pc-de-forma-ilegal-apontam-grupos-com-port-de-ia/": {
+  "publicar": true,
+  "titulo": "GTA 6: grupos de modders avançam em versões não oficiais para PC",
+  "linha_fina": "Projeto CGBJ chegou a 91,5% de conclusão, segundo o PortWatchVI, mas ainda enfrenta obstáculos técnicos e legais",
+  "paragrafos": [
+   "Grupos de modders seguem trabalhando para fazer o GTA 6 rodar no PC de forma não oficial, depois que o vazador CyberLeek divulgou o executável da versão de Xbox nas redes sociais. Segundo o site PortWatchVI, que acompanha 39 iniciativas, o projeto mais avançado, o CGBJ, atingiu 91,5% de conclusão no sistema de pontuação da plataforma.",
+   "O CGBJ teria média de 25 FPS na jogabilidade e 30 FPS nas cenas de corte, com cerca de 80% da história jogável. Os 91,5% refletem apenas esse grupo, não uma média de todos os projetos. Alguns usuários especulam que o jogo possa rodar em dias, mas o projeto ainda precisa de otimizações para ser considerado estável.",
+   "Outra iniciativa, o Belobug, desenvolvida com ajuda de ferramentas de inteligência artificial, já exibe mundo aberto, texturas, veículos e pedestres em um PC com Windows, mas com apenas 5 a 7 FPS nos testes. Ele usa a arquitetura compartilhada entre Xbox Series X/S e computadores e exige que o usuário forneça sua própria cópia do jogo.",
+   "Enquanto isso, a Rockstar já parece agir contra os projetos. O servidor do Projeto Leonida no Discord e a página no GitHub foram desativados, e o criador NotRexed anunciou que estava encerrando o desenvolvimento, dizendo que acontecimentos fora de seu controle o levaram a se afastar."
+  ],
+  "tags": [
+   "GTA 6",
+   "GTA 6 PC",
+   "modders",
+   "Rockstar Games"
+  ],
+  "pessoa": "",
+  "busca_imagem": "video game controller",
+  "criado": "2026-11-28T17:42:39.687104+00:00",
+  "slug": "gta-6-grupos-de-modders-avancam-em-versoes-nao-oficiais-para-pc-953b89",
+  "fonte": "Estadão",
+  "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-esta-proximo-de-rodar-no-pc-de-forma-ilegal-apontam-grupos-com-port-de-ia/",
+  "categoria": "em-alta",
+  "data": "2026-11-28T16:50:00+00:00",
+  "titulo_original": "GTA 6 está próximo de rodar no PC de forma ilegal, apontam grupos com port de IA",
+  "post": null,
+  "imagem": "https://pd.w.org/2024/02/15065be0e76c75b72.18792365-2048x1361.jpg",
+  "credito": "Foto: Nilo Velez / domínio público",
+  "credito_link": "https://wordpress.org/photos/photo/15065be0e7/"
+ },
+ "https://www.campograndenews.com.br/esportes/brasileirao-tem-luta-pela-permanencia-na-elite-e-decisao-de-acesso-na-serie-b": {
+  "recusado": true,
+  "criado": "2026-11-28T17:42:39.687104+00:00"
  }
 }
