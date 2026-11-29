@@ -12343,5 +12343,51 @@
   "imagem": "https://live.staticflickr.com/2076/2487740918_0a39e271e2_b.jpg",
   "credito": "Foto: Lawrie Cate / CC BY 2.0",
   "credito_link": "https://www.flickr.com/photos/24298372@N04/2487740918"
+ },
+ "https://www.otempo.com.br/sports/basquete/nba/2026/11/29/nba-tem-dez-jogos-no-domingo-com-celtics-x-spurs-e-clippers-x-warriors-onde-assistir-a-todos": {
+  "recusado": true,
+  "criado": "2026-11-29T20:26:30.131459+00:00"
+ },
+ "https://f5.folha.uol.com.br/cinema-e-series/2026/11/theo-james-diz-como-tem-sido-gravar-a-serie-magnatas-do-crime-com-bruna-marquezine.shtml": {
+  "recusado": true,
+  "criado": "2026-11-29T20:26:30.131459+00:00"
+ },
+ "https://www.infomoney.com.br/mercados/russia-afirma-ter-atacado-fabrica-de-cigarros-da-philip-morris-em-kharkiv/": {
+  "publicar": true,
+  "titulo": "Rússia diz ter atacado fábrica da Philip Morris em Kharkiv, na Ucrânia",
+  "linha_fina": "Ministério russo afirma que a unidade produzia munição; ataque com mísseis deixou 11 feridos, incluindo duas crianças",
+  "paragrafos": [
+   "Neste domingo, o governo russo, por meio de seu Ministério da Defesa, declarou que forças do país atingiram a unidade industrial da Philip Morris na cidade de Kharkiv, localizada no nordeste ucraniano. Segundo a pasta, o local vinha sendo usado na fabricação de armamento destinado às forças de Kiev. A informação foi divulgada em publicação no Telegram.",
+   "Autoridades regionais ucranianas relataram, também pelo Telegram, que um míssil atingiu uma área residencial de Kharkiv e deixou 11 pessoas feridas, entre elas duas crianças. Uma agência dos Correios, lojas e veículos foram danificados no episódio.",
+   "Ainda na mesma cidade, o prefeito Ihor Terekhov contou que um drone russo bateu em um centro médico de outro bairro. O impacto estourou janelas, mas não houve vítimas.",
+   "Já na região de Vinnytsia, no sudoeste da Ucrânia, o governador local disse que um bombardeio russo causou um incêndio e matou duas pessoas."
+  ],
+  "tags": [
+   "guerra Rússia Ucrânia",
+   "Kharkiv",
+   "Philip Morris",
+   "ataques na Ucrânia"
+  ],
+  "pessoa": "",
+  "busca_imagem": "factory smoke industrial",
+  "criado": "2026-11-29T20:26:30.131459+00:00",
+  "slug": "russia-diz-ter-atacado-fabrica-da-philip-morris-em-kharkiv-na-ucrania-3edd85",
+  "fonte": "InfoMoney",
+  "link": "https://www.infomoney.com.br/mercados/russia-afirma-ter-atacado-fabrica-de-cigarros-da-philip-morris-em-kharkiv/",
+  "categoria": "em-alta",
+  "data": "2026-11-29T19:50:00+00:00",
+  "titulo_original": "Rússia afirma ter atacado fábrica de cigarros da Philip Morris em Kharkiv",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/8518/8454448955_699f4ca29f_b.jpg",
+  "credito": "Foto: marfis75 / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/45409431@N00/8454448955"
+ },
+ "https://www.uol.com.br/splash/noticias/2026/11/29/filha-de-sabrina-sato-celebra-8-anos-com-festa-de-cachorros-em-2-dias.ghtm": {
+  "recusado": true,
+  "criado": "2026-11-29T20:26:30.131459+00:00"
+ },
+ "https://www.cartacapital.com.br/esporte/paulinho-se-manifesta-sobre-situacao-de-gabigol-no-cruzeiro-para-2027/": {
+  "recusado": true,
+  "criado": "2026-11-29T20:26:30.131459+00:00"
  }
 }
