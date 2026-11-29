@@ -12063,5 +12063,46 @@
  "https://tmc.com.br/entretenimento/camila-queiroz-trinta-e-tantos-disney-plus-2027/": {
   "recusado": true,
   "criado": "2026-11-29T12:57:03.845068+00:00"
+ },
+ "https://www1.folha.uol.com.br/mundo/2026/11/espionagem-sul-coreana-monitora-possivel-encontro-de-kim-jong-un-com-xi-jinping-na-china.shtml": {
+  "recusado": true,
+  "criado": "2026-11-29T14:03:22.854565+00:00"
+ },
+ "https://www.itatiaia.com.br/auto/avanco-das-marcas-chinesas-forca-stellantis-a-suspender-producao-de-citroen-e-peugeot/": {
+  "publicar": true,
+  "titulo": "Stellantis suspende produção em três fábricas francesas",
+  "linha_fina": "Paradas em Mulhouse, Rennes e Sochaux até janeiro de 2027 seguem a queda de vendas na Europa e a pressão de marcas chinesas",
+  "paragrafos": [
+   "O grupo Stellantis decidiu interromper por um período a produção em três unidades da França: Mulhouse, Rennes e Sochaux. As paradas estão marcadas para dezembro e janeiro de 2027, e atingem linhas que montam carros das marcas Citroën e Peugeot. A companhia aponta a desaceleração do mercado europeu e o avanço de concorrentes chineses como motivos.",
+   "Em Sochaux, onde saem os SUVs Peugeot 3008 e 5008, haverá paralisações em alguns dias de dezembro e a fábrica ficará fechada a partir de 18 de dezembro, com volta prevista para 11 de janeiro. Em Rennes, que produz o Citroën C5 Aircross, a parada vai de 18 de dezembro a 5 de janeiro. Já em Mulhouse, responsável pelos Peugeot 308 e 408, as linhas param em dias específicos de dezembro e depois durante o recesso, com retorno em 12 de janeiro.",
+   "Também em Sochaux, o turno da noite será encerrado em janeiro de 2027. Essa equipe foi criada em novembro de 2024 para atender à procura inicial dos novos 3008 e 5008. Com a mudança, cerca de 500 contratos temporários não serão renovados, de um total de aproximadamente 1.100 trabalhadores temporários na unidade, segundo a imprensa francesa. Os sindicatos das fábricas de Mulhouse e Rennes temem cortes semelhantes nas suas equipes.",
+   "Os números ajudam a explicar a decisão. Em outubro de 2026, os emplacamentos do grupo na Europa caíram 8%, para 144.786 veículos, de acordo com a associação de fabricantes ACEA, e a participação de mercado recuou 1,6 ponto percentual, para 12,8%. Segundo a imprensa francesa, as fábricas europeias operam com cerca de 60% de sua capacidade, e modelos como o Citroën Berlingo elétrico e o Peugeot 308 têm vendas abaixo do esperado."
+  ],
+  "tags": [
+   "Stellantis",
+   "Citroën e Peugeot",
+   "marcas chinesas"
+  ],
+  "pessoa": "",
+  "busca_imagem": "car factory assembly line",
+  "criado": "2026-11-29T14:03:22.854565+00:00",
+  "slug": "stellantis-suspende-producao-em-tres-fabricas-francesas-00b7a5",
+  "fonte": "Rádio Itatiaia",
+  "link": "https://www.itatiaia.com.br/auto/avanco-das-marcas-chinesas-forca-stellantis-a-suspender-producao-de-citroen-e-peugeot/",
+  "categoria": "em-alta",
+  "data": "2026-11-29T13:40:00+00:00",
+  "titulo_original": "Avanço das marcas chinesas força Stellantis a suspender produção de Citroën e Peugeot",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/65535/52280804053_d7627dc1c8_b.jpg",
+  "credito": "Foto: Joetography LLC / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/59398780@N00/52280804053"
+ },
+ "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-11/zanin-marca-julgamento-de-acao-que-pede-segundo-turno-de-pleito-no-rio": {
+  "recusado": true,
+  "criado": "2026-11-29T14:03:22.854565+00:00"
+ },
+ "https://www1.folha.uol.com.br/cotidiano/2026/11/linha-3-vermelha-do-metro-de-sp-abrira-as-10h-no-domingo-29-devido-ao-enade.shtml": {
+  "recusado": true,
+  "criado": "2026-11-29T14:03:22.854565+00:00"
  }
 }
