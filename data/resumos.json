@@ -11803,5 +11803,60 @@
  "https://veja.abril.com.br/esporte/jogos-de-hoje-sabado-28-de-novembro-onde-assistir-futebol-ao-vivo-e-horarios/": {
   "recusado": true,
   "criado": "2026-11-29T07:49:18.043356+00:00"
+ },
+ "https://conjur.com.br/2026-nov-22/nelio-machado-e-a-coragem-de-defender/": {
+  "recusado": true,
+  "criado": "2026-11-29T08:49:49.960772+00:00"
+ },
+ "https://www.tjac.jus.br/2026/11/tjac-participa-do-xv-encontro-do-colegio-nacional-de-ouvidores-judiciais-na-paraiba/": {
+  "recusado": true,
+  "criado": "2026-11-29T08:49:49.960772+00:00"
+ },
+ "https://jovempan.com.br/noticias/saiba-como-fazer-figurinha-com-audio-no-whatsapp/": {
+  "recusado": true,
+  "criado": "2026-11-29T08:49:49.960772+00:00"
+ },
+ "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/28/flamengo-tem-desfalques-para-jogo-contra-o-coritiba.ghtm": {
+  "recusado": true,
+  "criado": "2026-11-29T08:49:49.960772+00:00"
+ },
+ "https://www.uol.com.br/esporte/colunas/julio-gomes/2026/11/25/copa-de-2030-nasceu-torta-e-ganancia-da-fifa-pode-gerar-final-fora-de-lugar.htm": {
+  "recusado": true,
+  "criado": "2026-11-29T08:49:49.960772+00:00"
+ },
+ "https://www.espn.com.br/futebol/libertadores/artigo/_/id/17569822/cas-nao-julgara-caso-rojo-antes-final-libertadores-zagueiro-liberado-palmeiras-x-estudiantes": {
+  "recusado": true,
+  "criado": "2026-11-29T08:49:49.960772+00:00"
+ },
+ "https://www.estadao.com.br/internacional/terremoto-de-magnitude-5-atinge-a-california-cidade-descarta-ameaca-de-tsunami/": {
+  "publicar": true,
+  "titulo": "Terremoto de magnitude 5 sacode a Califórnia, e cidade descarta risco de tsunami",
+  "linha_fina": "Tremor preliminar foi sentido perto de Los Angeles no sábado; não há registro imediato de vítimas",
+  "paragrafos": [
+   "Um abalo de magnitude preliminar 5 atingiu a região de Manhattan Beach, no sul da Califórnia, na manhã de sábado (28). Segundo o Serviço Geológico dos EUA, o tremor não deixou vítimas nem estragos graves até o momento.",
+   "O epicentro ficou a cerca de 12 quilômetros de profundidade, a oeste de Hermosa Beach. Um tremor secundário de magnitude 4,5 foi registrado pouco depois, às 11h41. Para o Los Angeles Times, foi o maior abalo a atingir a região metropolitana de Los Angeles em 12 anos.",
+   "A agitação foi considerada moderada em áreas próximas ao epicentro, como Manhattan Beach, El Segundo, a zona do aeroporto e partes do sul de Santa Mônica. Os bombeiros da cidade verificaram a infraestrutura, sem encontrar danos estruturais.",
+   "Em El Segundo, uma nuvem de fumaça foi vista saindo de uma refinaria da Chevron. A empresa afirmou que o caso não oferece risco à comunidade e que os sistemas automáticos foram acionados. Clientes e funcionários de um centro comercial vizinho foram retirados e aguardaram no estacionamento.",
+   "As autoridades de Manhattan Beach pediram que os moradores estejam preparados para possíveis tremores secundários nos próximos minutos, horas ou dias. A prefeitura informou que não há ameaça de tsunami no momento."
+  ],
+  "tags": [
+   "terremoto Califórnia",
+   "Los Angeles",
+   "tsunami",
+   "Serviço Geológico dos EUA"
+  ],
+  "pessoa": "",
+  "busca_imagem": "earthquake seismograph monitor",
+  "criado": "2026-11-29T08:49:49.960772+00:00",
+  "slug": "terremoto-de-magnitude-5-sacode-a-california-e-cidade-descarta-risco-d-4fdc61",
+  "fonte": "Estadão",
+  "link": "https://www.estadao.com.br/internacional/terremoto-de-magnitude-5-atinge-a-california-cidade-descarta-ameaca-de-tsunami/",
+  "categoria": "em-alta",
+  "data": "2026-11-28T19:10:00+00:00",
+  "titulo_original": "Terremoto de magnitude 5 atinge a Califórnia; cidade descarta ameaça de tsunami",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/5092/5572602638_d705ff1ece_b.jpg",
+  "credito": "Foto: CIRonline / CC BY 2.0",
+  "credito_link": ""
  }
 }
