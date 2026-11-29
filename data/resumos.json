@@ -12504,5 +12504,52 @@
   "imagem": "https://live.staticflickr.com/65535/52502141346_9cb9dc0941_b.jpg",
   "credito": "Foto: NavyMedicine / domínio público",
   "credito_link": "https://www.flickr.com/photos/61270229@N05/52502141346"
+ },
+ "https://blog.grancursosonline.com.br/gabarito-extraoficial-seduc-pa-2026/": {
+  "recusado": true,
+  "criado": "2026-11-29T23:20:14.071622+00:00"
+ },
+ "https://blog.grancursosonline.com.br/gabarito-enam-2026-2-extraoficial/": {
+  "recusado": true,
+  "criado": "2026-11-29T23:20:14.071622+00:00"
+ },
+ "https://gauchazh.clicrbs.com.br/video/a-reuniao-de-eduardo-baptista-vai-funcionar-para-o-inter-vamo-colorado-cmwzr9tsi0017019tmpuux8lp.html": {
+  "recusado": true,
+  "criado": "2026-11-29T23:20:14.071622+00:00"
+ },
+ "https://www.cnnbrasil.com.br/internacional/ira-usou-tecnologia-starlink-em-ataques-contra-forcas-dos-eua-diz-jornal/": {
+  "publicar": true,
+  "titulo": "Irã teria usado Starlink em ataques a tropas dos EUA, aponta Washington Post",
+  "linha_fina": "Segundo o jornal, Elon Musk ficou irritado com dois acessos não autorizados ligados a ações contra militares americanos",
+  "paragrafos": [
+   "Segundo o Washington Post, que ouviu fontes, o Irã teria recorrido à rede de satélites da SpaceX para atacar militares americanos. A informação foi publicada no sábado (29), depois que EUA e Israel lançaram ofensivas contra Teerã.",
+   "De acordo com duas pessoas que acompanham as discussões internas da empresa, Elon Musk reagiu com forte irritação ao saber de dois usos não autorizados do sistema. Para a equipe dele, esses acessos estariam ligados a ações iranianas contra forças americanas.",
+   "O jornal também relata que os militares dos EUA empregaram drones em missões sem retorno, usando a versão militar do serviço, chamada Starshield, com um plano mais barato, voltado a operações em terra.",
+   "A SpaceX e o governo iraniano não responderam de imediato aos pedidos de comentário. O Departamento de Defesa disse, à Reuters, não ter conhecimento de relatório enviado ao gabinete de Pete Hegseth sobre o assunto. Segundo o Washington Post, esse documento confidencial descreveria o uso da Starlink por militares iranianos.",
+   "O caso se soma às críticas sobre o uso da tecnologia em zonas de conflito. A Starlink não tem licença para funcionar no Irã, embora Musk já tenha afirmado que o serviço está ativo no país. Segundo o Wall Street Journal, o governo americano enviou clandestinamente milhares de terminais ao Irã após protestos em janeiro, período em que as autoridades iranianas restringiram a internet."
+  ],
+  "tags": [
+   "Starlink",
+   "Irã",
+   "Elon Musk",
+   "SpaceX"
+  ],
+  "pessoa": "Elon Musk",
+  "busca_imagem": "satellite dish antenna",
+  "criado": "2026-11-29T23:20:14.071622+00:00",
+  "slug": "ira-teria-usado-starlink-em-ataques-a-tropas-dos-eua-aponta-washington-0fe63c",
+  "fonte": "CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/internacional/ira-usou-tecnologia-starlink-em-ataques-contra-forcas-dos-eua-diz-jornal/",
+  "categoria": "em-alta",
+  "data": "2026-11-29T22:50:00+00:00",
+  "titulo_original": "Irã usou tecnologia Starlink em ataques contra forças dos EUA, diz jornal",
+  "post": {
+   "tipo": "youtube",
+   "id": "HaJwzjZJgrI",
+   "url": "https://www.youtube.com/watch?v=HaJwzjZJgrI"
+  },
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg/1280px-Elon_Musk_-_54820081119_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Gage Skidmore / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(cropped).jpg"
  }
 }
