@@ -9328,6 +9328,15 @@
   "nome": "Luciano Huck",
   "itens": [
    {
+    "titulo": "Luciano Huck 'corta' Carlinhos de Jesus ao vivo na 'Dança dos Famosos': 'Bem consciente'",
+    "link": "https://www.terra.com.br/diversao/tv/luciano-huck-corta-carlinhos-de-jesus-ao-vivo-na-danca-dos-famosos-bem-consciente,7ed8929043afd26566b1908688b2b0a8vvdls85y.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-11-30T02:05:02+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luciano_Huck_in_April_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Romério Cunha / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Luciano Huck comete gafe com Iza ao vivo no 'Domingão' e a cantora reage: 'Beijo, Rafa Kalimann'",
     "link": "https://www.terra.com.br/diversao/tv/luciano-huck-comete-gafe-com-iza-ao-vivo-no-domingao-e-a-cantora-reage-beijo-rafa-kalimann,ef790431180fc08f5faf41446a306adcjisjupos.html",
     "fonte": "Terra",
@@ -17158,6 +17167,15 @@
   "nome": "Carlinhos de Jesus",
   "itens": [
    {
+    "titulo": "Luciano Huck 'corta' Carlinhos de Jesus ao vivo na 'Dança dos Famosos': 'Bem consciente'",
+    "link": "https://www.terra.com.br/diversao/tv/luciano-huck-corta-carlinhos-de-jesus-ao-vivo-na-danca-dos-famosos-bem-consciente,7ed8929043afd26566b1908688b2b0a8vvdls85y.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-11-30T02:05:02+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luciano_Huck_in_April_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Romério Cunha / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Carlinhos de Jesus detona Diego Martins na ‘Dança dos Famosos’ e Zebrinha choca ao falar: ‘Você chega’",
     "link": "https://contigo.com.br/noticias/tv/carlinhos-de-jesus-detona-diego-martins-na-danca-dos-famosos-e-zebrinha-choca-ao-falar-voce-chega.phtml",
     "fonte": "Contigo",
@@ -17166,7 +17184,8 @@
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Desfile_de_carnaval_na_Sapuca%C3%AD_08.jpg/1280px-Desfile_de_carnaval_na_Sapuca%C3%AD_08.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Raphael David/Agência Brasil / CC BY 3.0 br, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "dino-sani": {
   "nome": "Dino Sani",

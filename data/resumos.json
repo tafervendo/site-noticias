@@ -12639,5 +12639,43 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Abertura_do_Carnaval_2024_%2853519886801%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: Governo do Estado de São Paulo / CC BY 2.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Abertura_do_Carnaval_2024_(53519886801)_(cropped).jpg"
+ },
+ "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-base-masculina/copa-mundo-sub17/apos-cumprir-suspensao-richard-wendel-projeta-duelo-contra-mocambique": {
+  "recusado": true,
+  "criado": "2026-11-30T02:59:55.034824+00:00"
+ },
+ "https://www.infomoney.com.br/esportes/o-que-se-sabe-sobre-a-prisao-da-atleta-de-beach-soccer-leticia-villar-na-russia/": {
+  "recusado": true,
+  "criado": "2026-11-30T02:59:55.034824+00:00"
+ },
+ "https://noticiasdatv.uol.com.br/noticia/televisao/diego-martins-e-eliminado-da-danca-dos-famosos-mas-ganha-premio-de-huck-160133": {
+  "publicar": true,
+  "titulo": "Diego Martins é eliminado da Dança dos Famosos e ganha convite de Huck para a final",
+  "linha_fina": "Ator e cantor deixou o programa neste domingo (29), a duas semanas da decisão, e foi convidado a voltar no dia 13 com uma performance de drag",
+  "paragrafos": [
+   "Diego Martins deixou a Dança dos Famosos neste domingo (29), junto com Mayara Araújo, a duas semanas da final da temporada 2026. Ao anunciar a saída, Luciano Huck convidou o artista para voltar no dia 13 de dezembro e fazer uma apresentação especial para o Brasil.",
+   "Segundo a reportagem, Huck disse que esperava uma vitória do artista, que estava entre os favoritos nas primeiras semanas, mas destacou que as notas estão muito próximas e o nível da competição está alto. Martins se animou com a proposta de levar sua drag à tela da Globo.",
+   "No discurso de despedida, ele brincou que não pretendia sair e falou sobre a dança como uma grande paixão desde a infância e, ao mesmo tempo, uma de suas maiores inseguranças. Também agradeceu a jurados, plateia, programa e professores, destacando Mayara Araújo como parceira ao longo da jornada.",
+   "Na votação desta semana, Martins recebeu notas máximas apenas do júri artístico, formado por Milton Cunha e Iza. A plateia do Domingão deu a menor nota, 9,7. A próxima eliminação acontece no domingo (6), quando será definido o trio de finalistas, entre Breno Ferreira, Giovana Cordeiro, Livinho e Mell Muzzillo."
+  ],
+  "tags": [
+   "Dança dos Famosos",
+   "Diego Martins",
+   "Luciano Huck",
+   "Domingão"
+  ],
+  "pessoa": "Diego Martins",
+  "busca_imagem": "television studio stage lights",
+  "criado": "2026-11-30T02:59:55.034824+00:00",
+  "slug": "diego-martins-e-eliminado-da-danca-dos-famosos-e-ganha-convite-de-huck-a0e991",
+  "fonte": "Notícias da TV",
+  "link": "https://noticiasdatv.uol.com.br/noticia/televisao/diego-martins-e-eliminado-da-danca-dos-famosos-mas-ganha-premio-de-huck-160133",
+  "categoria": "em-alta",
+  "data": "2026-11-29T23:40:00+00:00",
+  "titulo_original": "Diego Martins é eliminado da Dança dos Famosos, mas ganha prêmio de Huck",
+  "post": null,
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Diego_martins_2024.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": ""
  }
 }
