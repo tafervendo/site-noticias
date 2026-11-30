@@ -13371,5 +13371,43 @@
   "imagem": "https://live.staticflickr.com/5293/5537894072_c4e46bfce1_b.jpg",
   "credito": "Foto: kenteegardin / CC BY-SA 2.0",
   "credito_link": "https://www.flickr.com/photos/26373139@N08/5537894072"
+ },
+ "https://www1.folha.uol.com.br/mercado/2026/11/cvm-quer-abrir-mercado-preditivo-a-pequeno-investidor-ainda-em-2026.shtml": {
+  "publicar": true,
+  "titulo": "Presidente da CVM quer regulamentar mercados preditivos e abri-los ao pequeno investidor",
+  "linha_fina": "Otto Lobo fala em decidir o tema até dezembro, mas proposta contraria a área técnica da autarquia",
+  "paragrafos": [
+   "O presidente da CVM, Otto Lobo, afirmou nesta segunda-feira (30) que a autarquia pretende regulamentar até o fim do ano os mercados preditivos, modelo popularizado nos Estados Unidos por plataformas como Kalshi e Polymarket. Ele defende que pessoas físicas possam participar, opinião que não é compartilhada pela equipe técnica do órgão.",
+   "Essas empresas oferecem contratos de resposta sim ou não sobre acontecimentos reais. Antes, em abril, o Conselho Monetário Nacional limitou o escopo desses papéis a indicadores econômicos e financeiros, como dólar, taxas de juros e inflação. No mesmo período, CMN e Ministério da Fazenda bloquearam o acesso a sites de 27 companhias do setor, sob o argumento de que deveriam seguir as regras aplicadas às bets. Entre elas estavam Kalshi e Polymarket.",
+   "Segundo Lobo, a discussão no colegiado foi suspensa após um pedido de vista do diretor Igor Muniz, e ele acredita que o assunto pode voltar à pauta ainda em dezembro. Ele afirma que o modelo ajudaria a trazer para o mercado regulado quem já faz apostas em outras plataformas. Também disse que a atividade não tem relação com jogos de azar, embora use a expressão aposta preditiva.",
+   "Lobo citou ainda a possibilidade de contratos ligados ao clima, como chuva ou seca, que serviriam de proteção para produtores rurais, de forma parecida com os derivativos. A CVM ainda vai decidir se as negociações ocorrerão em bolsa ou em balcão organizado. O presidente também falou sobre a modernização da supervisão com registros digitais e inteligência artificial, além de mencionar a previsão de recursos da taxa de fiscalização e a necessidade de ampliar o quadro de servidores."
+  ],
+  "tags": [
+   "CVM",
+   "mercados preditivos",
+   "Otto Lobo",
+   "investimentos"
+  ],
+  "pessoa": "Otto Lobo",
+  "busca_imagem": "stock market trading screen",
+  "criado": "2026-11-30T22:40:00.169243+00:00",
+  "slug": "presidente-da-cvm-quer-regulamentar-mercados-preditivos-e-abri-los-ao-605a92",
+  "fonte": "Folha de S.Paulo",
+  "link": "https://www1.folha.uol.com.br/mercado/2026/11/cvm-quer-abrir-mercado-preditivo-a-pequeno-investidor-ainda-em-2026.shtml",
+  "categoria": "em-alta",
+  "data": "2026-11-30T22:20:00+00:00",
+  "titulo_original": "CVM quer abrir mercado preditivo a pequeno investidor ainda em 2026",
+  "post": null,
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/78/Market_centre_in_Tokyo_stock_exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: ehnmark / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg"
+ },
+ "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17582686/flamengo-ja-trabalha-saida-jardim-so-aguarda-conversa-olho-no-olho-buscar-novo-tecnico-antes-reformular-futebol": {
+  "recusado": true,
+  "criado": "2026-11-30T22:40:00.169243+00:00"
+ },
+ "https://www.terra.com.br/esportes/atletico-mg/eduardo-dominguez-explica-pouca-utilizacao-de-alexsander-no-atletico,7bf3cb9dc176e3fef2689279a8978d4ej6ps59qw.html": {
+  "recusado": true,
+  "criado": "2026-11-30T22:40:00.169243+00:00"
  }
 }
