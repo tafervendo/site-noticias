@@ -7114,6 +7114,15 @@
   "nome": "John Malkovich",
   "itens": [
    {
+    "titulo": "Chris Pratt, Levi McConaughey e John Malkovich estrelam entrevistas exclusivas no Hollywood by CARAS",
+    "link": "https://caras.com.br/cinema/chris-pratt-levi-mcconaughey-e-john-malkovich-estrelam-entrevistas-exclusivas-no-hollywood-by-caras.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-11-30T19:15:59+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Pratt_2018.jpg/1280px-Chris_Pratt_2018.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Dick Thomas Johnson from Tokyo, Japan / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Após perder toda a sua fortuna em golpe histórico, John Malkovich dá a volta por cima e é cotado ao Oscar",
     "link": "https://www.terra.com.br/diversao/entre-telas/apos-perder-toda-a-sua-fortuna-em-golpe-historico-john-malkovich-da-a-volta-por-cima-e-e-cotado-ao-oscar,23f82126c02da64481be154d75bdd8288lnyn6zl.html",
     "fonte": "Terra",
@@ -7122,7 +7131,8 @@
     "imagem": "",
     "credito": ""
    }
-  ]
+  ],
+  "publicada": true
  },
  "jeff-bezos": {
   "nome": "Jeff Bezos",
@@ -7174,6 +7184,15 @@
  "leo-dias": {
   "nome": "Leo Dias",
   "itens": [
+   {
+    "titulo": "Web se choca ao Leo Dias descobrir primeiro famoso no ‘BBB 27’",
+    "link": "https://contigo.com.br/noticias/bbb/web-se-choca-ao-leo-dias-descobrir-primeiro-famoso-no-bbb-27.phtml",
+    "fonte": "Contigo",
+    "categoria": "televisao",
+    "data": "2026-11-30T20:09:20+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Leo_Dias_em_v%C3%ADdeo_por_Jorginho_Faria_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Jorginho Faria / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Quem são? Leo Dias descobre que 4 ex-vencedores do BBB vão voltar na nova edição",
     "link": "https://contigo.com.br/noticias/bbb/quem-sao-leo-dias-descobre-que-4-ex-vencedores-do-bbb-vao-voltar-na-nova-edicao.phtml",
@@ -7400,6 +7419,15 @@
  "giovanna-ewbank": {
   "nome": "Giovanna Ewbank",
   "itens": [
+   {
+    "titulo": "Giovanna Ewbank e Fernanda Paes Leme vão a desfile no Rio após reconciliação; mais famosos",
+    "link": "https://revistaquem.globo.com/moda-e-beleza/noticia/2026/11/giovanna-ewbank-clara-moneke-e-mais-famosos-vao-a-desfile-de-moda-em-sao-paulo.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-11-30T20:19:39.595899+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/22/22_-_Giovana_Ewbank-006_%2816386221422%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Renan Katayama / CC BY-SA 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "O segredo por trás das diárias milionárias: Saiba o que torna as pousadas de Bruno Gagliasso e Giovanna Ewbank tão exclusivas",
     "link": "https://www.terra.com.br/diversao/gente/o-segredo-por-tras-das-diarias-milionarias-saiba-o-que-torna-as-pousadas-de-bruno-gagliasso-e-giovanna-ewbank-tao-exclusivas,095f758fb1a1d3511386d089046a0bd8fh0nzqrt.html",
@@ -12524,6 +12552,15 @@
   "nome": "Brad Pitt",
   "itens": [
    {
+    "titulo": "Diretor revela por que Leonardo DiCaprio não quis reprisar papel em filme com Brad Pitt Diretor revela por que Leonardo DiCaprio não quis reprisar papel em filme com Brad Pitt",
+    "link": "https://hugogloss.uol.com.br/filmes/leonardo-dicaprio-brad-pitt/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-11-30T19:30:25+00:00",
+    "imagem": "https://live.staticflickr.com/65535/49397153396_3b3372ab4f_b.jpg",
+    "credito": "Foto: stephenhanafin / CC BY-SA 2.0"
+   },
+   {
     "titulo": "Dez anos após separação, Brad Pitt e Angelina Jolie encerram disputa milionária por vinícola",
     "link": "https://caras.com.br/atualidades/dez-anos-apos-separacao-brad-pitt-e-angelina-jolie-encerram-disputa-milionaria-por-vinicola.phtml",
     "fonte": "Caras",
@@ -15295,6 +15332,15 @@
   "nome": "Chris Pratt",
   "itens": [
    {
+    "titulo": "Chris Pratt, Levi McConaughey e John Malkovich estrelam entrevistas exclusivas no Hollywood by CARAS",
+    "link": "https://caras.com.br/cinema/chris-pratt-levi-mcconaughey-e-john-malkovich-estrelam-entrevistas-exclusivas-no-hollywood-by-caras.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-11-30T19:15:59+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chris_Pratt_2018.jpg/1280px-Chris_Pratt_2018.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Dick Thomas Johnson from Tokyo, Japan / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Aos 47, Chris Pratt revela lembrança especial do Brasil e destaca paixão pelo jiu-jitsu",
     "link": "https://caras.com.br/entrevistas/aos-47-chris-pratt-revela-lembranca-especial-do-brasil-e-destaca-paixao-pelo-jiu-jitsu.phtml",
     "fonte": "Caras",
@@ -17193,6 +17239,15 @@
   "nome": "Camila Queiroz",
   "itens": [
    {
+    "titulo": "'Cupido', Ary Fontoura visita Camila Queiroz e Klebber Toledo e conhece filha do casal; veja vídeo",
+    "link": "https://www.terra.com.br/diversao/gente/cupido-ary-fontoura-visita-camila-queiroz-e-klebber-toledo-e-conhece-filha-do-casal-veja-video,b5e7c3813f18a1991685f529dd20a2bacdhx5lex.html",
+    "fonte": "Terra",
+    "categoria": "virais",
+    "data": "2026-11-30T19:44:28+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ary_Fontoura.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Camila Queiroz adianta detalhes de seu papel em série do Disney+",
     "link": "https://tmc.com.br/entretenimento/camila-queiroz-trinta-e-tantos-disney-plus-2027/",
     "fonte": "tmc.com.br",
@@ -17966,6 +18021,15 @@
  "fernanda-paes-leme": {
   "nome": "Fernanda Paes Leme",
   "itens": [
+   {
+    "titulo": "Giovanna Ewbank e Fernanda Paes Leme vão a desfile no Rio após reconciliação; mais famosos",
+    "link": "https://revistaquem.globo.com/moda-e-beleza/noticia/2026/11/giovanna-ewbank-clara-moneke-e-mais-famosos-vao-a-desfile-de-moda-em-sao-paulo.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-11-30T20:19:39.595899+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/22/22_-_Giovana_Ewbank-006_%2816386221422%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Renan Katayama / CC BY-SA 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Bruno Gagliasso se manifesta após encontro entre Giovanna Ewbank e Fernanda Paes Leme",
     "link": "https://www.terra.com.br/diversao/gente/bruno-gagliasso-se-manifesta-apos-encontro-entre-giovanna-ewbank-e-fernanda-paes-leme,0faf02c2dc25cc4920978ca71ae651e6t6bae3qh.html",
@@ -23565,6 +23629,15 @@
   "nome": "Ary Fontoura",
   "itens": [
    {
+    "titulo": "'Cupido', Ary Fontoura visita Camila Queiroz e Klebber Toledo e conhece filha do casal; veja vídeo",
+    "link": "https://www.terra.com.br/diversao/gente/cupido-ary-fontoura-visita-camila-queiroz-e-klebber-toledo-e-conhece-filha-do-casal-veja-video,b5e7c3813f18a1991685f529dd20a2bacdhx5lex.html",
+    "fonte": "Terra",
+    "categoria": "virais",
+    "data": "2026-11-30T19:44:28+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ary_Fontoura.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Com Sandra Annenberg, Ary Fontoura, Marcos e Belutti, Em Família tem aniversário de Eliana e muita emoção",
     "link": "https://gshow.globo.com/tv/em-familia-com-eliana/noticia/com-sandra-annenberg-ary-fontoura-marcos-e-belutti-em-familia-tem-aniversario-de-eliana-e-muita-emocao.ghtml",
     "fonte": "Gshow",
@@ -23573,7 +23646,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ary_Fontoura.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "aldo-rebelo": {
   "nome": "Aldo Rebelo",
@@ -24714,6 +24788,15 @@
   "nome": "Klebber Toledo",
   "itens": [
    {
+    "titulo": "'Cupido', Ary Fontoura visita Camila Queiroz e Klebber Toledo e conhece filha do casal; veja vídeo",
+    "link": "https://www.terra.com.br/diversao/gente/cupido-ary-fontoura-visita-camila-queiroz-e-klebber-toledo-e-conhece-filha-do-casal-veja-video,b5e7c3813f18a1991685f529dd20a2bacdhx5lex.html",
+    "fonte": "Terra",
+    "categoria": "virais",
+    "data": "2026-11-30T19:44:28+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ary_Fontoura.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Camila Queiroz conta como tem sido voltar ao trabalho e deixar Klebber Toledo com a filha: 'Eu finjo que estou segurando a onda'",
     "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/11/camila-queiroz-conta-como-tem-sido-voltar-ao-trabalho-e-deixar-klebber-toledo-com-a-filha-eu-finjo-que-estou-segurando-a-onda.ghtml",
     "fonte": "Quem",
@@ -25471,6 +25554,15 @@
   "nome": "Roger Waters",
   "itens": [
    {
+    "titulo": "Roger Waters afirma que o \"lobby israelense\" o impediu de realizar 80 shows da turnê \"The Wall\" em Las Vegas",
+    "link": "https://www.terra.com.br/diversao/musica/roger-waters-afirma-que-o-lobby-israelense-o-impediu-de-realizar-80-shows-da-turne-the-wall-em-las-vegas,3272c46a4bade53d44235ce9bec5e6e8a9tie7bw.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-11-30T19:56:39+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Roger_Waters_Newport_Folk_Festival_2015.jpg/1280px-Roger_Waters_Newport_Folk_Festival_2015.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: digboston / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Bad Bunny e Roger Waters são confirmados como atrações musicais para posse de Lula",
     "link": "https://www.omelete.com.br/musica/bad-bunny-e-roger-waters-sao-confirmados-como-atracoes-musicais-para-posse-de-lula",
     "fonte": "Omelete",
@@ -25479,7 +25571,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bad_Bunny_Performs_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Comecoquito / CC0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "caio-castro": {
   "nome": "Caio Castro",
@@ -30241,6 +30334,15 @@
   "nome": "Ryan Gosling",
   "itens": [
    {
+    "titulo": "Ryan Gosling e Amy Adams estrelam primeiro trailer de 'Star Wars: Starfighter'; assista",
+    "link": "https://gshow.globo.com/cultura-pop/filmes/noticia/ryan-gosling-e-amy-adams-estrelam-primeiro-trailer-de-star-wars-starfighter-assista.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-11-30T20:19:39.595899+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/62/GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Raph_PH / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "'Star Wars: Starfighter' ganha primeiro trailer com Ryan Gosling em destaque; ASSISTA",
     "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/11/30/star-wars-starfighter-ganha-primeiro-trailer-com-ryan-gosling-em-destaque-assista.ghtml",
     "fonte": "g1",
@@ -30249,7 +30351,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/62/GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Raph_PH / CC BY 2.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "india-armelau": {
   "nome": "Índia Armelau",
@@ -30278,5 +30381,29 @@
     "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
    }
   ]
+ },
+ "mauro-cezar": {
+  "nome": "Mauro Cezar",
+  "itens": [
+   {
+    "titulo": "Mauro Cezar: Palmeiras merece parabéns; não depende de técnico ou dirigente",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/30/e-o-palmeiras-que-merece-parabens-nao-depende-de-tecnico-ou-dirigente-diz-mauro-cezar.ghtm",
+    "fonte": "UOL",
+    "categoria": "em-alta",
+    "data": "2026-11-30T19:40:00+00:00",
+    "imagem": "",
+    "credito": ""
+   },
+   {
+    "titulo": "Mauro Cezar: 'Acho que Leonardo Jardim não fica no Flamengo'",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/30/mauro-cezar-acho-que-o-jardim-nao-fica-no-flamengo.ghtm",
+    "fonte": "UOL",
+    "categoria": "em-alta",
+    "data": "2026-11-30T13:30:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/48/Leonardo_Jardim_sous_les_couleurs_de_l%27AS_Monaco_en_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Louis Dessvignesse / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ],
+  "publicada": true
  }
 }
