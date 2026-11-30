@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-11-29",
+  "dia": "2026-11-30",
   "n": 100
  },
  "v:Demi Moore": {
@@ -90536,5 +90536,322 @@
  ],
  "b:hair oil dropper bottle": null,
  "b:woman hips body fat": null,
- "b:eyebrows herbal tea": null
+ "b:eyebrows herbal tea": null,
+ "v:Tarcísio do Acordeon": {
+  "descricao": "cantor e compositor brasileiro",
+  "nasc": 1993,
+  "morte": null
+ },
+ "p:Tarcísio do Acordeon": null,
+ "b:accordion musician recording studio": null,
+ "b:television movie night": [
+  {
+   "imagem": "https://live.staticflickr.com/2638/3902199083_5225f6f99b_b.jpg",
+   "credito": "Foto: romana klee / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/28581290@N08/3902199083"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2502/4056816854_f6e548e6f7_b.jpg",
+   "credito": "Foto: vancouverfilmschool / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/38174668@N05/4056816854"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2353/2153282241_46b7484668_b.jpg",
+   "credito": "Foto: striatic / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/34427466731@N01/2153282241"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2548/3902198567_7c13e64b2b_b.jpg",
+   "credito": "Foto: romana klee / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/28581290@N08/3902198567"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3060/3007855418_395680d82d_b.jpg",
+   "credito": "Foto: George M. Groutas / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22083482@N03/3007855418"
+  }
+ ],
+ "b:feather costume carnival parade": [
+  {
+   "imagem": "https://live.staticflickr.com/7354/9433150400_09e9e97a3d_b.jpg",
+   "credito": "Foto: sfmission.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17281186@N00/9433150400"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2684/4511026870_3522fa3f1b_b.jpg",
+   "credito": "Foto: sfmission.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17281186@N00/4511026870"
+  }
+ ],
+ "b:theater stage play curtain": [
+  {
+   "imagem": "https://live.staticflickr.com/5136/5481492067_ac952f8a6e_b.jpg",
+   "credito": "Foto: Jonathan Retico / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52094030@N05/5481492067"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6051/7012513383_3fd0f88de9_b.jpg",
+   "credito": "Foto: Jim, the Photographer / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/72744295@N00/7012513383"
+  }
+ ],
+ "b:carnival samba parade costumes": null,
+ "b:pomegranate tree flowers fruit": [
+  {
+   "imagem": "https://live.staticflickr.com/3229/2528779383_84fe5f2a3c_b.jpg",
+   "credito": "Foto: desertdutchman / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10271343@N00/2528779383"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/74/228631664_08febe3c4f_b.jpg",
+   "credito": "Foto: Jorge Franganillo / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/46191841@N00/228631664"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2546/3928836853_d3815a1ea5_b.jpg",
+   "credito": "Foto: RonAlmog / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/55288032@N00/3928836853"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4102/4869793117_b3f49cbd19_b.jpg",
+   "credito": "Foto: A.Davey / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40595948@N00/4869793117"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6012/5973507892_da5e927206_b.jpg",
+   "credito": "Foto: wlcutler / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/20664893@N00/5973507892"
+  }
+ ],
+ "b:carnival parade sambadrome stands": null,
+ "b:power strip outlet unplugged": null,
+ "v:The Town": {
+  "descricao": "filme de 2010 dirigido por Ben Affleck",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Junior Lima": {
+  "descricao": "produtor musical, cantor, compositor, músico multi-instrumentista, ator e apresentador brasileiro",
+  "nasc": 1984,
+  "morte": null
+ },
+ "p:Junior Lima": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jr_Lima_2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Jr_Lima_2024.jpg"
+ },
+ "b:rock shelter cave paintings": [
+  {
+   "imagem": "https://live.staticflickr.com/183/412906155_209b87d7b5_b.jpg",
+   "credito": "Foto: gbaku / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/72105154@N00/412906155"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5484/9839910925_b62b3113c1_b.jpg",
+   "credito": "Foto: Arian Zwegers / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/67769030@N07/9839910925"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1436/731526220_403ae2caec_b.jpg",
+   "credito": "Foto: gbaku / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/72105154@N00/731526220"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7009/6443718075_988e6114bc_b.jpg",
+   "credito": "Foto: Kecko / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/70981241@N00/6443718075"
+  }
+ ],
+ "b:samba parade carnival costume": null,
+ "b:outback fence kangaroo desert": null,
+ "b:vinyl records music collection": [
+  {
+   "imagem": "https://live.staticflickr.com/5166/5369135056_5a63408cd7_b.jpg",
+   "credito": "Foto: Steve Snodgrass / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10710442@N08/5369135056"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3573/3564260384_16041a4d7f_b.jpg",
+   "credito": "Foto: Piano Piano! / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/11076844@N00/3564260384"
+  }
+ ],
+ "b:hospital corridor child treatment": null,
+ "b:range hood grease filter cleaning": null,
+ "b:news cameraman camera tv": [
+  {
+   "imagem": "https://live.staticflickr.com/6236/6315167802_35ef4b4d54_b.jpg",
+   "credito": "Foto: Dominic's pics / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/64097751@N00/6315167802"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5047/5372117903_09ffa2bf60_b.jpg",
+   "credito": "Foto: ColumbusCameraOp / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/26880458@N08/5372117903"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8682/16647658606_162a39729d_b.jpg",
+   "credito": "Foto: brownpau / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124483743@N01/16647658606"
+  }
+ ],
+ "b:butter sugar mixing bowl": [
+  {
+   "imagem": "https://live.staticflickr.com/2/1905665_d3041173f5_b.jpg",
+   "credito": "Foto: scubadive67 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71217725@N00/1905665"
+  }
+ ],
+ "c:423f9a9c2cf0eeeeca0f": true,
+ "c:a4832f416d275bc5f1d5": true,
+ "c:ebbae85b5f65fc9d1cf4": false,
+ "c:c43b8bfaeecf46285d59": false,
+ "c:05adcc7f512a9920a590": true,
+ "c:6b2f1c3f485c9aea9b61": false,
+ "c:d87bb3c4e780d25027f0": false,
+ "c:a092b5203d2a88e2a025": false,
+ "c:27aaddbd0c1423f2bfd1": false,
+ "c:5e8aa1992352a90bad85": false,
+ "c:3f266f9378235c1df344": false,
+ "c:531df4c1e49d00c27e17": false,
+ "c:25297e342b8b887989f0": false,
+ "c:821af6d367d3d1f5bf8b": true,
+ "c:e5e88c2671aba281bb04": false,
+ "c:164d645fb8760b2d6bff": false,
+ "c:579aa2e72b604192e392": true,
+ "c:e95c3d4d5626e699287c": false,
+ "c:e845462d65b922690d07": true,
+ "c:f630d9f18ffb151fd09c": false,
+ "c:f3cd0d462e01a502f759": true,
+ "c:3a81aa3ad9e8ed641b2a": false,
+ "c:334cfaaf97bb2c5e06ff": true,
+ "c:63426fc447ceddda1cc0": false,
+ "c:c95af203f156e9538a27": false,
+ "c:e82d01da05c57770fe90": false,
+ "c:cde1ffacf82f61c63da0": true,
+ "c:ea19eef34a2dd4bf1a7b": false,
+ "c:0a7d7ae74570061d5237": true,
+ "c:690b1359b791878a49cc": true,
+ "c:d56da009cd2b956e37fe": false,
+ "c:0a5353f9752f684037a2": true,
+ "c:ac9b703a32d382e79da1": true,
+ "c:cc7c43d994c2ea90e068": true,
+ "c:f6357566a5526deb5887": true,
+ "c:dfce25a168df12817bc6": false,
+ "c:aad657393e339406e39a": true,
+ "c:5444110c51a2e7ad5287": false,
+ "c:54408ae1b9cab67be450": false,
+ "c:167a6c6c451e50537ffe": true,
+ "c:94749e9bb150d86a688e": false,
+ "c:019ec9f6943a978a7d3b": false,
+ "c:78012f0814774e167b14": false,
+ "c:98677503cc9064a51118": true,
+ "c:6cc89646ed3fc6d322b1": false,
+ "c:ef520d35b43ee32f2a66": false,
+ "c:01b2c847a7ce117a6233": true,
+ "c:e63bab4c94c58c85df02": true,
+ "c:b7199041fa8b88164f63": false,
+ "c:8eac40d8976a2e10e05f": false,
+ "c:a64f1faecf40036b4e9d": false,
+ "c:8eff0e60cecd0a63494a": true,
+ "c:1f266338e55d6e9d14cf": true,
+ "c:c33bda223be5e063400e": true,
+ "c:c2aa02a59d7e1bc87c18": false,
+ "c:051c9995dc3feeb490eb": false,
+ "c:eebe3c6a2a63ff539b49": false,
+ "c:fe04070e913210cc424d": false,
+ "c:42d2714a7835ec56f59f": true,
+ "c:adf05b5fa9f1bf5436d2": true,
+ "c:32455f8f2b50a48526a5": false,
+ "c:68538af333027257caaf": false,
+ "b:luxury penthouse pool rio view": null,
+ "b:onion halves window sill": null,
+ "b:moss growing on stone": [
+  {
+   "imagem": "https://live.staticflickr.com/4002/5157343015_172f0d72b2_b.jpg",
+   "credito": "Foto: mynameisharsha / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/27526538@N07/5157343015"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3726/10430762906_8f106bec57_b.jpg",
+   "credito": "Foto: Bold Frontiers / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/82955120@N05/10430762906"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3727/10430765615_794e980ede_b.jpg",
+   "credito": "Foto: Bold Frontiers / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/82955120@N05/10430765615"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/163/371160360_ee7f824ae0_b.jpg",
+   "credito": "Foto: Vik Nanda / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/26426438@N00/371160360"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/12594665253_41b780aaec_b.jpg",
+   "credito": "Foto: Bold Frontiers / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/82955120@N05/12594665253"
+  }
+ ],
+ "b:summer fashion clothes rack": [
+  {
+   "imagem": "https://live.staticflickr.com/33/58987235_97b6877fa9_b.jpg",
+   "credito": "Foto: Diego3336 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31018257@N00/58987235"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1301/5187399637_55962a15ff_b.jpg",
+   "credito": "Foto: Ladybird Twill / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/55022911@N06/5187399637"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1944/44256468264_a0b03565b1_b.jpg",
+   "credito": "Foto: Artem Beliaikin / domínio público",
+   "credito_link": "https://www.flickr.com/photos/157635012@N07/44256468264"
+  },
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZmw0NDI1NjQ2ODI2NC1pbWFnZS1reWNpeW81My5qcGc.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/6076463/woman-clothes-hangers-for-sale-the-mall"
+  }
+ ],
+ "b:fruit tree branch autumn": [
+  {
+   "imagem": "https://live.staticflickr.com/25/54070473_5ffacc9ab3_b.jpg",
+   "credito": "Foto: Muffet / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53133240@N00/54070473"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/27/54071402_96c6211e93_b.jpg",
+   "credito": "Foto: Muffet / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53133240@N00/54071402"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/82/281377767_2579f62027_b.jpg",
+   "credito": "Foto: Muffet / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53133240@N00/281377767"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/33/54070471_1f5ffba40a_b.jpg",
+   "credito": "Foto: Muffet / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53133240@N00/54070471"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5597/15090380963_a63d88dc0a_b.jpg",
+   "credito": "Foto: coniferconifer / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/7656600@N06/15090380963"
+  }
+ ],
+ "b:government office documents": [
+  {
+   "imagem": "https://live.staticflickr.com/2660/3827481955_5a54731ba6_b.jpg",
+   "credito": "Foto: Listener42 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/80634066@N00/3827481955"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7290/15837608614_9e66930308_b.jpg",
+   "credito": "Foto: frankieleon / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/23307937@N04/15837608614"
+  }
+ ]
 }
