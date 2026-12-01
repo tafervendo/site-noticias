@@ -13615,5 +13615,55 @@
   "imagem": "",
   "credito": "",
   "credito_link": ""
+ },
+ "https://mais.opovo.com.br/jornal/vidaearte/2026/12/01/horoscopo-previsao-para-seu-signo-hoje-terca-1-de-dezembro.html": {
+  "recusado": true,
+  "criado": "2026-12-01T09:03:36.429719+00:00"
+ },
+ "https://agenciagov.ebc.com.br/noticias/202611/cpnu-2-publicadas-nomeacoes-de-pessoas-aprovadas-para-nove-orgaos-federais": {
+  "recusado": true,
+  "criado": "2026-12-01T09:03:36.429719+00:00"
+ },
+ "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/sistema-cantareira-passara-a-operar-na-faixa-normal-em-dezembro": {
+  "recusado": true,
+  "criado": "2026-12-01T09:03:36.429719+00:00"
+ },
+ "https://mais.opovo.com.br/colunistas/wanderson-trindade/2026/11/30/urgente-fallen-fica-na-furia-e-estende-carreira-para-2027.html": {
+  "publicar": true,
+  "titulo": "FalleN confirma que seguirá na Furia e estende carreira até 2027",
+  "linha_fina": "Aos 35 anos, o jogador de Counter-Strike 2 adia planos de aposentadoria após títulos recentes da equipe brasileira",
+  "paragrafos": [
+   "Gabriel \"FalleN\" Toledo confirmou nesta segunda-feira, 30, que continuará competindo profissionalmente pela Furia na temporada de 2027. A decisão adia os planos que ele tinha de encerrar a carreira ainda neste ano. O anúncio foi feito nas redes sociais da organização brasileira.",
+   "O vídeo de divulgação foi gravado por Letícia Lorena, esposa do atleta, que contou que o casal refletiu por meses sobre o próximo ano e as consequências da escolha. Logo depois, FalleN afirmou que não conseguiu parar de jogar e que quer seguir com os companheiros de equipe.",
+   "A permanência acontece após uma sequência de títulos da Furia no fim de 2026, entre eles a Thunderpick World Championship 2026, a PGL Masters Bucharest 2026 e a Blast Rivals Hong Kong 2026. Segundo o jogador, os resultados e o próprio desempenho pesaram na decisão.",
+   "Antes da virada do calendário, a equipe disputa o PGL Major Singapore 2026, principal torneio da temporada, com estreia marcada para esta quarta-feira, 2, na abertura do Stage 3. FalleN também disse que fará ajustes com a esposa para conciliar a rotina de viagens e torneios."
+  ],
+  "tags": [
+   "FalleN",
+   "Furia",
+   "Counter-Strike 2",
+   "PGL Major Singapore"
+  ],
+  "pessoa": "Gabriel Toledo",
+  "busca_imagem": "esports gaming tournament",
+  "criado": "2026-12-01T09:03:36.429719+00:00",
+  "slug": "fallen-confirma-que-seguira-na-furia-e-estende-carreira-ate-2027-7d59f2",
+  "fonte": "O POVO+",
+  "link": "https://mais.opovo.com.br/colunistas/wanderson-trindade/2026/11/30/urgente-fallen-fica-na-furia-e-estende-carreira-para-2027.html",
+  "categoria": "em-alta",
+  "data": "2026-12-01T06:50:00+00:00",
+  "titulo_original": "Urgente! FalleN fica na Furia e estende carreira para 2027",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/7525/15944098146_336d8af563_b.jpg",
+  "credito": "Foto: artubr / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/48006568@N05/15944098146"
+ },
+ "https://www1.folha.uol.com.br/esporte/2026/11/alison-dos-santos-e-eleito-o-atleta-do-ano-pela-world-athletics.shtml": {
+  "recusado": true,
+  "criado": "2026-12-01T09:03:36.429719+00:00"
+ },
+ "https://veja.abril.com.br/cultura/mae-de-adversario-se-revolta-com-vitoria-de-filho-de-ivete-sangalo-em-campeonato/": {
+  "recusado": true,
+  "criado": "2026-12-01T09:03:36.429719+00:00"
  }
 }
