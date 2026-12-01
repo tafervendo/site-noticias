@@ -13398,9 +13398,9 @@
   "data": "2026-11-30T22:20:00+00:00",
   "titulo_original": "CVM quer abrir mercado preditivo a pequeno investidor ainda em 2026",
   "post": null,
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/78/Market_centre_in_Tokyo_stock_exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "credito": "Foto: ehnmark / CC BY 2.0, via Wikimedia Commons",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg"
+  "imagem": "",
+  "credito": "",
+  "credito_link": ""
  },
  "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17582686/flamengo-ja-trabalha-saida-jardim-so-aguarda-conversa-olho-no-olho-buscar-novo-tecnico-antes-reformular-futebol": {
   "recusado": true,
@@ -13409,5 +13409,43 @@
  "https://www.terra.com.br/esportes/atletico-mg/eduardo-dominguez-explica-pouca-utilizacao-de-alexsander-no-atletico,7bf3cb9dc176e3fef2689279a8978d4ej6ps59qw.html": {
   "recusado": true,
   "criado": "2026-11-30T22:40:00.169243+00:00"
+ },
+ "https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml": {
+  "publicar": true,
+  "titulo": "Fachin diz que plenário do STF definirá relatoria do caso Master ainda em 2026",
+  "linha_fina": "Presidente da corte afirma que decisão sobre retorno de André Mendonça ou outro encaminhamento deve sair este ano",
+  "paragrafos": [
+   "O presidente do STF, Edson Fachin, afirmou nesta segunda-feira (30), em Fortaleza (CE), que a definição sobre a relatoria do caso envolvendo o Banco Master deve ocorrer ainda em 2026, cabendo ao plenário da corte decidir o assunto.",
+   "Atualmente, o caso está sob responsabilidade da Presidência do Supremo. Desde fevereiro, a investigação era relatada pelo ministro André Mendonça, que foi afastado por Fachin em setembro, após retirar o sigilo de um relatório da Polícia Federal que citava o ministro Alexandre de Moraes como possível interlocutor do ex-banqueiro Daniel Vorcaro. O episódio gerou uma crise considerada sem precedentes no tribunal.",
+   "Em novembro, a defesa de Vorcaro questionou a permanência de Fachin à frente do caso, argumentando que a medida viola o princípio do juiz natural. Os advogados pediram que o recurso fosse analisado pelo decano, Gilmar Mendes, ou submetido ao plenário.",
+   "Segundo a reportagem, desde que Fachin assumiu os inquéritos, pedidos como soltura de investigados, desbloqueio de bens e autorização para exames médicos ficaram travados. Em 29 de outubro, Fachin devolveu o caso do INSS a Mendonça, mas manteve o caso Master com a Presidência por 90 dias."
+  ],
+  "tags": [
+   "caso Master",
+   "STF",
+   "André Mendonça",
+   "Edson Fachin"
+  ],
+  "pessoa": "Edson Fachin",
+  "busca_imagem": "supreme court building",
+  "criado": "2026-11-30T23:57:11.537272+00:00",
+  "slug": "fachin-diz-que-plenario-do-stf-definira-relatoria-do-caso-master-ainda-69abde",
+  "fonte": "Folha de S.Paulo",
+  "link": "https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
+  "categoria": "em-alta",
+  "data": "2026-11-30T23:40:00+00:00",
+  "titulo_original": "Fachin diz que plenário do STF definirá futuro da relatoria do Master e prevê decisão ainda este ano",
+  "post": null,
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Joe Ravi / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+ },
+ "https://vejario.abril.com.br/cidade/trineto-princesa-isabel-casa/": {
+  "recusado": true,
+  "criado": "2026-11-30T23:57:11.537272+00:00"
+ },
+ "https://www.band.com.br/esportes/futebol/times/santos/neto-revela-ajuda-milionaria-de-neymar-pai-e-diz-que-santos-teria-caido": {
+  "recusado": true,
+  "criado": "2026-11-30T23:57:11.537272+00:00"
  }
 }
