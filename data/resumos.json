@@ -13983,5 +13983,55 @@
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Diego_Moreira_Belgium_v_USA_6_July_2026-157.jpg/1280px-Diego_Moreira_Belgium_v_USA_6_July_2026-157.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Diego_Moreira_Belgium_v_USA_6_July_2026-157.jpg"
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-confirma-acordo-de-confidencialidade-com-caixa": {
+  "recusado": true,
+  "criado": "2026-12-01T20:43:05.164137+00:00"
+ },
+ "https://www.band.com.br/nacional/sp/homem-morre-e-outro-fica-ferido-apos-batida-entre-caminhoes-na-sp-340": {
+  "recusado": true,
+  "criado": "2026-12-01T20:43:05.164137+00:00"
+ },
+ "https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/": {
+  "recusado": true,
+  "criado": "2026-12-01T20:43:05.164137+00:00"
+ },
+ "https://radionacional.ebc.com.br/programas/e-tudo-brasil/infinito-samba-diogo-nogueira-celebra-20-anos-de-carreira": {
+  "recusado": true,
+  "criado": "2026-12-01T20:43:05.164137+00:00"
+ },
+ "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/30/gustavo-xuxa-ex-gremio-irreversivel-parada-cardiaca.ghtm": {
+  "recusado": true,
+  "criado": "2026-12-01T20:43:05.164137+00:00"
+ },
+ "https://www.infomoney.com.br/mercados/europa-paga-mais-pela-soja-argentina-e-acende-alerta-para-o-brasil/": {
+  "publicar": true,
+  "titulo": "Europa paga mais pelo farelo de soja argentino e acende alerta para o Brasil",
+  "linha_fina": "Prêmio de cerca de US$ 25 por tonelada sobre o produto brasileiro antecipa a nova lei antidesmatamento da União Europeia, prevista para 30 de dezembro",
+  "paragrafos": [
+   "A Bolsa de Comércio de Rosário informou, em relatório publicado nesta sexta-feira, que o farelo de soja da Argentina está sendo vendido com sobrepreço em relação ao brasileiro. Segundo a entidade, a diferença gira em torno de US$ 25 por tonelada métrica nos últimos dias.",
+   "Para a bolsa, o movimento indica que o mercado já incorpora a regra europeia antes de sua entrada em vigor. A lei antidesmatamento da UE começa a valer em 30 de dezembro e exige que a soja e outras commodities vendidas ao bloco possam ser rastreadas e não tenham ligação com áreas desmatadas após 2020.",
+   "Ainda de acordo com o relatório, a União Europeia respondeu por mais da metade dos embarques argentinos de farelo com destino declarado nas últimas cinco semanas, bem acima do que costuma ocorrer em anos anteriores.",
+   "A Argentina é vista como mais preparada para atender às exigências porque sua soja vem de áreas agrícolas consolidadas, enquanto parte das fronteiras de expansão recente no Brasil pode ter mais dificuldade para comprovar conformidade. O setor brasileiro já vinha demonstrando temor de que as regras favorecessem os vizinhos argentinos."
+  ],
+  "tags": [
+   "farelo de soja",
+   "União Europeia",
+   "desmatamento",
+   "exportação"
+  ],
+  "pessoa": "",
+  "busca_imagem": "soybean field harvest",
+  "criado": "2026-12-01T20:43:05.164137+00:00",
+  "slug": "europa-paga-mais-pelo-farelo-de-soja-argentino-e-acende-alerta-para-o-1b563e",
+  "fonte": "InfoMoney",
+  "link": "https://www.infomoney.com.br/mercados/europa-paga-mais-pela-soja-argentina-e-acende-alerta-para-o-brasil/",
+  "categoria": "em-alta",
+  "data": "2026-11-30T21:30:00+00:00",
+  "titulo_original": "Europa paga mais pela soja argentina e acende alerta para o Brasil",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/7190/13782237453_917783842f_b.jpg",
+  "credito": "Foto: UnitedSoybeanBoard / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/95352257@N06/13782237453"
  }
 }
