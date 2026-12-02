@@ -14367,5 +14367,88 @@
  "https://www.migalhas.com.br/quentes/469380/empresario-perde-r-4-5-milhoes-em-golpe-da-falsa-audiencia-judicial": {
   "recusado": true,
   "criado": "2026-12-02T10:57:54.139176+00:00"
+ },
+ "https://www.terra.com.br/diversao/gente/bruna-marquezine-e-shawn-mendes-participam-de-audiencia-com-papa-leao-xiv-no-vaticano,cf91edaa804ed1e9a87f7b11cfc7d83duvtzj8lo.html": {
+  "recusado": true,
+  "criado": "2026-12-02T13:07:50.209647+00:00"
+ },
+ "https://www1.folha.uol.com.br/poder/2026/12/livro-sobre-lula-abre-debate-sobre-etica-na-relacao-entre-preso-e-carcereiro.shtml": {
+  "recusado": true,
+  "criado": "2026-12-02T13:07:50.209647+00:00"
+ },
+ "https://www.ihu.unisinos.br/674068-mpf-culpa-grilagem-e-crime-organizado-por-incendios-no-para-e-cobra-uniao-e-governos-municipais-e-estadual": {
+  "recusado": true,
+  "criado": "2026-12-02T13:07:50.209647+00:00"
+ },
+ "https://www.cnnbrasil.com.br/blogs/caio-junqueira/politica/entidades-e-especialistas-pedem-adiamento-de-votacao-de-pl-das-big-techs/": {
+  "publicar": true,
+  "titulo": "Entidades e especialistas pedem adiamento da votação do PL das big techs",
+  "linha_fina": "Carta aberta com mais de 70 signatários pede mais debate e avaliação de impactos antes que o projeto vá ao plenário",
+  "paragrafos": [
+   "Mais de 70 entidades e especialistas divulgaram uma carta aberta pedindo que a votação do PL das big techs seja adiada, para que o conteúdo do texto seja mais debatido. O projeto, de número 4.675/2025, trata da regulação econômica dessas empresas e foi elaborado pelo Ministério da Fazenda.",
+   "O texto amplia os poderes do Cade contra práticas anticoncorrenciais no setor digital e prevê uma superintendência específica para analisar negócios em mercados digitais. Uma das mudanças mais citadas é a possibilidade de o órgão agir antes que uma aquisição ou movimento de mercado cause prejuízos à concorrência, algo que hoje só ocorre depois do fato.",
+   "Segundo o documento, o substitutivo apresentado pelo deputado Aliel Machado (PV-PR) não traz estimativa pública suficiente de custos, previsão orçamentária nem dimensionamento de pessoal para as novas atribuições, num órgão que está há mais de um ano sem presidente nomeado. Os signatários também apontam que não há registro de audiências públicas sobre o texto.",
+   "A carta defende a avaliação prévia dos impactos econômicos e concorrenciais da proposta e a inclusão de salvaguardas para garantir segurança jurídica, proteção aos consumidores e à inovação. Entre os signatários estão ex-conselheiros e ex-presidente do Cade, ex-dirigentes de autoridades de concorrência dos Estados Unidos, do Equador e do Peru, além de mais de 50 professores."
+  ],
+  "tags": [
+   "big techs",
+   "Cade",
+   "PL 4.675/2025",
+   "regulação digital"
+  ],
+  "pessoa": "",
+  "busca_imagem": "antitrust law gavel",
+  "criado": "2026-12-02T13:07:50.209647+00:00",
+  "slug": "entidades-e-especialistas-pedem-adiamento-da-votacao-do-pl-das-big-tec-3643b3",
+  "fonte": "CNN Brasil",
+  "link": "https://www.cnnbrasil.com.br/blogs/caio-junqueira/politica/entidades-e-especialistas-pedem-adiamento-de-votacao-de-pl-das-big-techs/",
+  "categoria": "em-alta",
+  "data": "2026-12-02T12:30:00+00:00",
+  "titulo_original": "Entidades e especialistas pedem adiamento de votação de PL das big techs",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/1546/25314591330_6d3243c34f_b.jpg",
+  "credito": "Foto: freestocks.org / domínio público",
+  "credito_link": ""
+ },
+ "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial": {
+  "recusado": true,
+  "criado": "2026-12-02T13:07:50.209647+00:00"
+ },
+ "https://www1.folha.uol.com.br/mercado/2026/12/servicos-tem-1a-queda-desde-2020-e-puxam-pib-para-baixo-no-3o-trimestre-consumo-volta-a-recuar.shtml": {
+  "recusado": true,
+  "criado": "2026-12-02T13:07:50.209647+00:00"
+ },
+ "https://www.uol.com.br/splash/noticias/2026/12/02/tokinho-leva-17-pontos-apos-acidente-com-vibrador.ghtm": {
+  "recusado": true,
+  "criado": "2026-12-02T13:07:50.209647+00:00"
+ },
+ "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-sorocaba-hoje-veja-como-fica-o-clima-nesta-quarta-feira,bf5907f6e32b8d24d1fe195add6d00a901vugtg2.html": {
+  "publicar": true,
+  "titulo": "Previsão do tempo em Sorocaba nesta quarta-feira: sol, calor e chuva rápida",
+  "linha_fina": "Termômetros podem chegar a 31°C no início da tarde, com 94% de probabilidade de pancadas passageiras",
+  "paragrafos": [
+   "Sorocaba deve ter um dia de sol com aumento de nuvens nesta quarta-feira, 2 de dezembro, com expectativa de chuva rápida em alguns momentos, segundo dados do Climatempo consultados de madrugada.",
+   "A temperatura mínima prevista é de 20°C e a máxima deve chegar a 31°C no início da tarde. A sensação térmica fica entre 23°C e 28°C, e a umidade do ar varia bastante ao longo do dia, o que deixa o clima abafado na cidade.",
+   "A chuva esperada para o dia soma cerca de 9,7 milímetros, com probabilidade de 94%. As pancadas devem ser pontuais e alternar com momentos de abertura do sol.",
+   "Durante a noite, as temperaturas devem ficar entre 23°C e 26°C, com possibilidade de chuvas passageiras. Por isso, a recomendação é levar guarda-chuva e redobrar a atenção no trânsito, especialmente em vias onde a água costuma se acumular."
+  ],
+  "tags": [
+   "previsão do tempo",
+   "Sorocaba",
+   "clima hoje"
+  ],
+  "pessoa": "",
+  "busca_imagem": "rain clouds city sky",
+  "criado": "2026-12-02T13:07:50.209647+00:00",
+  "slug": "previsao-do-tempo-em-sorocaba-nesta-quarta-feira-sol-calor-e-chuva-rap-1cba68",
+  "fonte": "Terra",
+  "link": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-sorocaba-hoje-veja-como-fica-o-clima-nesta-quarta-feira,bf5907f6e32b8d24d1fe195add6d00a901vugtg2.html",
+  "categoria": "em-alta",
+  "data": "2026-12-02T12:00:00+00:00",
+  "titulo_original": "Previsão do tempo em Sorocaba hoje: veja como fica o clima nesta quarta-feira",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/3393/3222634316_e546570b53_b.jpg",
+  "credito": "Foto: widmatt / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/10929438@N05/3222634316"
  }
 }
