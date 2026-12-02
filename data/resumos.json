@@ -14492,5 +14492,60 @@
  "https://cqcs.com.br/tv/canal-cqcs-in-loco/cnp-seguradora-e-serasa-levam-protecao-odontologica-ao-feirao-serasa-limpa-nome/": {
   "recusado": true,
   "criado": "2026-12-02T15:44:51.422327+00:00"
+ },
+ "https://www.cnnbrasil.com.br/nacional/brasil/mpf-recomenda-comissao-da-verdade-sobre-a-pandemia-de-covid/": {
+  "recusado": true,
+  "criado": "2026-12-02T17:52:09.669614+00:00"
+ },
+ "https://neofeed.com.br/negocios/nem-todo-mundo-comprou-a-tese-leilao-bilionario-de-baterias-divide-gigantes-do-setor-eletrico/": {
+  "recusado": true,
+  "criado": "2026-12-02T17:52:09.669614+00:00"
+ },
+ "https://www.uol.com.br/splash/noticias/2026/12/02/chris-martin-anuncia-show-beneficente-no-theatro-da-paz-em-belem.ghtm": {
+  "recusado": true,
+  "criado": "2026-12-02T17:52:09.669614+00:00"
+ },
+ "https://vejario.abril.com.br/coluna/lu-lacerda/casamento-sucessao-e-sangue-azul-quem-e-maria-gabriela-de-orleans-e-braganca/": {
+  "recusado": true,
+  "criado": "2026-12-02T17:52:09.669614+00:00"
+ },
+ "https://www.espn.com.br/futebol/laliga/artigo/_/id/17583459/real-sociedad-real-madrid-onde-assistir-ao-vivo-horario-palpite-provaveis-escalacoes-jogo-laliga": {
+  "recusado": true,
+  "criado": "2026-12-02T17:52:09.669614+00:00"
+ },
+ "https://www1.folha.uol.com.br/mundo/2026/12/esposa-de-ex-presidente-do-paraguai-e-detida-por-suposta-lavagem-de-dinheiro.shtml": {
+  "recusado": true,
+  "criado": "2026-12-02T17:52:09.669614+00:00"
+ },
+ "https://www1.folha.uol.com.br/mercado/2026/12/gigantes-do-agro-mantem-silencio-sobre-fim-da-6x1-e-empresas-de-alimentos-negociam.shtml": {
+  "publicar": true,
+  "titulo": "Gigantes do agro ainda não comunicam como será a escala 5x2, enquanto alimentos negociam",
+  "linha_fina": "Com a redução da jornada para 42 horas a partir de 16 de dezembro, usinas e indústrias de alimentos ainda não definiram os novos modelos de escala",
+  "paragrafos": [
+   "A pouco menos de 15 dias do fim da escala 6x1, grandes empresas do agronegócio ainda não informaram aos funcionários como vão se adaptar à nova regra, segundo relatos ouvidos pela Folha. Já as companhias de alimentos começaram a desenhar novas escalas, mas sem revelar modelos nem fechar acordos, de acordo com o sindicato.",
+   "A partir de 16 de dezembro, a jornada semanal no país cai de 44 para 42 horas, com a adoção da escala 5x2. No setor sucroalcooleiro, um funcionário da Raízen contou que a operação de logística, que funciona 24 horas, ainda usa a escala 5x1 em três turnos e que a empresa não se manifestou sobre a mudança. Entre as alternativas citadas internamente estão os modelos 4x2 e 2x2, este último considerado o de maior risco para a operação.",
+   "Empresas como Nestlé, JBS e Coca-Cola Femsa não quiseram comentar ou não retornaram o contato. A Tereos disse que acompanha as discussões e mantém um grupo de trabalho para avaliar alternativas, sem dar detalhes. A Raízen encaminhou as perguntas à Unica, que afirmou aguardar portarias do governo federal.",
+   "Na indústria de alimentos, o diálogo com sindicatos está mais avançado, segundo a CNTA, que estima que até 85% da categoria, com 1,6 milhão de empregos diretos, será afetada. Há propostas em análise e a necessidade de aprovação em assembleias.",
+   "A partir de 1º de dezembro, o Ministério do Trabalho passa a exigir que as empresas informem no eSocial como estão adaptando as jornadas, e a fiscalização com dupla visita começa em 16 de dezembro."
+  ],
+  "tags": [
+   "escala 6x1",
+   "jornada de trabalho",
+   "agronegócio",
+   "indústria de alimentos"
+  ],
+  "pessoa": "",
+  "busca_imagem": "factory workers shift",
+  "criado": "2026-12-02T17:52:09.669614+00:00",
+  "slug": "gigantes-do-agro-ainda-nao-comunicam-como-sera-a-escala-5x2-enquanto-a-8915a2",
+  "fonte": "Folha de S.Paulo",
+  "link": "https://www1.folha.uol.com.br/mercado/2026/12/gigantes-do-agro-mantem-silencio-sobre-fim-da-6x1-e-empresas-de-alimentos-negociam.shtml",
+  "categoria": "em-alta",
+  "data": "2026-12-02T16:50:00+00:00",
+  "titulo_original": "Gigantes do agro mantêm silêncio sobre fim da 6x1, e empresas de alimentos negociam",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/5563/14248143371_7da5193378_b.jpg",
+  "credito": "Foto: shankar s. / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/77742560@N06/14248143371"
  }
 }
