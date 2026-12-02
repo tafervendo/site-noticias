@@ -14547,5 +14547,45 @@
   "imagem": "https://live.staticflickr.com/5563/14248143371_7da5193378_b.jpg",
   "credito": "Foto: shankar s. / CC BY 2.0",
   "credito_link": "https://www.flickr.com/photos/77742560@N06/14248143371"
+ },
+ "https://bravo.abril.com.br/cinema-tv/ccxp26-programacao-destaques/": {
+  "recusado": true,
+  "criado": "2026-12-02T19:54:46.199030+00:00"
+ },
+ "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17587842/quem-igor-thiago-tera-missao-ingrata-brentford-arsenal-assistir-disney-plus": {
+  "recusado": true,
+  "criado": "2026-12-02T19:54:46.199030+00:00"
+ },
+ "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17588154/bournemouth-x-brighton-ao-vivo-assista-jogo-da-premier-league-youtube-da-espn": {
+  "recusado": true,
+  "criado": "2026-12-02T19:54:46.199030+00:00"
+ },
+ "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/02/onde-vai-passar-bahia-x-atletico-mg-pelo-brasileirao-como-assistir-ao-vivo.ghtm": {
+  "publicar": true,
+  "titulo": "Bahia x Atlético-MG: onde assistir ao jogo pelo Brasileirão",
+  "linha_fina": "Partida vale pela 38ª e última rodada da primeira fase, na quarta-feira (2), às 21h30, com transmissão do Premiere",
+  "paragrafos": [
+   "Na noite desta quarta-feira (2), a partir das 21h30 no horário de Brasília, o Bahia recebe o Atlético-MG na Arena Fonte Nova, em Salvador, pela última rodada da primeira fase do Campeonato Brasileiro.",
+   "O jogo será exibido pelo Premiere. Segundo a matéria, a transmissão pode mudar conforme o estado, caso passe na TV aberta, ou conforme o plano de assinatura do streaming.",
+   "O Bahia quer terminar a competição com triunfo diante da própria torcida e chega animado por um resultado positivo recente. Já o Atlético-MG entra pressionado, buscando quebrar um jejum sem vitórias e ainda mantendo esperanças de uma vaga na Libertadores."
+  ],
+  "tags": [
+   "Bahia",
+   "Atlético-MG",
+   "Brasileirão"
+  ],
+  "pessoa": "",
+  "busca_imagem": "football stadium night",
+  "criado": "2026-12-02T19:54:46.199030+00:00",
+  "slug": "bahia-x-atletico-mg-onde-assistir-ao-jogo-pelo-brasileirao-b5f738",
+  "fonte": "UOL",
+  "link": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/02/onde-vai-passar-bahia-x-atletico-mg-pelo-brasileirao-como-assistir-ao-vivo.ghtm",
+  "categoria": "em-alta",
+  "data": "2026-12-02T19:20:00+00:00",
+  "titulo_original": "Onde vai passar Bahia x Atlético-MG pelo Brasileirão? Como assistir ao vivo",
+  "post": null,
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/20240107_Night_view_of_Hongkou_Football_Stadium.jpg/1280px-20240107_Night_view_of_Hongkou_Football_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Windmemories / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:20240107_Night_view_of_Hongkou_Football_Stadium.jpg"
  }
 }
