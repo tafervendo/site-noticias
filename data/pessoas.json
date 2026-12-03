@@ -15595,6 +15595,15 @@
   "nome": "Daniel Erthal",
   "itens": [
    {
+    "titulo": "A Fazenda 18: Ariela Carasso, Daniel Erthal e Maíra Charken estão na roça; vote na enquete",
+    "link": "https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-ariela-carasso-daniel-erthal-e-maira-charken-estao-na-roca-vote-na-enquete.shtml",
+    "fonte": "UOL",
+    "categoria": "em-alta",
+    "data": "2026-12-03T05:40:00+00:00",
+    "imagem": "",
+    "credito": ""
+   },
+   {
     "titulo": "A Fazenda 18: Daniel Erthal está na roça; Ariela, Eduarda e Maíra disputam Prova do Fazendeiro",
     "link": "https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-daniel-erthal-esta-na-roca-ariela-eduarda-e-maira-disputam-prova-do-fazendeiro.shtml",
     "fonte": "UOL",
@@ -31922,6 +31931,15 @@
   "nome": "Sheila Mello",
   "itens": [
    {
+    "titulo": "Sheila Mello dança com É o Tchan: 'Aposentada, mas dando o ar da graça de vez em quando'",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/sheila-mello-danca-com-e-o-tchan-aposentada-mas-dando-o-ar-da-graca-de-vez-em-quando.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-03T07:24:37.514372+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/SMello2020.jpg/1280px-SMello2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Renato Cipriano / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Sheila Mello dança de biquíni em frente ao espelho e brinca: 'Uma boa biscoitada'",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/sheila-mello-danca-de-biquini-em-frente-ao-espelho-e-brinca-uma-boa-biscoitada.ghtml",
     "fonte": "Gshow",
@@ -34413,6 +34431,24 @@
   "nome": "Renata Fan",
   "itens": [
    {
+    "titulo": "Abalada, Renata Fan detona presidente do Inter após rebaixamento: 'O pior da história'",
+    "link": "https://revistaquem.globo.com/esportes/noticia/2026/12/abalada-renata-fan-detona-presidente-do-inter-apos-rebaixamento-o-pior-da-historia.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-03T07:24:37.514372+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Renata_Fan.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Sergio Savarese from Sao Paulo City / Ipiranga, Brasil / CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Renata Fan explode após rebaixamento do Inter: 'Ferida, destruída e humilhada'",
+    "link": "https://www.terra.com.br/esportes/renata-fan-explode-apos-rebaixamento-do-inter-ferida-destruida-e-humilhada,c7bcc895c653630e710b54e71716d1cahet2rq4u.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-03T05:21:09+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Renata_Fan.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Sergio Savarese from Sao Paulo City / Ipiranga, Brasil / CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Renata Fan surge abalada após o Internacional ser rebaixado e detona o presidente do time: 'Medíocre e limitado'",
     "link": "https://www.terra.com.br/diversao/gente/renata-fan-surge-abalada-apos-o-internacional-ser-rebaixado-e-detona-o-presidente-do-time-mediocre-e-limitado,e4ad7407dc60efd4667a47ee3f0fbbc6d752mevi.html",
     "fonte": "Terra",
@@ -34421,7 +34457,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Renata_Fan.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Sergio Savarese from Sao Paulo City / Ipiranga, Brasil / CC BY-SA 2.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "brittany-snow": {
   "nome": "Brittany Snow",
