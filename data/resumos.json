@@ -14824,5 +14824,55 @@
  "https://www.gazetadigital.com.br/editorias/esporte/furtado-e-grande-aposta-para-suprir-a-falta-de-um-jogador-matador-do-mixto/866954": {
   "recusado": true,
   "criado": "2026-12-03T07:24:37.514372+00:00"
+ },
+ "https://noticiasdatv.uol.com.br/noticia/novelas/por-voce-aroldo-descobre-que-italo-trocou-judo-por-bale-e-peixe-enfrenta-o-pai-160179": {
+  "recusado": true,
+  "criado": "2026-12-03T10:13:34.539299+00:00"
+ },
+ "https://www.infomoney.com.br/mercados/moedas-globais-dolar-sobe-e-encosta-em-161-ienes-com-aposta-em-alta-de-juros-nos-eua/": {
+  "recusado": true,
+  "criado": "2026-12-03T10:13:34.539299+00:00"
+ },
+ "https://www.estadao.com.br/einvestidor/cripto/bitcoin-devolve-ganhos-apos-depoimento-de-huang-reduzir-apetite-por-risco/": {
+  "publicar": true,
+  "titulo": "Bitcoin cai após depoimento de Jensen Huang e devolve parte dos ganhos",
+  "linha_fina": "Criptomoeda recua 0,9%, cotada a US$ 60.083, enquanto ETFs de bitcoin registram a maior saída mensal desde o lançamento",
+  "paragrafos": [
+   "Na madrugada de quarta-feira, 2 de dezembro, o bitcoin voltou a perder terreno e foi negociado a US$ 60.083, com queda de 0,9% em 24 horas, segundo dados da Binance. O movimento veio depois que Jensen Huang, presidente-executivo da Nvidia, falou ao Congresso dos Estados Unidos, fato que esfriou o avanço dos papéis ligados à inteligência artificial.",
+   "Segundo a reportagem, a criptomoeda vem andando junto com as ações americanas nas últimas semanas. Quando os índices acionários dos EUA se movimentam de forma forte, o bitcoin tende a reagir com ainda mais intensidade. Como é um ativo volátil e não gera fluxo de caixa, seu preço depende muito do grau de disposição dos investidores para assumir riscos.",
+   "Além disso, os fundos negociados em bolsa (ETFs) que investem em bitcoin à vista sofrem resgates. De acordo com analistas da plataforma de pesquisa Glassnode, novembro teve a maior saída mensal de recursos desde que esses fundos começaram a operar.",
+   "Os analistas também apontaram que a sequência de baixas é longa: foram oito fechamentos semanais seguidos no vermelho, a segunda maior série já registrada. Ainda segundo eles, o investidor médio desses ETFs está com perda não realizada de cerca de 25%."
+  ],
+  "tags": [
+   "bitcoin",
+   "Nvidia",
+   "ETFs de bitcoin",
+   "criptomoedas"
+  ],
+  "pessoa": "Jensen Huang",
+  "busca_imagem": "bitcoin cryptocurrency coins",
+  "criado": "2026-12-03T10:13:34.539299+00:00",
+  "slug": "bitcoin-cai-apos-depoimento-de-jensen-huang-e-devolve-parte-dos-ganhos-33a41b",
+  "fonte": "Estadão",
+  "link": "https://www.estadao.com.br/einvestidor/cripto/bitcoin-devolve-ganhos-apos-depoimento-de-huang-reduzir-apetite-por-risco/",
+  "categoria": "em-alta",
+  "data": "2026-12-03T09:40:00+00:00",
+  "titulo_original": "Bitcoin devolve ganhos após depoimento de Huang reduzir apetite por risco",
+  "post": null,
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Anderseidesvik / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+ },
+ "https://www.campograndenews.com.br/economia/loterias/mega-sena-acumula-mas-distribui-r-55-mil-a-46-apostas-de-ms": {
+  "recusado": true,
+  "criado": "2026-12-03T10:13:34.539299+00:00"
+ },
+ "https://f5.folha.uol.com.br/musica/2026/12/chris-martin-do-coldplay-fara-show-beneficente-em-belem.shtml": {
+  "recusado": true,
+  "criado": "2026-12-03T10:13:34.539299+00:00"
+ },
+ "https://www1.folha.uol.com.br/mercado/2026/12/petrobras-eleva-preco-medio-do-querosene-de-aviacao-para-distribuidoras-em-08-em-dezembro.shtml": {
+  "recusado": true,
+  "criado": "2026-12-03T10:13:34.539299+00:00"
  }
 }
