@@ -14920,5 +14920,78 @@
  "https://mundonegro.inf.br/zeze-motta-conta-como-os-panteras-negras-mudaram-sua-relacao-com-o-cabelo/": {
   "recusado": true,
   "criado": "2026-12-03T12:50:13.341191+00:00"
+ },
+ "https://www.estadao.com.br/tecmundo/produto-e-review/meta-lancamento-agente-ia-muse-brasil/": {
+  "publicar": true,
+  "titulo": "Meta lança Muse, agente de IA pessoal, no Brasil com uso gratuito",
+  "linha_fina": "Assistente pode fazer compras, reservas e tarefas sozinho, mas uso grátis tem limite não detalhado pela empresa",
+  "paragrafos": [
+   "A Meta lançou no Brasil nesta quinta-feira (3) o Muse, um agente de inteligência artificial que funciona como assistente pessoal e consegue realizar tarefas de forma independente. No lançamento, o serviço está disponível gratuitamente, com acesso pelo aplicativo próprio, pelo WhatsApp ou pelo site oficial.",
+   "Segundo a empresa, o Muse pode ajudar na agenda, resumir documentos, fazer compras na internet, reservar ingressos de cinema, buscar hotéis, montar planos de treino, apoiar a gestão financeira e até cobrar reembolsos em lojas. Ele se conecta a arquivos e aplicativos do próprio usuário, como o Google Drive, e só acessa os dados que a pessoa autorizar.",
+   "O agente roda em segundo plano, em uma máquina virtual isolada na nuvem, e o usuário pode assumir o controle de uma atividade no meio do processo. Operações financeiras não são concluídas pela IA: a finalização depende de ação direta de quem usa o serviço.",
+   "No Brasil, o uso gratuito tem limite, que a Meta não detalhou. Há também planos pagos, o Power, por R$ 109 mensais, e o Máximo, por R$ 539 mensais, com volumes maiores de uso. A empresa também estuda formas de monetizar o Muse, como cobrar uma pequena porcentagem sobre compras feitas pelo agente.",
+   "O Muse chega ao país já conectado a varejistas como Magalu, Shopee e Renner, além de marcas de beleza como Natura/Avon e Grupo Boticário. Segundo a Meta, outros conectores serão adicionados ao longo do tempo."
+  ],
+  "tags": [
+   "Meta",
+   "Muse",
+   "inteligência artificial",
+   "assistente virtual"
+  ],
+  "pessoa": "",
+  "busca_imagem": "artificial intelligence smartphone",
+  "criado": "2026-12-03T15:24:50.359060+00:00",
+  "slug": "meta-lanca-muse-agente-de-ia-pessoal-no-brasil-com-uso-gratuito-4310ee",
+  "fonte": "Estadão",
+  "link": "https://www.estadao.com.br/tecmundo/produto-e-review/meta-lancamento-agente-ia-muse-brasil/",
+  "categoria": "em-alta",
+  "data": "2026-12-03T14:50:00+00:00",
+  "titulo_original": "Meta lança agente de IA pessoal Muse no Brasil com uso grátis",
+  "post": null,
+  "imagem": "",
+  "credito": "",
+  "credito_link": ""
+ },
+ "https://www.estadao.com.br/tecmundo/produto-e-review/site-vaza-as-quatro-cores-disponiveis-para-o-galaxy-s27/": {
+  "publicar": true,
+  "titulo": "Galaxy S27 deve ter quatro cores, segundo vazamento de registros alfandegários",
+  "linha_fina": "Modelos básicos devem chegar em preto, azul, rosa-claro e branco, com bordô reservado aos Pro e Ultra",
+  "paragrafos": [
+   "Um vazamento divulgado pelo site SammyGuru indica que os futuros Galaxy S27 e Galaxy S27+ devem chegar com pelo menos quatro cores: preto, azul, rosa-claro e branco. A informação veio de registros comerciais alfandegários, nos quais as tonalidades aparecem ligadas ao código SM-S952U, identificado anteriormente como a versão básica do Galaxy S27 para os Estados Unidos.",
+   "Ainda segundo o vazamento, a Samsung costuma usar a mesma paleta na versão Plus, por isso a expectativa é que o S27+ receba os mesmos acabamentos. As cores dos Galaxy S27 Pro e S27 Ultra ainda não foram reveladas.",
+   "Papéis de parede vazados pelo mesmo site reforçam a possibilidade, já que a Samsung costuma combinar as cores dos aparelhos com os wallpapers. Esses arquivos mostram ainda uma quinta opção, o bordô, que não deve aparecer nos modelos básicos e ficaria restrita aos Pro e Ultra.",
+   "Nos demais aspectos, as maiores mudanças devem aparecer no Galaxy S27 Ultra e no inédito S27 Pro, com câmera principal de 200 MP e possível troca do layout vertical de lentes por uma plataforma horizontal. Os Galaxy S27 devem ser apresentados oficialmente em janeiro de 2027, no evento Galaxy Unpacked."
+  ],
+  "tags": [
+   "Galaxy S27",
+   "Samsung",
+   "vazamento",
+   "celulares"
+  ],
+  "pessoa": "",
+  "busca_imagem": "smartphone colors display",
+  "criado": "2026-12-03T15:24:50.359060+00:00",
+  "slug": "galaxy-s27-deve-ter-quatro-cores-segundo-vazamento-de-registros-alfand-34e088",
+  "fonte": "Estadão",
+  "link": "https://www.estadao.com.br/tecmundo/produto-e-review/site-vaza-as-quatro-cores-disponiveis-para-o-galaxy-s27/",
+  "categoria": "em-alta",
+  "data": "2026-12-03T14:40:00+00:00",
+  "titulo_original": "Site vaza as quatro cores disponíveis para o Galaxy S27",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/3946/15709725505_1d2a95fb3c_b.jpg",
+  "credito": "Foto: Janitors / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/65265630@N03/15709725505"
+ },
+ "https://vejasp.abril.com.br/cidades/torcedor-do-santos-morre-apos-confronto-com-botafoguenses-na-rod-dos-imigrantes/": {
+  "recusado": true,
+  "criado": "2026-12-03T15:24:50.359060+00:00"
+ },
+ "https://www.cbf.com.br/selecao-brasileira/noticias/copa-mundo-sub17/a/lucca-caramico-conta-experiencia-na-copa-do-mundo-sub-17-e-analisa-evolucao-da-equipe": {
+  "recusado": true,
+  "criado": "2026-12-03T15:24:50.359060+00:00"
+ },
+ "https://www.dust2.com.br/noticias/80519/100-thieves-perde-invencibilidade-na-d2-mas-avanca-para-stage-3": {
+  "recusado": true,
+  "criado": "2026-12-03T15:24:50.359060+00:00"
  }
 }
