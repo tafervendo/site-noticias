@@ -14874,5 +14874,51 @@
  "https://www1.folha.uol.com.br/mercado/2026/12/petrobras-eleva-preco-medio-do-querosene-de-aviacao-para-distribuidoras-em-08-em-dezembro.shtml": {
   "recusado": true,
   "criado": "2026-12-03T10:13:34.539299+00:00"
+ },
+ "https://www.terra.com.br/diversao/gente/felipe-araujo-se-intromete-em-polemica-do-cantor-jorge-com-o-filho-e-solta-os-cachorros-nao-e,2d8ad2c44b8b600b5b11d4b1fa3fb70f0kyc4gox.html": {
+  "recusado": true,
+  "criado": "2026-12-03T12:50:13.341191+00:00"
+ },
+ "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17593787/flamengo-jorginho-abandona-entrevista-questionado-doping-esta-brincadeira": {
+  "recusado": true,
+  "criado": "2026-12-03T12:50:13.341191+00:00"
+ },
+ "https://jornal.usp.br/podcast/momento-cidade-106-como-mapear-ilhas-de-calor-pode-melhorar-a-vida-nas-cidades/": {
+  "recusado": true,
+  "criado": "2026-12-03T12:50:13.341191+00:00"
+ },
+ "https://veja.abril.com.br/politica/entidade-de-servidores-critica-possivel-ida-da-abin-para-o-ministerio-da-justica/": {
+  "publicar": true,
+  "titulo": "Fonacate critica possível ida da Abin para o Ministério da Justiça",
+  "linha_fina": "Entidade que representa mais de 200 mil servidores pede ao presidente Lula que a agência de inteligência continue ligada à Presidência",
+  "paragrafos": [
+   "O Fórum Nacional Permanente de Carreiras Típicas de Estado (Fonacate) demonstrou nesta quarta-feira preocupação com a hipótese de a Abin deixar a Presidência da República e passar a integrar o Ministério da Justiça. Para a entidade, essa mudança poderia afetar a independência técnica e a neutralidade do órgão.",
+   "Segundo o Fonacate, que reúne dezenas de associações e representa mais de 200 mil agentes públicos, manter a agência ligada ao Palácio do Planalto garante uma visão abrangente do Estado, afasta as atividades de inteligência de pressões partidárias e mantém o trabalho dos servidores alinhado ao padrão observado em democracias ocidentais.",
+   "A entidade fez um apelo público ao presidente Lula para que a estrutura atual da Agência Brasileira de Inteligência seja preservada. O pedido surge enquanto o governo discute a reorganização dos ministérios.",
+   "Nesse cenário, o vice-presidente Geraldo Alckmin foi anunciado como responsável pelo futuro Ministério da Segurança Pública, que seria criado a partir do desmembramento da pasta da Justiça. Essa nova pasta terá funções reforçadas pela PEC da Segurança Pública, cuja promulgação pelo Congresso está marcada para esta quinta-feira, às 10h."
+  ],
+  "tags": [
+   "Abin",
+   "Fonacate",
+   "Ministério da Justiça",
+   "Inteligência do Estado"
+  ],
+  "pessoa": "",
+  "busca_imagem": "government building Brasilia",
+  "criado": "2026-12-03T12:50:13.341191+00:00",
+  "slug": "fonacate-critica-possivel-ida-da-abin-para-o-ministerio-da-justica-819b7c",
+  "fonte": "VEJA",
+  "link": "https://veja.abril.com.br/politica/entidade-de-servidores-critica-possivel-ida-da-abin-para-o-ministerio-da-justica/",
+  "categoria": "em-alta",
+  "data": "2026-12-03T12:00:00+00:00",
+  "titulo_original": "Entidade de servidores critica possível ida da Abin para o Ministério da Justiça",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/7060/6942342592_38f2e97470_b.jpg",
+  "credito": "Foto: Estonian Foreign Ministry / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/16941867@N06/6942342592"
+ },
+ "https://mundonegro.inf.br/zeze-motta-conta-como-os-panteras-negras-mudaram-sua-relacao-com-o-cabelo/": {
+  "recusado": true,
+  "criado": "2026-12-03T12:50:13.341191+00:00"
  }
 }
