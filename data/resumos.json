@@ -15901,5 +15901,46 @@
  "https://www1.folha.uol.com.br/cotidiano/2026/12/acidente-entre-caminhao-e-carro-deixa-cinco-mortos-na-dutra-em-sp.shtml": {
   "recusado": true,
   "criado": "2026-12-04T18:01:53.623512+00:00"
+ },
+ "https://blogdogerson.com.br/noticia/acidente-com-dois-obitos-na-ers-115-na-curva-do-s-em-gramado": {
+  "publicar": true,
+  "titulo": "Duas mortes em colisão frontal na Curva do S, em Gramado",
+  "linha_fina": "Motociclista e passageira morreram após batida com um Renault Clio; motorista do carro deu positivo no teste do etilômetro, segundo a PRE",
+  "paragrafos": [
+   "Duas pessoas morreram em uma batida frontal entre uma moto e um carro na noite para a manhã desta sexta-feira, por volta de 0h42, na ERS 115, no trecho conhecido como Curva do S, em Gramado, no Rio Grande do Sul.",
+   "Estavam envolvidos uma Honda CBX 250 Twister vermelha, com placas de Viamão, e um Renault Clio RT 1.6 prateado, emplacado em Gramado. O motociclista, de 33 anos, morreu ainda no local. A passageira, de 30 anos, foi levada ao hospital, onde acabou não resistindo.",
+   "Segundo a Polícia Rodoviária Estadual, o condutor do Clio, de 58 anos, não ficou ferido e aguardava no local quando os agentes chegaram. Ele foi submetido ao teste do etilômetro, que deu resultado positivo para álcool."
+  ],
+  "tags": [
+   "acidente de trânsito",
+   "Gramado",
+   "ERS 115",
+   "Curva do S"
+  ],
+  "pessoa": "",
+  "busca_imagem": "car accident night road",
+  "criado": "2026-12-04T19:41:42.795256+00:00",
+  "slug": "duas-mortes-em-colisao-frontal-na-curva-do-s-em-gramado-cc78c8",
+  "fonte": "Blog do Gerson",
+  "link": "https://blogdogerson.com.br/noticia/acidente-com-dois-obitos-na-ers-115-na-curva-do-s-em-gramado",
+  "categoria": "em-alta",
+  "data": "2026-12-04T19:20:00+00:00",
+  "titulo_original": "Acidente com dois óbitos na ERS 115 na Curva do S em Gramado",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/2651/3708225092_cf0c475c25_b.jpg",
+  "credito": "Foto: PhotoDu.de / CreativeDomainPhotography.com / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/75814942@N00/3708225092"
+ },
+ "https://opetroleo.com.br/marcopolo-pomo4-pode-pagar-r-040-por-acao-em-dividendos-veja-a-projecao-para-dezembro/": {
+  "recusado": true,
+  "criado": "2026-12-04T19:41:42.795256+00:00"
+ },
+ "https://www.omelete.com.br/filmes/duna-parte-3-clipe-anya-taylor-joy-florence-pugh": {
+  "recusado": true,
+  "criado": "2026-12-04T19:41:42.795256+00:00"
+ },
+ "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido": {
+  "recusado": true,
+  "criado": "2026-12-04T19:41:42.795256+00:00"
  }
 }
