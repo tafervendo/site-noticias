@@ -15492,5 +15492,47 @@
  "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/03/jogo-festivo-amigos-narciso-amgios-gabigol-natal-sem-fome.ghtm": {
   "recusado": true,
   "criado": "2026-12-04T08:32:57.104533+00:00"
+ },
+ "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-tem-previsao-de-frio-e-chuva-forte-neste-fim-de-semana.shtml": {
+  "recusado": true,
+  "criado": "2026-12-04T10:08:12.381221+00:00"
+ },
+ "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos": {
+  "recusado": true,
+  "criado": "2026-12-04T10:08:12.381221+00:00"
+ },
+ "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber": {
+  "publicar": true,
+  "titulo": "Décimo terceiro salário: quem tem direito, como é calculado e quando é pago",
+  "linha_fina": "Pagamento segue regras de duas parcelas, com a segunda parcela até 20 de dezembro, e valores variáveis entram no cálculo",
+  "paragrafos": [
+   "O décimo terceiro salário, a chamada gratificação natalina, é garantido a trabalhadores urbanos, rurais e domésticos. Criado em 1962, ele equivale a um pagamento anual que pode ser inteiro ou calculado de acordo com os meses trabalhados.",
+   "Quem ficou empregado o ano inteiro recebe o valor integral. Quem foi contratado no decorrer do ano recebe a parte correspondente aos meses em que trabalhou. A conta usa a remuneração de dezembro e a fração de 1/12 por mês, sendo que quinze dias ou mais no mesmo mês contam como mês cheio. Faltas legais e justificadas não reduzem esse tempo.",
+   "Em regra, o pagamento acontece em duas etapas. A primeira vai de fevereiro a novembro, com prazo limite em 30 de novembro, e equivale à metade do salário do mês anterior. Já a segunda deve ser quitada até 20 de dezembro, descontados INSS e Imposto de Renda quando couber. O patrão também pode pagar tudo de uma vez até 30 de novembro. Para trabalhadores intermitentes, a parcela proporcional sai ao fim de cada período trabalhado, junto com o salário.",
+   "Quando há comissões, horas extras habituais ou adicional noturno, o cálculo muda: a primeira parcela leva em conta a média desses valores variáveis, e a segunda usa a soma até novembro dividida por 11. Até 10 de janeiro do ano seguinte, há um ajuste final com base em todo o ano, e a diferença é paga ou descontada.",
+   "A Inspeção do Trabalho do Ministério do Trabalho e Emprego fiscaliza se o pagamento é feito corretamente e no prazo. Em caso de dúvidas ou irregularidades, o trabalhador pode buscar a Superintendência Regional do Trabalho e Emprego mais perto de casa, ou usar os canais oficiais de atendimento e denúncia, pelo endereço https://denuncia.sit.trabalho.gov.br/home."
+  ],
+  "tags": [
+   "décimo terceiro salário",
+   "gratificação natalina",
+   "direitos trabalhistas"
+  ],
+  "pessoa": "",
+  "busca_imagem": "money payslip calculator",
+  "criado": "2026-12-04T10:08:12.381221+00:00",
+  "slug": "decimo-terceiro-salario-quem-tem-direito-como-e-calculado-e-quando-e-p-5b54db",
+  "fonte": "GOV.BR",
+  "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/decimo-terceiro-salario-saiba-quem-tem-direito-como-calcular-e-quando-receber",
+  "categoria": "em-alta",
+  "data": "2026-12-04T09:30:00+00:00",
+  "titulo_original": "Décimo terceiro salário: saiba quem tem direito, como calcular e quando receber — Ministério do Trabalho e Emprego",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/4850/45086635915_648e09992d_b.jpg",
+  "credito": "Foto: One Click Group UK / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/143716469@N06/45086635915"
+ },
+ "https://www.espn.com.br/mma/ufc/artigo/_/id/17596649/charles-do-bronx-passa-por-procedimento-medico-as-vesperas-do-ufc-335": {
+  "recusado": true,
+  "criado": "2026-12-04T10:08:12.381221+00:00"
  }
 }
