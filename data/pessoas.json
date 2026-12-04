@@ -7762,6 +7762,15 @@
   "nome": "Wesley Safadão",
   "itens": [
    {
+    "titulo": "Anitta, Bell Marques e Wesley Safadão agitam o primeiro dia de Carnatal 2026",
+    "link": "https://gshow.globo.com/carnaval/noticia/anitta-bell-marques-e-wesley-safadao-agitam-o-primeiro-dia-de-carnatal-2026.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-04T05:11:03.709646+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bell_Marques_entrevisa_%28cropped%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Julimar Silva / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Ele cresceu! Filho de Mileide Mihaile e Wesley Safadão completa 16 anos e impressiona pela altura",
     "link": "https://gshow.globo.com/cultura-pop/noticia/ele-cresceu-filho-de-mileide-mihaile-e-wesley-safadao-completa-16-anos-e-impressiona-pela-altura.ghtml",
     "fonte": "Gshow",
@@ -36310,6 +36319,20 @@
     "data": "2026-12-04T02:39:43+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Matthew_Lillard_at_the_2026_New_York_Film_Festival-048.jpg/1280px-Matthew_Lillard_at_the_2026_New_York_Film_Festival-048.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "bell-marques": {
+  "nome": "Bell Marques",
+  "itens": [
+   {
+    "titulo": "Anitta, Bell Marques e Wesley Safadão agitam o primeiro dia de Carnatal 2026",
+    "link": "https://gshow.globo.com/carnaval/noticia/anitta-bell-marques-e-wesley-safadao-agitam-o-primeiro-dia-de-carnatal-2026.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-04T05:11:03.709646+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bell_Marques_entrevisa_%28cropped%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Julimar Silva / CC BY 3.0, via Wikimedia Commons"
    }
   ]
  }
