@@ -113208,5 +113208,321 @@
   }
  ],
  "b:documentary film camera crew": null,
- "b:forest crime scene police": null
+ "b:forest crime scene police": null,
+ "b:comic con convention hall": [
+  {
+   "imagem": "https://live.staticflickr.com/7368/9362882074_fab1e405c0_b.jpg",
+   "credito": "Foto: Gage Skidmore / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/22007612@N05/9362882074"
+  }
+ ],
+ "b:movie theater superhero poster": null,
+ "b:music festival stage night": [
+  {
+   "imagem": "https://live.staticflickr.com/3835/14554982216_0871a2a9c4_b.jpg",
+   "credito": "Foto: be creator / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/119678691@N02/14554982216"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3254/2722387472_a33e60021b_b.jpg",
+   "credito": "Foto: Jamiecat * / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/27330325@N08/2722387472"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3498/3735171010_90582fc99c_b.jpg",
+   "credito": "Foto: Anirudh Koul / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/84856173@N00/3735171010"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3947/15372331468_c8401eafe2_b.jpg",
+   "credito": "Foto: justin / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/35034345586@N01/15372331468"
+  }
+ ],
+ "v:Era do Gelo": {
+  "descricao": "Período geológico de longa duração de diminuição da temperatura na superfície e atmosfera terrestres, resultando na expansão dos mantos de gelo continentais e polares bem como dos glaciares alpinos.",
+  "nasc": null,
+  "morte": null
+ },
+ "b:prehistoric skull archaeology excavation": [
+  {
+   "imagem": "https://live.staticflickr.com/3296/2774874155_3f19e0bed1_b.jpg",
+   "credito": "Foto: gbaku / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/72105154@N00/2774874155"
+  }
+ ],
+ "b:bedroom paint color swatches": null,
+ "v:Fernanda Machado": {
+  "descricao": "atriz brasileira",
+  "nasc": 1980,
+  "morte": null
+ },
+ "p:Fernanda Machado": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fernanda_Machado_New.jpg/1280px-Fernanda_Machado_New.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Rriskin1 / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Fernanda_Machado_New.jpg"
+ },
+ "b:carnival samba parade drums": [
+  {
+   "imagem": "https://live.staticflickr.com/3579/3358545771_68c9fba237_b.jpg",
+   "credito": "Foto: sfmission.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17281186@N00/3358545771"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7358/9437347337_1db86f9203_b.jpg",
+   "credito": "Foto: sfmission.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17281186@N00/9437347337"
+  }
+ ],
+ "b:woman gym workout weights": [
+  {
+   "imagem": "https://live.staticflickr.com/3641/3483630555_3f0ba06d7b_b.jpg",
+   "credito": "Foto: istolethetv / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124401641@N01/3483630555"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5341/7239612850_25b35b6050_b.jpg",
+   "credito": "Foto: USAG-Humphreys / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31687107@N07/7239612850"
+  }
+ ],
+ "b:fantasy movie premiere panel": null,
+ "b:orchid plant apartment window": [
+  {
+   "imagem": "https://live.staticflickr.com/5350/7084175749_3c27ea7b6d_b.jpg",
+   "credito": "Foto: blumenbiene / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47439717@N05/7084175749"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7266/7084175737_334de8818f_b.jpg",
+   "credito": "Foto: blumenbiene / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47439717@N05/7084175737"
+  }
+ ],
+ "b:telescope galaxy milky way": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/53989782746_0e027eebc9_b.jpg",
+   "credito": "Foto: James Webb Space Telescope / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50785054@N03/53989782746"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7872/47280809292_b53f5e7924_b.jpg",
+   "credito": "Foto: NASA Goddard Photo and Video / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/24662369@N07/47280809292"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7026/6850837169_ed784d465f_b.jpg",
+   "credito": "Foto: Image Editor / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/11304375@N07/6850837169"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/48127210426_805ed936f0_b.jpg",
+   "credito": "Foto: NASA Goddard Photo and Video / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/24662369@N07/48127210426"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5338/17754652960_7875ae0352_b.jpg",
+   "credito": "Foto: NASA Goddard Photo and Video / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/24662369@N07/17754652960"
+  }
+ ],
+ "b:electoral court gavel brasilia": null,
+ "b:acoustic guitar brazil": [
+  {
+   "imagem": "https://live.staticflickr.com/7136/7577824256_4872304a93_b.jpg",
+   "credito": "Foto: FranciscoBeriao / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/63490643@N06/7577824256"
+  },
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2xyL3drODYzMzQ5MTEtaW1hZ2UuanBn.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/8718238/photo-image-vintage-hand-public-domain"
+  }
+ ],
+ "b:broken foot cast crutches": null,
+ "b:glass of water night": [
+  {
+   "imagem": "https://live.staticflickr.com/8015/7489281064_29565164ea_b.jpg",
+   "credito": "Foto: Dimitry B / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/61533954@N00/7489281064"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3922/14470639002_2681c481b4_b.jpg",
+   "credito": "Foto: mripp / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/56218409@N03/14470639002"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1656/23767691300_22e129273f_b.jpg",
+   "credito": "Foto: Giuseppe Milo (www.pixael.com) / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/87690240@N03/23767691300"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8501/8320640469_31e8190123_b.jpg",
+   "credito": "Foto: Dimitry B / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/61533954@N00/8320640469"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7059/6895706819_1a97a589d1_b.jpg",
+   "credito": "Foto: GollyGforce - Living My Worst Nightmare / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/20581458@N00/6895706819"
+  }
+ ],
+ "b:dance video camera ring light": null,
+ "b:soccer ball stadium money": [
+  {
+   "imagem": "https://live.staticflickr.com/8254/8693392777_934e2b7172_b.jpg",
+   "credito": "Foto: Gareth1953 All Right Now / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40837632@N05/8693392777"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8401/8694349798_be2df4ea4b_b.jpg",
+   "credito": "Foto: Gareth1953 All Right Now / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40837632@N05/8694349798"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3010/3006937755_e4c7bbc7c3_b.jpg",
+   "credito": "Foto: George M. Groutas / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22083482@N03/3006937755"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3040/3007699518_83fe48b589_b.jpg",
+   "credito": "Foto: George M. Groutas / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22083482@N03/3007699518"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8116/8693235533_d75986a0a6_b.jpg",
+   "credito": "Foto: Gareth1953 All Right Now / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40837632@N05/8693235533"
+  }
+ ],
+ "b:air conditioner wall room": [
+  {
+   "imagem": "https://live.staticflickr.com/2781/4051437600_7f08e6283e_b.jpg",
+   "credito": "Foto: takomabibelot / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/38782010@N00/4051437600"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3360/3549642214_3d4d088f78_b.jpg",
+   "credito": "Foto: skeddy in NYC / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/63854529@N00/3549642214"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7480/15886328508_68241f4c99_b.jpg",
+   "credito": "Foto: lesliepear / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/93224592@N00/15886328508"
+  }
+ ],
+ "b:airplane wing clouds sky": [
+  {
+   "imagem": "https://live.staticflickr.com/2869/10720103175_bfeced04bd_b.jpg",
+   "credito": "Foto: skyseeker / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40422902@N00/10720103175"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7769/17574894754_a9ab7e4ec5_b.jpg",
+   "credito": "Foto: Lenny K Photography / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/57527070@N06/17574894754"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5081/5275798472_fd3bb184e8_b.jpg",
+   "credito": "Foto: K. M. Gong / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/8802742@N02/5275798472"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7015/6592161589_fcaa27b00c_b.jpg",
+   "credito": "Foto: Fraser Mummery / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/73014677@N05/6592161589"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2041/1948273268_26e664b901_b.jpg",
+   "credito": "Foto: Swami Stream / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21063397@N00/1948273268"
+  }
+ ],
+ "b:lip balm sunscreen beach": null,
+ "b:inheritance documents signing lawyer": null,
+ "b:artificial intelligence humanoid face": null,
+ "b:family dinner table brazil": [
+  {
+   "imagem": "https://live.staticflickr.com/53/124908143_2f8933970b_b.jpg",
+   "credito": "Foto: 416style / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/20532289@N00/124908143"
+  }
+ ],
+ "b:elderly man weightlifting dumbbell gym": null,
+ "b:documentary film camera reel": null,
+ "b:dark forest night crime scene": [
+  {
+   "imagem": "https://live.staticflickr.com/7565/15969408432_a2030c7fe4_b.jpg",
+   "credito": "Foto: kismihok / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/91702123@N00/15969408432"
+  }
+ ],
+ "b:stadium concert crowd night": [
+  {
+   "imagem": "https://live.staticflickr.com/1071/633765505_776ad53a64_b.jpg",
+   "credito": "Foto: rp72 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/23981060@N00/633765505"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/77/201079617_60f55b7839_b.jpg",
+   "credito": "Foto: michale / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/95286689@N00/201079617"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3321/3286021531_7403b16dae_b.jpg",
+   "credito": "Foto: Canon in 2D / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/16462767@N00/3286021531"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1335/612994261_1cbfec31ea_b.jpg",
+   "credito": "Foto: Goldmund100 / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/13016192@N00/612994261"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2383/5788724711_6cdf742509_b.jpg",
+   "credito": "Foto: Walmart Corporate / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50128414@N05/5788724711"
+  }
+ ],
+ "b:beach tents camping sand sunset": [
+  {
+   "imagem": "https://live.staticflickr.com/4016/4238573926_9bb2d79e21_b.jpg",
+   "credito": "Foto: osseous / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10787737@N02/4238573926"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8442/7962474612_bf2baf67c0_b.jpg",
+   "credito": "Foto: t3rmin4t0r / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/46888841@N00/7962474612"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2765/4237788145_5871df9f19_b.jpg",
+   "credito": "Foto: osseous / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10787737@N02/4237788145"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8191/8087972981_c35261c7ff_b.jpg",
+   "credito": "Foto: Zach Dischner / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/35557234@N07/8087972981"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2852/9378969503_cee15d99b4_b.jpg",
+   "credito": "Foto: Photography by Daniel Rodriguez / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10256071@N04/9378969503"
+  }
+ ],
+ "b:gavel judge courtroom wooden": null,
+ "b:university students studying": [
+  {
+   "imagem": "https://live.staticflickr.com/7033/6781695611_183df1db59_b.jpg",
+   "credito": "Foto: Debarshi Ray / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/39423133@N04/6781695611"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3847/14610572866_1c25d704bb_b.jpg",
+   "credito": "Foto: n_sapiens / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/27505428@N06/14610572866"
+  }
+ ]
 }
