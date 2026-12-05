@@ -10077,6 +10077,15 @@
   "nome": "Zé Felipe",
   "itens": [
    {
+    "titulo": "Após perrengue de Leonardo, Zé Felipe diz que avião dele bateu no de Virginia",
+    "link": "https://www.uol.com.br/splash/noticias/2026/12/04/ze-felipe-diz-que-aviao-dele-encostou-no-de-virginia-em-hangar-de-goiania.ghtm",
+    "fonte": "UOL",
+    "categoria": "em-alta",
+    "data": "2026-12-05T09:10:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Zé Felipe conta que seu avião bateu no de Virginia Fonseca e relata susto: 'Nunca tinha visto'",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/ze-felipe-conta-que-seu-aviao-bateu-no-de-virginia-fonseca-e-relata-susto-nunca-tinha-visto.ghtml",
     "fonte": "Gshow",
@@ -10604,15 +10613,6 @@
     "fonte": "Terra",
     "categoria": "televisao",
     "data": "2026-11-19T14:09:24+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Zé Felipe coloca influenciadora famosa como 'acompanhante' em evento; saiba quem é",
-    "link": "https://www.terra.com.br/diversao/gente/ze-felipe-coloca-influenciadora-famosa-como-acompanhante-em-evento-saiba-quem-e,d68e97661632ec7723f33fd911c4fc371qcr9oj4.html",
-    "fonte": "Terra",
-    "categoria": "virais",
-    "data": "2026-11-18T20:19:41+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
    }
@@ -38414,6 +38414,20 @@
     "fonte": "CBF",
     "categoria": "em-alta",
     "data": "2026-12-05T05:40:00+00:00",
+    "imagem": "",
+    "credito": ""
+   }
+  ]
+ },
+ "weverton": {
+  "nome": "Weverton",
+  "itens": [
+   {
+    "titulo": "Copa do Brasil: Gratidão do Palmeiras a Weverton pode custar R$ 44 milhões",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/copa-do-brasil-gratidao-do-palmeiras-a-weverton-pode-custar-r-44-milhoes.ghtm",
+    "fonte": "UOL",
+    "categoria": "em-alta",
+    "data": "2026-12-05T09:10:00+00:00",
     "imagem": "",
     "credito": ""
    }
