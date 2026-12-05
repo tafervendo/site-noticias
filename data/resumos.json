@@ -17083,5 +17083,44 @@
   "imagem": "https://live.staticflickr.com/7024/6675133811_0d579b6b80_b.jpg",
   "credito": "Foto: Jeff Rowley Big Wave Surfer / CC BY 2.0",
   "credito_link": "https://www.flickr.com/photos/74040983@N03/6675133811"
+ },
+ "https://14news.com.br/obituario/jose-fernandes/": {
+  "recusado": true,
+  "criado": "2026-12-05T23:15:44.886472+00:00"
+ },
+ "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17604815/corinthians-seedorf-defende-yuri-alberto-e-revela-a-espn-quem-o-decepciona-apos-pedido-de-rescisao": {
+  "recusado": true,
+  "criado": "2026-12-05T23:15:44.886472+00:00"
+ },
+ "https://www.cartacapital.com.br/toquetec/gigantes-da-tecnologia-unem-forcas-para-blindar-dados-contra-ameacas-da-inteligencia-artificial/": {
+  "publicar": true,
+  "titulo": "Gigantes da tecnologia pedem criptografia mais forte contra riscos da IA",
+  "linha_fina": "Amazon, Apple, Google, Microsoft e outras empresas defendem migração para padrões pós-quânticos após alerta da NSA",
+  "paragrafos": [
+   "Um grupo de grandes empresas de tecnologia dos Estados Unidos, entre elas Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle, divulgou um comunicado conjunto em que defende a adoção mais rápida de métodos avançados de criptografia. A movimentação acontece depois de alertas de agências governamentais americanas sobre ameaças à segurança de dados ligadas ao avanço da inteligência artificial.",
+   "A NSA, agência de segurança nacional dos EUA, afirmou que descobertas recentes, sem detalhes divulgados, representam um risco relevante para os sistemas criptográficos que protegem dados sensíveis e infraestruturas essenciais. Em outra nota, a NSA, a CISA e o Escritório do Diretor Nacional de Cibersegurança reforçaram a preocupação e disseram que a capacidade de modelos de IA de ponta resolverem problemas matemáticos tem efeitos concretos para a segurança digital.",
+   "Circularam rumores de que modelos de IA da Anthropic teriam violado um padrão crítico de criptografia. A própria empresa, criadora do Claude, negou isso e disse que seus modelos internos apenas apontaram falhas de segurança em criptografia pós-quântica, sem quebrar nada por completo. A CISA, depois de ouvir empresas de tecnologia dos EUA, afirmou que os avanços recentes não representam uma ameaça imediata e generalizada, mas recomendou atualizar a infraestrutura digital e as defesas de cibersegurança.",
+   "A criptografia pós-quântica é um conjunto de algoritmos feitos para resistir a computadores quânticos, que, quando estiverem plenamente desenvolvidos, poderão quebrar a proteção usada hoje em bancos e comunicações. O NIST, instituto de padrões dos EUA, lidera a definição desses novos algoritmos. A coalizão apoia a orientação do governo para que as organizações migrem para eles o quanto antes.",
+   "O CEO da Cloudflare, Matthew Prince, afirmou publicamente que a situação é urgente e que a migração para padrões pós-quânticos precisa acontecer agora, sem dar detalhes sobre o que foi identificado."
+  ],
+  "tags": [
+   "criptografia pós-quântica",
+   "segurança digital",
+   "inteligência artificial",
+   "NSA"
+  ],
+  "pessoa": "",
+  "busca_imagem": "digital encryption padlock",
+  "criado": "2026-12-05T23:15:44.886472+00:00",
+  "slug": "gigantes-da-tecnologia-pedem-criptografia-mais-forte-contra-riscos-da-b67711",
+  "fonte": "CartaCapital",
+  "link": "https://www.cartacapital.com.br/toquetec/gigantes-da-tecnologia-unem-forcas-para-blindar-dados-contra-ameacas-da-inteligencia-artificial/",
+  "categoria": "em-alta",
+  "data": "2026-12-05T22:40:00+00:00",
+  "titulo_original": "Gigantes da tecnologia unem forças para blindar dados contra ameaças da inteligência artificial",
+  "post": null,
+  "imagem": "",
+  "credito": "",
+  "credito_link": ""
  }
 }
