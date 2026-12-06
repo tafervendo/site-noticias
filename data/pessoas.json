@@ -39752,5 +39752,33 @@
     "credito": ""
    }
   ]
+ },
+ "charles-do-bronx": {
+  "nome": "Charles do Bronx",
+  "itens": [
+   {
+    "titulo": "VÍDEO: BRUTAL! Sósia de Alex Poatan aplica nocaute devastador em analista de Charles do Bronx no Money Moicano MMA 2",
+    "link": "https://www.superlutas.com.br/noticias/386285/video-brutal-sosia-alex-poatan-aplica-nocaute-devastador-analista-charles-do-bronx-money-moicano-mma-2/",
+    "fonte": "Super Lutas",
+    "categoria": "em-alta",
+    "data": "2026-12-06T03:00:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/05/Charles_do_Bronxs_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Renan Silva / CC0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "pitty": {
+  "nome": "Pitty",
+  "itens": [
+   {
+    "titulo": "Pitty, George Israel e Entre Rulos agitam a agenda cultural",
+    "link": "https://www.correiodopovo.com.br/arteagenda/pitty-george-israel-e-entre-rulos-agitam-a-agenda-cultural-1.1770306",
+    "fonte": "Correio do Povo",
+    "categoria": "em-alta",
+    "data": "2026-12-06T01:10:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/64/George_Israel.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Grock9 / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
  }
 }
