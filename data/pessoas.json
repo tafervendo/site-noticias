@@ -10146,6 +10146,15 @@
   "nome": "Poliana Abritta",
   "itens": [
    {
+    "titulo": "6 dígitos? O valor faraônico do salário de Poliana Abritta no Fantástico",
+    "link": "https://tvfoco.uai.com.br/valor-faraonico-salario-poliana-abritta-fantastico/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-06T10:30:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/ce/100_anos_do_Grupo_Globo_e_60_anos_da_Rede_Globo_20_%28Poliana_Abritta%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Senado Federal / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Quem são os filhos de Poliana Abritta? Aos 51 anos, apresentadora do ‘Fantástico’ é mãe de trigêmeos",
     "link": "https://caras.com.br/atualidades/quem-sao-os-filhos-de-poliana-abritta-aos-51-anos-apresentadora-do-fantastico-e-mae-de-trigemeos.phtml",
     "fonte": "Caras",
@@ -16505,6 +16514,15 @@
  "clara-moneke": {
   "nome": "Clara Moneke",
   "itens": [
+   {
+    "titulo": "Clara Moneke conta como ela e Breno Ferreira lidam com assédios e cantadas dos fãs",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/clara-moneke-conta-como-ela-e-brenno-ferreira-lidam-com-assedios-e-cantadas-dos-fas.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-06T10:51:36.177236+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Clara_Moneke_2024.jpg/1280px-Clara_Moneke_2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Juliano Floss questiona colegas sobre mau hálito após cenas com Clara Moneke",
     "link": "https://f5.folha.uol.com.br/celebridades/2026/12/juliano-floss-questiona-colegas-sobre-mau-halito-apos-cenas-com-clara-moneke.shtml",
@@ -34515,6 +34533,15 @@
   "nome": "Breno Ferreira",
   "itens": [
    {
+    "titulo": "Clara Moneke conta como ela e Breno Ferreira lidam com assédios e cantadas dos fãs",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/clara-moneke-conta-como-ela-e-brenno-ferreira-lidam-com-assedios-e-cantadas-dos-fas.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-06T10:51:36.177236+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Clara_Moneke_2024.jpg/1280px-Clara_Moneke_2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Breno Ferreira e Clara Moneke sonham em casar e ter filhos: 'Time de futebol'",
     "link": "https://gshow.globo.com/cultura-pop/noticia/breno-ferreira-e-clara-moneke-sonham-em-casar-e-ter-filhos-time-de-futebol.ghtml",
     "fonte": "Gshow",
@@ -34523,7 +34550,8 @@
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Clara_Moneke_2024.jpg/1280px-Clara_Moneke_2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "gleisi-hoffmann": {
   "nome": "Gleisi Hoffmann",
