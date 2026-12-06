@@ -17463,5 +17463,42 @@
  "https://www.dust2.com.br/noticias/80703/atual-campea-falcons-e-eliminada-do-major-veja-resumo-do-dia": {
   "recusado": true,
   "criado": "2026-12-06T11:46:44.638260+00:00"
+ },
+ "https://www.gov.br/coaf/pt-br/assuntos/noticias/ultimas-noticias/coaf-sedia-iii-workshop-sub-regional-do-grupo-el-pacto-em-brasilia": {
+  "recusado": true,
+  "criado": "2026-12-06T12:58:26.011778+00:00"
+ },
+ "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/flamengo-se-anima-com-jardine-e-debate-tempo-de-contrato-de-olho-na-eleicao.ghtm": {
+  "publicar": true,
+  "titulo": "Flamengo se anima com André Jardine e discute prazo de contrato",
+  "linha_fina": "Clube quer vínculo de um ano para alinhar com o fim do mandato de Bap, enquanto a eleição do clube está marcada para o fim de 2027",
+  "paragrafos": [
+   "O Flamengo ficou satisfeito com os primeiros contatos com André Jardine, mas ainda discute os termos para fechar com o treinador, segundo apuração do UOL.",
+   "O principal ponto em aberto é a duração do vínculo. A diretoria planeja inicialmente um acordo de 12 meses, prazo que leva em conta o término do mandato do presidente Luiz Eduardo Baptista, o Bap, ao fim da próxima temporada. A reportagem também lembra que a eleição presidencial do clube deve acontecer no fim de 2027, o que pesa nessa definição.",
+   "Segundo o UOL, Jardine não descarta um compromisso mais longo, desde que as condições sejam atraentes. Uma das alternativas em estudo é firmar o contrato até o final de 2027 e incluir uma cláusula de renovação.",
+   "Os dois últimos trabalhos de Jardine também começaram com contratos de um ano, no Shabab Al-Ahli, dos Emirados Árabes Unidos, e no América, do México. Até o momento, ainda faltam acertos sobre o projeto esportivo e os valores financeiros."
+  ],
+  "tags": [
+   "Flamengo",
+   "André Jardine",
+   "contrato de treinador"
+  ],
+  "pessoa": "André Jardine",
+  "busca_imagem": "football coach stadium",
+  "criado": "2026-12-06T12:58:26.011778+00:00",
+  "slug": "flamengo-se-anima-com-andre-jardine-e-discute-prazo-de-contrato-a1c568",
+  "fonte": "UOL",
+  "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/flamengo-se-anima-com-jardine-e-debate-tempo-de-contrato-de-olho-na-eleicao.ghtm",
+  "categoria": "em-alta",
+  "data": "2026-12-06T12:20:00+00:00",
+  "titulo_original": "Flamengo se anima com Jardine e debate tempo de contrato de olho na eleição",
+  "post": null,
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Blackpool_supporters_coach_at_Wembley_Stadium_-_geograph.org.uk_-_2963540.jpg/1280px-Blackpool_supporters_coach_at_Wembley_Stadium_-_geograph.org.uk_-_2963540.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Terry Robinson / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Blackpool_supporters_coach_at_Wembley_Stadium_-_geograph.org.uk_-_2963540.jpg"
+ },
+ "https://www.aracaju.se.gov.br/noticias/120820/prefeita-emilia-decreta-ponto-facultativo-nesta-segunda-feira-7": {
+  "recusado": true,
+  "criado": "2026-12-06T12:58:26.011778+00:00"
  }
 }
