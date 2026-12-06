@@ -1294,6 +1294,15 @@
   "nome": "Ivete Sangalo",
   "itens": [
    {
+    "titulo": "Ivete Sangalo e Bell Marques puxam trios no último dia de Carnatal 2026",
+    "link": "https://gshow.globo.com/carnaval/noticia/ivete-sangalo-e-bell-marques-puxam-trios-no-ultimo-dia-de-carnatal-2026.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-06T08:50:21.763846+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg/1280px-Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "De vestido e bota, filha de Ivete Sangalo canta na escola; veja reação da cantora e de Marcelo",
     "link": "https://contigo.com.br/noticias/famosos/de-vestido-e-bota-filha-de-ivete-sangalo-canta-na-escola-veja-reacao-da-cantora-e-de-marcelo.phtml",
     "fonte": "Contigo",
@@ -29006,6 +29015,15 @@
   "nome": "Léo Foguete",
   "itens": [
    {
+    "titulo": "Léo Foguete revela 'operação de guerra' para lançar álbum durante o 'Dança dos Famosos': 'Quarto de hotel virou estúdio'",
+    "link": "https://www.terra.com.br/diversao/musica/meu-sonora/leo-foguete-revela-operacao-de-guerra-para-lancar-album-durante-o-danca-dos-famosos-quarto-de-hotel-virou-estudio,8f3660c0273f580300eb326bdd4520f9nbpfx02c.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-06T08:00:28+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/41/L%C3%A9o_Foguete_-_Arrai%C3%A1_do_Povo_-_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Governo de Sergipe / CC BY 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Léo Foguete improvisa estúdio em quarto de hotel e grava álbum durante temporada no Rio: 'Muitas vezes sem dormir'",
     "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/leo-foguete-improvisa-estudio-em-quarto-de-hotel-e-grava-album-durante-temporada-no-rio-muitas-vezes-sem-dormir.ghtml",
     "fonte": "Quem",
@@ -38745,6 +38763,15 @@
   "nome": "Bell Marques",
   "itens": [
    {
+    "titulo": "Ivete Sangalo e Bell Marques puxam trios no último dia de Carnatal 2026",
+    "link": "https://gshow.globo.com/carnaval/noticia/ivete-sangalo-e-bell-marques-puxam-trios-no-ultimo-dia-de-carnatal-2026.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-06T08:50:21.763846+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg/1280px-Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Anitta, Bell Marques e Wesley Safadão agitam o primeiro dia de Carnatal 2026",
     "link": "https://gshow.globo.com/carnaval/noticia/anitta-bell-marques-e-wesley-safadao-agitam-o-primeiro-dia-de-carnatal-2026.ghtml",
     "fonte": "Gshow",
@@ -38753,7 +38780,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bell_Marques_entrevisa_%28cropped%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Julimar Silva / CC BY 3.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "carlos-vereza": {
   "nome": "Carlos Vereza",
