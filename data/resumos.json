@@ -17675,5 +17675,62 @@
  "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17606124/quanto-palmeiras-receber-patrocinador-estreia-gremio-copa-do-brasil": {
   "recusado": true,
   "criado": "2026-12-06T18:48:15.458223+00:00"
+ },
+ "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17605810/stjd-descarta-denuncia-gremio-mirassol-botafogo-brasileirao": {
+  "recusado": true,
+  "criado": "2026-12-06T19:52:39.253959+00:00"
+ },
+ "https://www.vgnoticias.com.br/esportes/palmeiras-tem-r-315-milhoes-a-receber-da-fifa-time-cobra-valor/156017": {
+  "recusado": true,
+  "criado": "2026-12-06T19:52:39.253959+00:00"
+ },
+ "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/islandia-vence-portugal-e-conquista-vaga-inedita-na-copa-do-mundo-feminina/": {
+  "recusado": true,
+  "criado": "2026-12-06T19:52:39.253959+00:00"
+ },
+ "https://internacional.com.br/videos/c/melhores-momentos-do-titulo-do-celeiro-de-ases-na-copa-sul-sub-20": {
+  "recusado": true,
+  "criado": "2026-12-06T19:52:39.253959+00:00"
+ },
+ "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/06/gremio-muda-esquema-e-palmeiras-repete-estrategia-em-final-veja-escalacoes.htm": {
+  "publicar": true,
+  "titulo": "Palmeiras e Grêmio decidem Copa do Brasil em jogo único em Brasília",
+  "linha_fina": "Partida neste domingo (6), às 16h, no Mané Garrincha, marca a primeira final de jogo único do torneio",
+  "paragrafos": [
+   "Palmeiras e Grêmio entram em campo neste domingo (6), às 16h (de Brasília), no Estádio Mané Garrincha, em Brasília, para decidir a Copa do Brasil. Pela primeira vez, o título será definido em uma final de jogo único.",
+   "O Palmeiras repete a formação que venceu o Estudiantes e conquistou a Libertadores na semana passada. A única mudança é a entrada de Arthur na vaga de Piquerez, que se recupera de lesão na coxa. Paulinho, com trauma na panturrilha, está fora. Abel Ferreira busca o terceiro título da temporada.",
+   "O Grêmio, comandado por Renato Gaúcho, aposta em cinco defensores para dar mais solidez ao setor defensivo. Wallace volta após cumprir suspensão contra o Mirassol, e a equipe não tem desfalques para a decisão.",
+   "Os dois clubes estão entre os maiores campeões da competição. O Grêmio tenta chegar à sexta taça e igualar o Cruzeiro no topo do ranking, enquanto o Palmeiras busca o quinto título."
+  ],
+  "tags": [
+   "Copa do Brasil",
+   "Palmeiras",
+   "Grêmio",
+   "final"
+  ],
+  "pessoa": "",
+  "busca_imagem": "soccer stadium night",
+  "criado": "2026-12-06T19:52:39.253959+00:00",
+  "slug": "palmeiras-e-gremio-decidem-copa-do-brasil-em-jogo-unico-em-brasilia-9e9dbd",
+  "fonte": "UOL",
+  "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/06/gremio-muda-esquema-e-palmeiras-repete-estrategia-em-final-veja-escalacoes.htm",
+  "categoria": "em-alta",
+  "data": "2026-12-06T19:20:00+00:00",
+  "titulo_original": "Grêmio muda esquema e Palmeiras repete estratégia em final; veja escalações",
+  "post": {
+   "tipo": "x",
+   "url": "https://twitter.com/Palmeiras/status/2129636779506688451"
+  },
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Toyota_Stadium_Night_Game.jpg/1280px-Toyota_Stadium_Night_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: TylerDurdenXXX / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Toyota_Stadium_Night_Game.jpg"
+ },
+ "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/06/fifa-apresenta-zanara-mascote-da-copa-feminina.ghtm": {
+  "recusado": true,
+  "criado": "2026-12-06T19:52:39.253959+00:00"
+ },
+ "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-vai-exibir-final-da-copa-intercontinental-mesmo-se-o-palmeiras-nao-jogar-contra-o-psg.shtml": {
+  "recusado": true,
+  "criado": "2026-12-06T19:52:39.253959+00:00"
  }
 }
