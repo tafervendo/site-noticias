@@ -3965,6 +3965,24 @@
   "nome": "Sylvester Stallone",
   "itens": [
    {
+    "titulo": "Após cancelar participação na CCXP, Sylvester Stallone manda recado; veja vídeo",
+    "link": "https://gshow.globo.com/cultura-pop/noticia/apos-cancelar-participacao-sylvester-stallone-manda-recado-na-ccxp26-veja-video.ghtml",
+    "fonte": "Gshow",
+    "categoria": "virais",
+    "data": "2026-12-06T00:16:35.394075+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: The White House / Public domain, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Palco da CCXP tem Samuel L. Jackson e, ausente, recado de Sylvester Stallone no telão; vídeos",
+    "link": "https://revistaquem.globo.com/eventos/noticia/2026/12/samuel-l-jackson-surpreende-fas-com-aparicao-no-estande-na-ccxp.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-06T00:16:35.394075+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20251206DT-0472_%283x4_cropped_on_Stallone_with_moderate_headroom%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: The White House / Public domain, via Wikimedia Commons"
+   },
+   {
     "titulo": "Sylvester Stallone cancela sua participação na CCXP em São Paulo neste sábado",
     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/sylvester-stallone-cancela-sua-participacao-na-ccxp-em-sao-paulo-neste-sabado.shtml",
     "fonte": "Folha de S.Paulo",
@@ -39491,6 +39509,34 @@
     "data": "2026-12-05T23:15:44.886472+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ana_Hikari.jpg/1280px-Ana_Hikari.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "david-neres": {
+  "nome": "David Neres",
+  "itens": [
+   {
+    "titulo": "Palmeiras abre conversa com Napoli para contratar David Neres, ex-São Paulo",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/palmeiras-abre-conversa-com-napoli-para-contratar-david-neres-ex-sao-paulo.ghtm",
+    "fonte": "UOL",
+    "categoria": "em-alta",
+    "data": "2026-12-06T00:00:00+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Toyota_Stadium_Night_Game.jpg/1280px-Toyota_Stadium_Night_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: TylerDurdenXXX / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "julia-gama": {
+  "nome": "Júlia Gama",
+  "itens": [
+   {
+    "titulo": "Júlia Gama abre mansão cercada por bosque em Minas e revela detalhes de casamento com empresário",
+    "link": "https://caras.com.br/casa-dos-famosos/julia-gama-abre-mansao-cercada-por-bosque-em-minas-e-revela-detalhes-de-casamento-com-empresario.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-05T23:52:19+00:00",
+    "imagem": "https://live.staticflickr.com/3500/3720789595_a0a8914b6c_b.jpg",
+    "credito": "Foto: ell brown / CC BY 2.0"
    }
   ]
  }
