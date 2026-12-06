@@ -120733,5 +120733,219 @@
  "b:dog heart beating animal": null,
  "b:moisturizer cream jar skincare": null,
  "b:tv show television remote couch": null,
- "b:open book philosophy french cafe": null
+ "b:open book philosophy french cafe": null,
+ "b:colorful candles new year": [
+  {
+   "imagem": "https://live.staticflickr.com/148/349225991_e16fabf9f3_b.jpg",
+   "credito": "Foto: Laenulfean / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/60359963@N00/349225991"
+  }
+ ],
+ "b:blind box toys collectible": [
+  {
+   "imagem": "https://live.staticflickr.com/5229/5674052597_12e1474f0f_b.jpg",
+   "credito": "Foto: Instant Vantage / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/44312356@N04/5674052597"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6138/5946565126_60ca8d5cc4_b.jpg",
+   "credito": "Foto: Instant Vantage / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/44312356@N04/5946565126"
+  }
+ ],
+ "b:moon night sky stars": [
+  {
+   "imagem": "https://live.staticflickr.com/3552/3375174925_19198e67c9_b.jpg",
+   "credito": "Foto: Rupert Taylor-Price / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/38154080@N00/3375174925"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/762/32769732382_8c0786618b_b.jpg",
+   "credito": "Foto: charlieishere@btinternet.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/100915417@N07/32769732382"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3667/9722636907_f21a860289_b.jpg",
+   "credito": "Foto: Jovo Milanovic / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/92878447@N03/9722636907"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/88/228561504_dd80ba704d_b.jpg",
+   "credito": "Foto: fdecomite / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21649179@N00/228561504"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4108/5073271013_f40d4f4b30_b.jpg",
+   "credito": "Foto: Nicholas_T / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/14922165@N00/5073271013"
+  }
+ ],
+ "b:lemon bowl microwave cleaning": null,
+ "v:Mila Moreira": {
+  "descricao": "atriz, escritora, jornalista, apresentadora, empresária e modelo brasileira",
+  "nasc": 1946,
+  "morte": 2021
+ },
+ "b:hair treatment salon products": null,
+ "b:summer wardrobe clothes fashion": [
+  {
+   "imagem": "https://live.staticflickr.com/33/58987235_97b6877fa9_b.jpg",
+   "credito": "Foto: Diego3336 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31018257@N00/58987235"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1301/5187399637_55962a15ff_b.jpg",
+   "credito": "Foto: Ladybird Twill / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/55022911@N06/5187399637"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2474/3681631856_662445a2e5_b.jpg",
+   "credito": "Foto: Creole Sha / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39760496@N05/3681631856"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1944/44256468264_a0b03565b1_b.jpg",
+   "credito": "Foto: Artem Beliaikin / domínio público",
+   "credito_link": "https://www.flickr.com/photos/157635012@N07/44256468264"
+  }
+ ],
+ "b:christmas manicure nails": [
+  {
+   "imagem": "https://live.staticflickr.com/5162/5297632027_7b75f2ffab_b.jpg",
+   "credito": "Foto: Lelê Breveglieri / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52215361@N02/5297632027"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4062/4209924811_eb4d882e0f_b.jpg",
+   "credito": "Foto: Keith Williamson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/34673186@N03/4209924811"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/621/22711191020_7a24a76629_b.jpg",
+   "credito": "Foto: waluntain / domínio público",
+   "credito_link": "https://www.flickr.com/photos/134585064@N05/22711191020"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/614/31209087530_b8cab3d683_b.jpg",
+   "credito": "Foto: BillKasman / domínio público",
+   "credito_link": "https://www.flickr.com/photos/135996425@N04/31209087530"
+  },
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxODM1NzAxLXdpa2ltZWRpYS1pbWFnZS1rb3did290dC5qcGc.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/3284349/free-photo-image-cc0-christmas-conifer"
+  }
+ ],
+ "v:José Rocha": {
+  "descricao": "médico e politico brasileiro, deputado federal da Bahia",
+  "nasc": 1948,
+  "morte": null
+ },
+ "b:passport booklet brazil": null,
+ "b:philosophy book open thinking": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/53615348908_e8bef946d0_b.jpg",
+   "credito": "Foto: jurvetson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124348109@N01/53615348908"
+  }
+ ],
+ "b:wombat close up": [
+  {
+   "imagem": "https://live.staticflickr.com/4057/4656599144_9a4ffe0003_b.jpg",
+   "credito": "Foto: kayadams.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/29326506@N04/4656599144"
+  }
+ ],
+ "b:river flowing stones": [
+  {
+   "imagem": "https://live.staticflickr.com/8024/7168359575_c0012a344d_b.jpg",
+   "credito": "Foto: Ben124. / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/9298216@N08/7168359575"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8241/8646555326_f3effa94d7_b.jpg",
+   "credito": "Foto: 360around / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/92405030@N04/8646555326"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/49/142845984_238a14a5bc_b.jpg",
+   "credito": "Foto: Diego3336 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31018257@N00/142845984"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8578/15931135101_23264e7cfa_b.jpg",
+   "credito": "Foto: Bold Frontiers / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/82955120@N05/15931135101"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/15953332725_621e8b9431_b.jpg",
+   "credito": "Foto: Bold Frontiers / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/82955120@N05/15953332725"
+  }
+ ],
+ "b:elephants herd african savanna": [
+  {
+   "imagem": "https://live.staticflickr.com/97/241654489_fd0470e2dc_b.jpg",
+   "credito": "Foto: Calle v H / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/45882720@N00/241654489"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1105/5116055325_755acde5be_b.jpg",
+   "credito": "Foto: oliver.dodd / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/23262226@N08/5116055325"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/50627864261_a7c1a90958_b.jpg",
+   "credito": "Foto: Ray in Manila / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21186555@N07/50627864261"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/52072216616_a9532e830f_b.jpg",
+   "credito": "Foto: . Ray in Manila / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21186555@N07/52072216616"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1907/30502862557_005503db74_b.jpg",
+   "credito": "Foto: Ray in Manila / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21186555@N07/30502862557"
+  }
+ ],
+ "b:pompeii ruins excavation archaeology": [
+  {
+   "imagem": "https://live.staticflickr.com/8158/7652315546_13ac4849d2_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/7652315546"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/48440525386_361be92b48_b.jpg",
+   "credito": "Foto: Gary Lee Todd, Ph.D. / domínio público",
+   "credito_link": "https://www.flickr.com/photos/101561334@N08/48440525386"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7128/7646325956_35cb498112_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/7646325956"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8026/7646333378_02c4d10a9d_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/7646333378"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7248/7646322230_2e4bb50762_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/7646322230"
+  }
+ ],
+ "b:mold wardrobe closet damp": null,
+ "b:television soap opera tv screen": null,
+ "b:heartbeat monitor animal veterinary": null,
+ "b:carnival samba costume dancer": null,
+ "b:hot shower water skin": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/48664197351_cc5d1e402f_b.jpg",
+   "credito": "Foto: Prim&Prep / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/183079656@N07/48664197351"
+  }
+ ]
 }
