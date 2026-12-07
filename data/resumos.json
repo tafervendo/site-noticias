@@ -18865,5 +18865,77 @@
  "https://engeplus.com.br/noticia/trecho-sul-do-morro-dos-cavalos-e-liberado-apos-acidente": {
   "recusado": true,
   "criado": "2026-12-07T21:56:42.463609+00:00"
+ },
+ "https://www.espn.com.br/futebol/santos/artigo/_/id/17613668/santos-abre-conversar-danilo-monta-operacao-para-contratar-botafogo-palmeiras-entenda-bastidores": {
+  "recusado": true,
+  "criado": "2026-12-07T23:02:22.418555+00:00"
+ },
+ "https://vejario.abril.com.br/beira-mar/patrick-pessoa-camila-pitanga/": {
+  "recusado": true,
+  "criado": "2026-12-07T23:02:22.418555+00:00"
+ },
+ "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-porto-alegre-hoje-veja-como-fica-o-clima-nesta-segunda-feira,d5fc295cdb44ca2b7c24a482a09c1a48q5nce0uw.html": {
+  "publicar": true,
+  "titulo": "Previsão do tempo em Porto Alegre nesta segunda-feira: sol com nuvens e chuva rápida",
+  "linha_fina": "Termômetros variam de 21°C a 31°C na capital gaúcha, com pancadas isoladas ao longo do dia, segundo o Climatempo",
+  "paragrafos": [
+   "Porto Alegre amanhece nesta segunda-feira, 7 de dezembro, com previsão de sol entre algumas nuvens e chuva rápida, de acordo com o Climatempo, com dados consultados às 4h da manhã.",
+   "As temperaturas devem ficar entre 21°C na mínima e 31°C na máxima. A sensação térmica deve variar entre 23°C e 27°C, e a umidade do ar pode oscilar de 57% a 97%, com ventos do sul de cerca de 7 km/h na região urbana.",
+   "Ao longo do dia, a previsão aponta alternância entre períodos de sol e de mais nebulosidade. As chuvas devem ser rápidas e pontuais, deixando o ar úmido na cidade.",
+   "O calor mais forte deve aparecer à tarde, com marcas entre 28°C e 31°C, antes de cair para a faixa de 25°C a 30°C à noite. Por causa da combinação de calor e pancadas passageiras, quem vai circular por vias públicas ou áreas abertas deve redobrar a atenção nas horas de transição entre céu claro e chuva."
+  ],
+  "tags": [
+   "previsão do tempo",
+   "Porto Alegre",
+   "clima hoje"
+  ],
+  "pessoa": "",
+  "busca_imagem": "rain clouds city sky",
+  "criado": "2026-12-07T23:02:22.418555+00:00",
+  "slug": "previsao-do-tempo-em-porto-alegre-nesta-segunda-feira-sol-com-nuvens-e-76fb52",
+  "fonte": "Terra",
+  "link": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-porto-alegre-hoje-veja-como-fica-o-clima-nesta-segunda-feira,d5fc295cdb44ca2b7c24a482a09c1a48q5nce0uw.html",
+  "categoria": "em-alta",
+  "data": "2026-12-07T22:30:00+00:00",
+  "titulo_original": "Previsão do tempo em Porto Alegre hoje: veja como fica o clima nesta segunda-feira",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/2492/5723319724_c68378611c_b.jpg",
+  "credito": "Foto: Matt Biddulph / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/51035707449@N01/5723319724"
+ },
+ "https://veja.abril.com.br/cultura/acidente-mata-nove-musicos-de-banda-gospel-na-tanzania/": {
+  "recusado": true,
+  "criado": "2026-12-07T23:02:22.418555+00:00"
+ },
+ "https://portaldobitcoin.uol.com.br/algorand-dispara-26-enquanto-temor-quantico-abala-mercado-cripto/": {
+  "publicar": true,
+  "titulo": "Algorand sobe 26% em dia de queda do Bitcoin e alerta sobre computação quântica",
+  "linha_fina": "Token ALGO é negociado perto de US$ 0,10, enquanto o Bitcoin cai para a casa dos US$ 51 mil",
+  "paragrafos": [
+   "Na manhã desta quinta-feira (3), o token ALGO, da rede Algorand, disparou 26,9% em meio a uma forte venda no mercado de criptomoedas. O movimento ganhou força em um momento de receio com o avanço da computação quântica e de ataques à criptografia potencializados por inteligência artificial.",
+   "Segundo o CoinGecko, o ALGO chegou a cerca de US$ 0,10, seu maior valor em pelo menos uma semana, mas ainda está mais de 97% abaixo do pico histórico de US$ 3,56. Já o Bitcoin perdeu mais de 10% no período e voltou ao nível de US$ 51 mil, algo que não ocorria desde setembro de 2024. Outro ativo ligado à proteção pós-quântica, o QRL, da Quantum Resistant Ledger, subiu quase 70% e foi a US$ 1,75.",
+   "A agitação começou com um pedido da Agência de Segurança Nacional dos EUA (NSA) para que o país acelere a adoção de criptografia resistente a computadores quânticos. A recomendação veio após avisos de grandes empresas de inteligência artificial sobre fragilidades em alguns sistemas criptográficos. Depois, Amazon, Apple, Google, Microsoft, OpenAI e outras companhias divulgaram nota conjunta apoiando a medida. Por outro lado, autoridades americanas disseram que os avanços recentes não configuram uma ameaça imediata e generalizada, embora a rede do Bitcoin dependa de um tipo de criptografia que, em tese, poderia ser quebrado por um computador quântico potente.",
+   "A Algorand respondeu ao alerta dizendo que já usa criptografia pós-quântica em produção desde 2022, com o esquema Falcon, escolhido pelo NIST, para proteger as State Proofs. A rede também citou testes de transações resistentes a quânticos em 2025 e a criação de contas baseadas em Falcon na mainnet neste ano. Em junho, a Fundação Algorand propôs tornar a rede amplamente resistente até o fim de 2027, com contas híbridas e uma nova forma de sortear validadores.",
+   "Um estudo do Google Quantum AI, de março, citou a Algorand entre os projetos com implementações experimentais iniciais, mas afirmou que a rede ainda não oferece segurança quântica completa. A mesma pesquisa estimou que computadores quânticos futuros poderiam romper a criptografia de curva elíptica do Bitcoin com menos recursos do que se imaginava. A Algorand diz que não aposta em um único algoritmo e prefere a chamada agilidade criptográfica, isto é, adotar novos padrões conforme eles forem definidos."
+  ],
+  "tags": [
+   "Algorand",
+   "criptomoedas",
+   "computação quântica",
+   "Bitcoin"
+  ],
+  "pessoa": "",
+  "busca_imagem": "quantum computer chip",
+  "criado": "2026-12-07T23:02:22.418555+00:00",
+  "slug": "algorand-sobe-26-em-dia-de-queda-do-bitcoin-e-alerta-sobre-computacao-345325",
+  "fonte": "Portal do Bitcoin",
+  "link": "https://portaldobitcoin.uol.com.br/algorand-dispara-26-enquanto-temor-quantico-abala-mercado-cripto/",
+  "categoria": "em-alta",
+  "data": "2026-12-07T22:30:00+00:00",
+  "titulo_original": "Algorand dispara 26% enquanto ameaça quântica abala mercado cripto",
+  "post": null,
+  "imagem": "",
+  "credito": "",
+  "credito_link": ""
  }
 }
