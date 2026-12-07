@@ -128208,5 +128208,71 @@
   "credito": "Foto: Marcos Brandão/Agência Senado / CC BY 2.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Luisa_Mell_cropped.png"
  },
- "b:flood rescue boats": null
+ "b:flood rescue boats": null,
+ "b:shark underwater photography": null,
+ "b:desert rock formation sunset": null,
+ "b:soccer ball juggling": null,
+ "b:school hallway lockers": [
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Marshall_High_School_Hallway_-_DPLA_-_735c08034f8754ee711d0f523048a2fd.jpg/1280px-Marshall_High_School_Hallway_-_DPLA_-_735c08034f8754ee711d0f523048a2fd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Quigley, Joseph E / Public domain, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Marshall_High_School_Hallway_-_DPLA_-_735c08034f8754ee711d0f523048a2fd.jpg"
+  }
+ ],
+ "b:vintage leather jacket auction": null,
+ "p:Rodrigo Lombardi": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rodrigo_Lombardi_em_2021.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Rodrigo_Lombardi_em_2021.jpg"
+ },
+ "b:prison study books": null,
+ "b:children theater stage curtain": null,
+ "b:tv soap opera family drama": null,
+ "b:city cultural center building": null,
+ "b:underground pipes backyard garden": null,
+ "v:Zoológico de São Paulo": {
+  "descricao": "zoológico em São Paulo",
+  "nasc": null,
+  "morte": null
+ },
+ "b:zoo animals visitors entrance": null,
+ "b:reality show tv camera": null,
+ "b:ancient chinese book scholar": null,
+ "b:telenovela drama television set": null,
+ "b:cartoon family animated television": null,
+ "b:new year eve party": null,
+ "b:luxury panettone christmas table": null,
+ "v:Manoel Gomes": {
+  "descricao": "cantor, compositor e candidato a deputado federal brasileiro",
+  "nasc": 1969,
+  "morte": null
+ },
+ "p:Manoel Gomes": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/54/Manoel_Gomes_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Emerson Ceará / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Manoel_Gomes_2026.png"
+ },
+ "v:Coreia do Norte": {
+  "descricao": "país no Leste Asiático",
+  "nasc": null,
+  "morte": null
+ },
+ "b:steakhouse grilled meat restaurant": null,
+ "b:vintage typewriter manuscript pages": null,
+ "b:police officers arrest handcuffs": null,
+ "v:Ana Campagnolo": {
+  "descricao": "política brasileira (1990–)",
+  "nasc": 1990,
+  "morte": null
+ },
+ "p:Ana Campagnolo": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ana-campagnolo.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Daniel Conzi / Public domain, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Ana-campagnolo.jpg"
+ },
+ "b:small business owner laptop invoice": null,
+ "b:colorful fresh fruits summer": null,
+ "b:dachshund dog outdoor portrait": null,
+ "b:water scarcity dry cracked ground": null,
+ "b:university students exam": null
 }
