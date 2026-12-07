@@ -18544,5 +18544,51 @@
  "https://www.band.com.br/entretenimento/musica/roberto-carlos-embarca-em-cruzeiro-tematico": {
   "recusado": true,
   "criado": "2026-12-07T13:14:38.638762+00:00"
+ },
+ "https://rede98.com.br/esportes/cruzeiro/liverpool-olheiros-observar-eduardo-pape-cruzeiro/": {
+  "recusado": true,
+  "criado": "2026-12-07T14:44:39.260041+00:00"
+ },
+ "https://atletico.com.br/pedro-daniel-concede-entrevista-na-arena-mrv/": {
+  "recusado": true,
+  "criado": "2026-12-07T14:44:39.260041+00:00"
+ },
+ "https://noticiasdatv.uol.com.br/noticia/a-fazenda/serginho-livra-maira-da-roca-apos-ela-eliminar-erthal-em-a-fazenda-esta-forte-160472": {
+  "publicar": true,
+  "titulo": "Sergio Hondjakoff defende poupar Maíra Charken da roça de A Fazenda 18",
+  "linha_fina": "Ator sugere Ana Bruna como alternativa na votação e diz que Maíra está forte após vencer Daniel Erthal",
+  "paragrafos": [
+   "Sergio Hondjakoff defendeu, em conversa na academia do reality A Fazenda 18, que Maíra Charken seja poupada da próxima roça. Segundo a matéria do Notícias da TV, a conversa foi com Alfredo Amaral e Eduarda Braum, e o ator levantou a hipótese de a votação mirar Ana Bruna Avila no lugar dela.",
+   "Hondjakoff argumentou que insistir na mesma adversária pode fortalecê-la, já que Maíra sobreviveu à disputa que eliminou Daniel Erthal. Ele ainda disse que ela está forte, em uma fala em que comentou o retorno da participante à disputa.",
+   "Alfredo Amaral reconheceu o raciocínio, mas lembrou que a escolha depende de quem estiver disponível na hora da votação. Se a fazendeira indicar Ana Bruna, o grupo teria de escolher outro nome, e Maíra poderia continuar entre as opções.",
+   "Na mesma conversa, os participantes discutiram estratégias conjuntas para a formação da roça e também citaram Darlin Ferrattry e Mayk Leão como possíveis alvos, segundo o relato da reportagem."
+  ],
+  "tags": [
+   "A Fazenda 18",
+   "Sergio Hondjakoff",
+   "Maíra Charken",
+   "roça"
+  ],
+  "pessoa": "Sergio Hondjakoff",
+  "busca_imagem": "television studio stage",
+  "criado": "2026-12-07T14:44:39.260041+00:00",
+  "slug": "sergio-hondjakoff-defende-poupar-maira-charken-da-roca-de-a-fazenda-18-b827eb",
+  "fonte": "Notícias da TV",
+  "link": "https://noticiasdatv.uol.com.br/noticia/a-fazenda/serginho-livra-maira-da-roca-apos-ela-eliminar-erthal-em-a-fazenda-esta-forte-160472",
+  "categoria": "em-alta",
+  "data": "2026-12-07T14:10:00+00:00",
+  "titulo_original": "Serginho livra Maíra da roça após ela eliminar Erthal em A Fazenda: 'Está forte'",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/2101/2251988180_7d594257dd_b.jpg",
+  "credito": "Foto: Corvair Owner / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/59398780@N00/2251988180"
+ },
+ "https://www.tribunadoagreste.com.br/esportes/2026/12/07/1038617-arias-provoca-carol-portaluppi-apos-titulo-do-palmeiras": {
+  "recusado": true,
+  "criado": "2026-12-07T14:44:39.260041+00:00"
+ },
+ "https://www.acheconcursos.com.br/loterias/mega-da-virada-numeros-que-nunca-sairam-95100": {
+  "recusado": true,
+  "criado": "2026-12-07T14:44:39.260041+00:00"
  }
 }
