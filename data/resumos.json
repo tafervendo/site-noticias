@@ -18230,5 +18230,40 @@
   "imagem": "https://live.staticflickr.com/2452/3907735803_0d7c9cd5b7_b.jpg",
   "credito": "Foto: wootom / CC BY 2.0",
   "credito_link": ""
+ },
+ "https://www1.folha.uol.com.br/mundo/2026/12/eua-admitem-que-caca-derrubado-no-ira-foi-alvejado-por-engano-por-forcas-americanas.shtml": {
+  "recusado": true,
+  "criado": "2026-12-07T07:33:51.732859+00:00"
+ },
+ "https://www.estadao.com.br/opiniao/o-genio-do-longo-prazo/": {
+  "publicar": true,
+  "titulo": "Warren Buffett, o \"Oráculo de Omaha\", morre aos 96 anos",
+  "linha_fina": "Investidor famoso por apostas de longo prazo deixa legado de fortuna construída com paciência e mais de US$ 70 bilhões doados",
+  "paragrafos": [
+   "O megainvestidor Warren Buffett morreu aos 96 anos, conhecido como o \"Oráculo de Omaha\", apelido ligado à sua cidade natal, no estado americano de Nebraska. A notícia foi repercutida pelo Estadão, que destaca o legado deixado pelo empresário.",
+   "Desde a juventude, Buffett demonstrou interesse por ações. Segundo ele, uma experiência como entregador do jornal The Washington Post ajudou a moldar sua trajetória, e mais tarde ele se tornou acionista do próprio jornal, mantendo essas ações por mais de 40 anos. Leitor assíduo de jornais, livros e relatórios de empresas, ele baseava suas decisões no estudo detalhado dos negócios.",
+   "Entre as marcas de Buffett estava a paciência. Ele comprava papéis de empresas como Coca-Cola, American Express e Moody's e os mantinha por longos períodos, colhendo tanto dividendos quanto a valorização das ações. A matéria contrapõe essa estratégia às promessas de ganhos rápidos de alguns \"gurus financeiros\" atuais.",
+   "O texto também lembra que Buffett deixou escapar oportunidades, como investir cedo na Microsoft, e que Bill Gates o considerava uma figura paterna. Sob sua liderança, a Berkshire Hathaway saiu de uma fábrica de tecidos em dificuldades e chegou a ser avaliada em mais de US$ 1 trilhão.",
+   "Na filantropia, Buffett doou mais de US$ 70 bilhões, em grande parte por meio de fundações como a de Bill Gates. Apesar do perfil discreto na política, ele criticou as tarifas comerciais de Donald Trump, sem citar o nome do presidente, ao afirmar que o comércio não deve ser uma arma."
+  ],
+  "tags": [
+   "Warren Buffett",
+   "Berkshire Hathaway",
+   "investimentos",
+   "morte"
+  ],
+  "pessoa": "Warren Buffett",
+  "busca_imagem": "stock market chart",
+  "criado": "2026-12-07T07:33:51.732859+00:00",
+  "slug": "warren-buffett-o-oraculo-de-omaha-morre-aos-96-anos-179776",
+  "fonte": "Estadão",
+  "link": "https://www.estadao.com.br/opiniao/o-genio-do-longo-prazo/",
+  "categoria": "em-alta",
+  "data": "2026-12-07T02:30:00+00:00",
+  "titulo_original": "O gênio do longo prazo",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/6084/6093690339_a09493f126_b.jpg",
+  "credito": "Foto: kenteegardin / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/26373139@N08/6093690339"
  }
 }
