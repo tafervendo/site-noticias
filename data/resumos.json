@@ -18196,5 +18196,39 @@
  "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml": {
   "recusado": true,
   "criado": "2026-12-07T04:07:22.290625+00:00"
+ },
+ "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3095-confira-o-resultado-sorteado-neste-domingo-6/": {
+  "recusado": true,
+  "criado": "2026-12-07T05:46:39.279101+00:00"
+ },
+ "https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml": {
+  "publicar": true,
+  "titulo": "EUA executam por fuzilamento ex-militar que matou 13 em base no Texas",
+  "linha_fina": "Nidal Malik Hasan foi morto neste sábado na base de Fort Hood, primeira execução do tipo pelas Forças Armadas desde a Segunda Guerra",
+  "paragrafos": [
+   "Neste sábado (5), o ex-psiquiatra do Exército americano Nidal Malik Hasan foi executado por um pelotão de fuzilamento na base de Fort Hood, no Texas, onde cometeu o ataque que deixou 13 mortos e 32 feridos em 2009. Foi a primeira execução desse tipo feita pelas Forças Armadas dos EUA desde a Segunda Guerra Mundial.",
+   "Quatorze militares participaram do pelotão: quatro dispararam munição real e nove usaram cartuchos de festim, enquanto um oficial supervisionou a ação, segundo comunicado do Exército. Todos eram voluntários da Brigada Correcional, sediada no Kansas, onde Hasan estava preso desde a condenação por corte marcial. Entre as testemunhas estavam 55 vítimas e familiares.",
+   "Repórteres presentes descreveram a morte como rápida. Segundo eles, Hasan, que era paraplégico, foi amarrado a uma cadeira e não emitiu nenhum som. A execução foi autorizada pela Suprema Corte depois de uma série de petições da União Americana pelas Liberdades Civis, que tentou barrá-la até a última hora.",
+   "O presidente Donald Trump classificou a execução como ato de justiça. O secretário de Defesa, Pete Hegseth, defendeu o fuzilamento no lugar da injeção letal e chegou a prometer transmitir a morte ao vivo, plano que Trump cancelou após protestos generalizados. Especialistas em contraterrorismo alertaram que a divulgação ampla pode servir à propaganda de grupos extremistas."
+  ],
+  "tags": [
+   "Nidal Malik Hasan",
+   "Fort Hood",
+   "pena de morte EUA",
+   "execução"
+  ],
+  "pessoa": "",
+  "busca_imagem": "military firing squad",
+  "criado": "2026-12-07T05:46:39.279101+00:00",
+  "slug": "eua-executam-por-fuzilamento-ex-militar-que-matou-13-em-base-no-texas-193ff1",
+  "fonte": "Folha de S.Paulo",
+  "link": "https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
+  "categoria": "em-alta",
+  "data": "2026-12-07T03:20:00+00:00",
+  "titulo_original": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/2452/3907735803_0d7c9cd5b7_b.jpg",
+  "credito": "Foto: wootom / CC BY 2.0",
+  "credito_link": ""
  }
 }
