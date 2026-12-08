@@ -128948,5 +128948,132 @@
  ],
  "b:police arrest handcuffs suspects": null,
  "b:reptiles lizard snake close": null,
- "b:skin stretch marks thigh care": null
+ "b:skin stretch marks thigh care": null,
+ "b:blackmail letter money": null,
+ "v:Los Angeles": {
+  "descricao": "cidade no estado da Califórnia, Estados Unidos",
+  "nasc": null,
+  "morte": null
+ },
+ "b:homeless man shopping cart street": null,
+ "b:red carpet awards ceremony": null,
+ "b:voice actor recording microphone studio": null,
+ "b:car accident street crash": [
+  {
+   "imagem": "https://live.staticflickr.com/4099/4931853307_15171ca8da_b.jpg",
+   "credito": "Foto: aaronparecki / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10970592@N04/4931853307"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3086/2898143292_66ae93b517_b.jpg",
+   "credito": "Foto: uberculture / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/69745777@N00/2898143292"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/93/237893718_2fdd110639_b.jpg",
+   "credito": "Foto: akeg / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/88583398@N00/237893718"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8614/16336480975_7fb95d3e2f_b.jpg",
+   "credito": "Foto: danxoneil / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/36521980095@N01/16336480975"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3136/2957925933_4e4fa4bf0e_b.jpg",
+   "credito": "Foto: Chris Yarzab / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10957255@N08/2957925933"
+  }
+ ],
+ "b:tv soap opera scene": null,
+ "b:surfer father son beach": [
+  {
+   "imagem": "https://live.staticflickr.com/3017/3082213200_e04ed5d3dd_b.jpg",
+   "credito": "Foto: Wonderlane / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71401718@N00/3082213200"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3271/3081239149_4b570af490_b.jpg",
+   "credito": "Foto: Wonderlane / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71401718@N00/3081239149"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3026/3082259316_e07a9aa0aa_b.jpg",
+   "credito": "Foto: Wonderlane / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71401718@N00/3082259316"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3087/3084407994_619f8c09c2_b.jpg",
+   "credito": "Foto: Wonderlane / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71401718@N00/3084407994"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3011/3083566119_73691d4c17_b.jpg",
+   "credito": "Foto: Wonderlane / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71401718@N00/3083566119"
+  }
+ ],
+ "b:detective evidence folder desk": null,
+ "b:soybean corn farm aerial": null,
+ "b:movie film set clapperboard": null,
+ "b:children birthday party balloons": null,
+ "b:free course classroom students": null,
+ "b:government tax documents calculator": [
+  {
+   "imagem": "https://live.staticflickr.com/4032/4436325865_d627768fa6_b.jpg",
+   "credito": "Foto: jasleen_kaur / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/25384802@N08/4436325865"
+  }
+ ],
+ "b:video game controller awards": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/52372771211_5a0ecd1546_b.jpg",
+   "credito": "Foto: eXploration Etoile / domínio público",
+   "credito_link": "https://www.flickr.com/photos/156182786@N06/52372771211"
+  }
+ ],
+ "b:pendulum clock swinging close": null,
+ "b:audience cheering television show": null,
+ "b:retirement pension payment calendar": null,
+ "b:funeral mourning black ribbon": null,
+ "b:vinyl record album orchestra": null,
+ "b:humpback whale ocean breaching": null,
+ "v:Luisa Mell": {
+  "descricao": "ativista e apresentadora brasileira",
+  "nasc": 1978,
+  "morte": null
+ },
+ "p:Luisa Mell": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/76/Luisa_Mell_cropped.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Marcos Brandão/Agência Senado / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Luisa_Mell_cropped.png"
+ },
+ "b:horror movie cinema theater": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/51973791906_16d4b0a53a_b.jpg",
+   "credito": "Foto: theatretalks / domínio público",
+   "credito_link": "https://www.flickr.com/photos/153295164@N05/51973791906"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4176/33606029193_c0d15a7d02_b.jpg",
+   "credito": "Foto: Montclair Film / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/77549586@N03/33606029193"
+  }
+ ],
+ "b:cancer treatment hospital chemotherapy": [
+  {
+   "imagem": "https://live.staticflickr.com/91/223015379_c55e9c8678_b.jpg",
+   "credito": "Foto: Phil and Pam / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/33987777@N00/223015379"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2473/3588555403_9cc6d99e4b_b.jpg",
+   "credito": "Foto: llamnudds / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/33252379@N00/3588555403"
+  }
+ ],
+ "b:inheritance will documents": null,
+ "b:gift box surprise": null,
+ "b:family children playing outdoors": null,
+ "b:university students abroad campus": null
 }
