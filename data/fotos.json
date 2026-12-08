@@ -128832,5 +128832,121 @@
  "b:special effects makeup set": null,
  "b:luxury mansion modern interior": null,
  "b:elegant clothing wardrobe": null,
- "b:quantum computer chip": null
+ "b:quantum computer chip": null,
+ "b:christmas decoration baby girl": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/51748921394_1a082fdc59_b.jpg",
+   "credito": "Foto: Rachel Swallows (Core by Rachel Swallows) / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/34439842@N04/51748921394"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4129/5196070213_8b6e7c4367_b.jpg",
+   "credito": "Foto: Tobyotter / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/78428166@N00/5196070213"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3003/3037428406_c1344cd0c7_b.jpg",
+   "credito": "Foto: Jason Lander / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/8566600@N07/3037428406"
+  }
+ ],
+ "v:Desperate Housewives": {
+  "descricao": "série de televisão estadunidense",
+  "nasc": null,
+  "morte": null
+ },
+ "b:red carpet gala dress": null,
+ "b:voice actor recording studio microphone": null,
+ "b:car accident street night": null,
+ "b:rural village dry landscape": [
+  {
+   "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/68/Buildings_in_rural_landscape_%28AM_79580-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Foto: Collins, Tudor Washington, 1898-1970, photographer / CC BY 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Buildings_in_rural_landscape_(AM_79580-1).jpg"
+  }
+ ],
+ "b:surfer father son beach sunset": null,
+ "b:hospital medical exam room": null,
+ "b:orchestra stage concert hall": null,
+ "b:university students campus abroad": null,
+ "b:mexico hotel resort family": null,
+ "v:Eduardo Domínguez": {
+  "descricao": "futebolista argentino",
+  "nasc": 1978,
+  "morte": null
+ },
+ "p:Eduardo Domínguez": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/37/Eduardo_Dom%C3%ADnguez_%2884%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: jmmuguerza / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Eduardo_Dom%C3%ADnguez_(84)_(cropped).jpg"
+ },
+ "b:bougainvillea plant cuttings pot": null,
+ "b:harry potter castle book": null,
+ "b:ambulance road accident tanzania": null,
+ "b:airplane search ocean aerial": null,
+ "b:youtube logo smartphone screen": null,
+ "b:royal crown palace england": [
+  {
+   "imagem": "https://live.staticflickr.com/7018/6437811447_170f50218b_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/6437811447"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7165/6437808931_ffe15dbe87_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/6437808931"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5722/20986595695_33b211085c_b.jpg",
+   "credito": "Foto: ell brown / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/20986595695"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7016/6437814307_30452d5559_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/6437814307"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/661/20365482723_521d98a75f_b.jpg",
+   "credito": "Foto: ell brown / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/20365482723"
+  }
+ ],
+ "b:social security office documents": null,
+ "b:football club contract negotiation": null,
+ "b:unpaid football players salary": null,
+ "b:national football team training": null,
+ "b:congress parliament voting chamber": null,
+ "b:crashed bus highway accident": null,
+ "b:luxury panettone christmas cake": null,
+ "b:horse stable ranch farm": [
+  {
+   "imagem": "https://live.staticflickr.com/1864/30461426798_9bbc77a320_b.jpg",
+   "credito": "Foto: DaPuglet / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/43810158@N07/30461426798"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7156/6632128197_b836210303_b.jpg",
+   "credito": "Foto: Dallas Krentzel / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31867959@N04/6632128197"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2814/13327979985_b298f396ef_b.jpg",
+   "credito": "Foto: Phalinn Ooi / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17868205@N00/13327979985"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/147/431471004_db3ab8f772_b.jpg",
+   "credito": "Foto: zenera / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/35237098471@N01/431471004"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/31/98043525_899b2edd41_b.jpg",
+   "credito": "Foto: zenera / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/35237098471@N01/98043525"
+  }
+ ],
+ "b:police arrest handcuffs suspects": null,
+ "b:reptiles lizard snake close": null,
+ "b:skin stretch marks thigh care": null
 }
