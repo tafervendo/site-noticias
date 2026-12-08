@@ -14071,6 +14071,24 @@
   "nome": "Walcyr Carrasco",
   "itens": [
    {
+    "titulo": "Quem matou Arthur Brandão? Walcyr Carrasco fala sobre assassinato",
+    "link": "https://www.terra.com.br/diversao/tv/novelas/quem-matou-arthur-brandao-walcyr-carrasco-fala-sobre-assassinato,4587852225bff2a89510656649434a6ab0h5bcdd.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-08T01:45:21+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pr%C3%AAmio_Rio_Sem_Preconceito_2013_-_03.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Sebástian Freire / CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "‘Se Globo acha que não é o momento, aceito’, diz Walcyr Carrasco sobre cena de sexo gay vetada em novela",
+    "link": "https://www.terra.com.br/diversao/tv/novelas/se-globo-acha-que-nao-e-o-momento-aceito-diz-walcyr-carrasco-sobre-cena-de-sexo-gay-vetada-em-novela,74ce03b02dc1d684f86a6eabab80c7529e4mk30z.html",
+    "fonte": "Terra",
+    "categoria": "televisao",
+    "data": "2026-12-08T01:44:49+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pr%C3%AAmio_Rio_Sem_Preconceito_2013_-_03.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Sebástian Freire / CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "'Tento errar e ofender o mínimo possível', diz Walcyr Carrasco, autor de 'Quem Ama Cuida'",
     "link": "https://www.terra.com.br/diversao/tv/tento-errar-e-ofender-o-minimo-possivel-diz-walcyr-carrasco-autor-de-quem-ama-cuida,9c91b51a11abc351dad57e4236fb86detvkvwfuo.html",
     "fonte": "Terra",
@@ -21392,6 +21410,15 @@
   "nome": "Olivia Rodrigo",
   "itens": [
    {
+    "titulo": "Glee: Ryan Murphy dá atualização animadora sobre reboot e reage a pedido de Olivia Rodrigo Glee: Ryan Murphy dá atualização animadora sobre reboot e reage a pedido de Olivia Rodrigo",
+    "link": "https://hugogloss.uol.com.br/tv/series/glee-ryan-murphy-reboot/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-08T01:54:56+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ryan_Murphy_at_PaleyFest_2013.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: iDominick / CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Olivia Rodrigo confessa ter sido dona de um fã-clube para Jack White na adolescência",
     "link": "https://www.terra.com.br/diversao/musica/olivia-rodrigo-confessa-ter-sido-dona-de-um-fa-clube-para-jack-white-na-adolescencia,a3c05a84a6a1d6785685115e2d5ab900w5z3hjaa.html",
     "fonte": "Terra",
@@ -27499,6 +27526,15 @@
  "rafael-cardoso": {
   "nome": "Rafael Cardoso",
   "itens": [
+   {
+    "titulo": "Rafael Cardoso faz duro desabafo após seis meses longe das drogas: ‘Precisei perder muita coisa’",
+    "link": "https://contigo.com.br/noticias/famosos/rafael-cardoso-faz-duro-desabafo-apos-seis-meses-longe-das-drogas-precisei-perder-muita-coisa.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-08T01:57:12+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rafael_Cardoso.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Tupperware Brasil / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Aos 41 anos, Rafael Cardoso transforma paixão pela terra em negócio com produção de cafés orgânicos",
     "link": "https://caras.com.br/atualidades/aos-41-anos-rafael-cardoso-transforma-paixao-pela-terra-em-negocio-com-producao-de-cafes-organicos.phtml",
@@ -43064,5 +43100,19 @@
   "nome": "Rafael Zulu",
   "itens": [],
   "publicada": true
+ },
+ "ryan-murphy": {
+  "nome": "Ryan Murphy",
+  "itens": [
+   {
+    "titulo": "Glee: Ryan Murphy dá atualização animadora sobre reboot e reage a pedido de Olivia Rodrigo Glee: Ryan Murphy dá atualização animadora sobre reboot e reage a pedido de Olivia Rodrigo",
+    "link": "https://hugogloss.uol.com.br/tv/series/glee-ryan-murphy-reboot/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-08T01:54:56+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ryan_Murphy_at_PaleyFest_2013.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: iDominick / CC BY-SA 2.0, via Wikimedia Commons"
+   }
+  ]
  }
 }
