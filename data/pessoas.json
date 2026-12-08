@@ -23524,7 +23524,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Georgina_Rodr%C3%ADguez_in_the_Oval_Office_%2854934212986%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: The White House / Public domain, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "marcela-monteiro": {
   "nome": "Marcela Monteiro",
@@ -24109,7 +24110,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Fabr%C3%ADcio_Boliveira_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Este ficheiro foi extraído de outro ficheiro / CC BY 2.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "marcelo-faria": {
   "nome": "Marcelo Faria",
@@ -36631,7 +36633,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Revcine_michelmelamed_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Mídia do programa Revista do Cinema Brasileiro, da TV Brasil / CC BY 3.0 br, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "dorival-junior": {
   "nome": "Dorival Júnior",
@@ -39952,7 +39955,8 @@
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg/1280px-Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: David Shankbone / Public domain, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "roberta-miranda": {
   "nome": "Roberta Miranda",
@@ -40785,7 +40789,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Autores_e_int%C3%A9rpretes_do_audiovisual_ter%C3%A3o_direitos_autorais_recolhidos_%2842938720761%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Ministério da Cultura / CC BY 2.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "emily-blunt": {
   "nome": "Emily Blunt",
@@ -43044,5 +43049,20 @@
     "credito": "Foto: jmmuguerza / CC BY-SA 3.0, via Wikimedia Commons"
    }
   ]
+ },
+ "allan-souza-lima": {
+  "nome": "Allan Souza Lima",
+  "itens": [],
+  "publicada": true
+ },
+ "jones-manoel": {
+  "nome": "Jones Manoel",
+  "itens": [],
+  "publicada": true
+ },
+ "rafael-zulu": {
+  "nome": "Rafael Zulu",
+  "itens": [],
+  "publicada": true
  }
 }

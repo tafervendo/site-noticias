@@ -1633,6 +1633,7 @@ def gerar_pessoas(itens, resumos):
     """
     cache = json.loads(FOTOS.read_text(encoding="utf-8")) if FOTOS.exists() else {}
     registro = json.loads(PESSOAS_ARQ.read_text(encoding="utf-8")) if PESSOAS_ARQ.exists() else {}
+    lembrar_paginas_no_ar(registro)
     grupos = {}
     for i in itens:
         nomes = {i.r.get("pessoa")} if i.r and i.r.get("pessoa") else set()
@@ -1685,6 +1686,28 @@ def gerar_pessoas(itens, resumos):
                descricao=intro, imagem=foto_p.get("imagem", ""),
                extra_head=f'<script type="application/ld+json">{ld}</script>')
     PESSOAS_ARQ.write_text(json.dumps(registro, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def lembrar_paginas_no_ar(registro):
+    """Toda página de famoso que está no mapa do site publicado continua existindo,
+    mesmo que o histórico de alguma rodada não tenha sido salvo (senão vira 404 no Google)."""
+    if PREVIEW:
+        return
+    try:
+        req = urllib.request.Request(f"{BASE}/sitemap.xml", headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            xml = r.read().decode("utf-8", "replace")
+    except Exception as e:
+        print(f"  ! Não li o mapa do site no ar: {e}")
+        return
+    novas = 0
+    for slug in re.findall(r"/pessoa/([a-z0-9-]+)\.html", xml):
+        reg = registro.setdefault(slug, {"nome": " ".join(p.capitalize() for p in slug.split("-")), "itens": []})
+        if not reg.get("publicada"):
+            reg["publicada"] = True
+            novas += 1
+    if novas:
+        print(f"Páginas de famosos recuperadas do site no ar: {novas}")
 
 
 def PAGINAS_PESSOAS_ANTIGAS(registro):
