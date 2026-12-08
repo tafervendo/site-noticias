@@ -864,16 +864,21 @@ def escrever_resumo(cliente, noticia, materia):
     dados = chamar_ia(cliente, INSTRUCOES, pedido, ESQUEMA, IA.get("esforco", "low"))
     if dados is None:
         return None
-    copiados = trechos_copiados(texto_do_resumo(dados), materia) if dados.get("publicar") else []
-    if copiados:  # uma chance de reescrever com as próprias palavras
+    for _ in range(2):  # até duas chances de reescrever com as próprias palavras
+        copiados = trechos_copiados(texto_do_resumo(dados), materia) if dados.get("publicar") else []
+        if not copiados:
+            break
         lista = "\n".join(f"- {c}" for c in copiados)
         pedido += ("\n\nVocê já escreveu uma versão, mas estes trechos ficaram iguais aos da matéria. "
                    f"Escreva tudo de novo, contando os mesmos fatos com outras palavras e outra ordem de frase:\n{lista}")
         dados = chamar_ia(cliente, INSTRUCOES, pedido, ESQUEMA, IA.get("esforco", "low"))
         if dados is None:
             return None
-    if (not dados.get("publicar") or not dados.get("titulo") or dados.get("categoria") not in TEMA
-            or palavras_do_texto(dados) < IA.get("min_palavras", 350)):
+    if not dados.get("publicar") or not dados.get("titulo") or dados.get("categoria") not in TEMA:
+        print(f"  - Recusado ({dados.get('categoria') or 'não publicável'}): {noticia['titulo'][:90]}")
+        return {"recusado": True}
+    if palavras_do_texto(dados) < IA.get("min_palavras", 350):
+        print(f"  - Recusado (curto, {palavras_do_texto(dados)} palavras): {noticia['titulo'][:90]}")
         return {"recusado": True}
     return dados
 
@@ -941,6 +946,7 @@ def resumir_novas(noticias):
             print(f"  ! Não abri a matéria de {n['fonte']}: {e}")
             continue
         if len(materia) < 1500 or TEMAS_PROIBIDOS.search(n["titulo"] + " " + materia[:3000]):
+            print(f"  - Pulado (matéria curta ou tema proibido): {n['titulo'][:90]}")
             resumos[n["link"]] = {"recusado": True, "criado": AGORA.isoformat()}
             continue
         dados = escrever_resumo(cliente, n, materia)
