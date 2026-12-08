@@ -960,6 +960,7 @@ def resumir_novas(noticias):
                 "fonte": n["fonte"], "link": n["link"], "categoria": dados["categoria"],
                 "data": n["data"], "titulo_original": n["titulo"], "post": post,
                 "imagem": n["imagem"], "credito": n.get("credito", ""), "credito_link": "",
+                "em_alta": n.get("em_alta", ""),
             })
             if not registro["imagem"] or n.get("imagem_tipo") == "banco":
                 achada = imagem_segura(dados.get("pessoa", ""), dados.get("busca_imagem", ""), n["link"], n["titulo"])
@@ -1370,7 +1371,6 @@ def itens_proprios(itens, resumos):
     # transição: enquanto houver poucas matérias completas, completa com as nossas mais antigas (nunca com links de fora)
     if len(escolhidas) < 40:
         escolhidas += [r for r in todas if not completa(r) and r.get("categoria") in TEMA]
-        escolhidas += [r for r in todas if r.get("categoria") not in TEMA][:max(0, 40 - len(escolhidas))]
     for r in escolhidas:
         if r["link"] in por_link:
             item = por_link[r["link"]]
@@ -1806,7 +1806,10 @@ def gerar(noticias, resumos):
     for slug, nome in CATS.items():
         if slug == "ultimas":
             continue
-        da_cat = [i for i in proprios if i.cat == slug][:60]
+        if slug == "em-alta":  # nossas matérias sobre assuntos em alta no Google; sem elas, as mais recentes
+            da_cat = ([i for i in proprios if i.r.get("em_alta")] or proprios)[:60]
+        else:
+            da_cat = [i for i in proprios if i.cat == slug][:60]
         topo = next((i for i in da_cat if i.imagem), None)
         resto = [i for i in da_cat if i is not topo]
         abre = f'<section class="abre so-hero">{capa_item(topo, "hero")}</section>' if topo else ""
