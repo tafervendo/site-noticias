@@ -353,3 +353,10 @@ footer a { color: #fff; }
 .arquivo ul { padding-left: 18px; }
 .lista-famosos { columns: 2; }
 @media (max-width: 600px) { .pessoa-topo { flex-direction: column; align-items: flex-start; } .lista-famosos { columns: 1; } }
+
+/* Na imprensa: links de outros veículos, discretos, depois do nosso conteúdo */
+.imprensa ul { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; }
+.imprensa li { border-bottom: 1px solid rgba(0,0,0,.08); padding-bottom: 8px; font-size: 15px; line-height: 1.4; }
+.imprensa li a { color: inherit; text-decoration: none; font-weight: 600; }
+.imprensa li a:hover { text-decoration: underline; }
+.imprensa small { color: var(--suave); white-space: nowrap; }

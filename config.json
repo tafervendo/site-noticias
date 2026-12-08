@@ -12,9 +12,10 @@
     "modelo": "claude-haiku-5-5",
     "esforco": "low",
     "por_rodada": 4,
-    "max_por_dia": 25,
+    "max_por_dia": 15,
     "dias_paginas": 365,
-    "max_fotos_dia": 100
+    "max_fotos_dia": 100,
+    "min_palavras": 350
   },
   "categorias": [
     {

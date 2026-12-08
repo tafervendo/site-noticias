@@ -278,7 +278,8 @@ Regras:
 - Conte só o que está na matéria. Não invente números, nomes, falas ou desdobramentos, e não opine.
 - Título: forte e direto, que dê vontade de ler, mas fiel aos fatos. Comece pelo nome da pessoa ou pelo assunto principal, que é o que as pessoas buscam no Google. Nada de caça-clique enganoso. No máximo 80 caracteres, sem ponto final.
 - Linha fina: uma frase de até 150 caracteres que completa o título com o dado mais importante, sem ponto final.
-- Corpo: de 3 a 5 parágrafos curtos. O primeiro responde o que aconteceu, onde e quando. Os seguintes trazem contexto e o que vem depois.
+- Corpo: de 6 a 8 parágrafos, somando de 400 a 550 palavras. O primeiro responde o que aconteceu, onde e quando. Depois explique para quem não acompanha: quem é a pessoa ou o programa, o que aconteceu antes, a repercussão citada na matéria e o que vem a seguir. Escreva como uma matéria completa e útil, não como um resumo. Fatos de contexto que não estão na matéria só se forem amplamente conhecidos e certos (ex.: a profissão da pessoa, um trabalho famoso dela); na dúvida, deixe de fora. Nunca invente datas, números ou falas.
+- Categoria: "celebridades" (vida e carreira de famosos, música, cinema, influenciadores), "televisao" (novelas, reality shows, programas, séries e streaming), "virais" (o que viralizou nas redes) ou "curiosidades" (ciência, comportamento, histórias curiosas). Se a notícia não for de nenhum desses temas (ex.: futebol e outros esportes, política, economia, polícia, trânsito, previsão do tempo, concursos, serviços), use "fora_do_tema" e publicar = false.
 - Tags: de 2 a 4 palavras-chave curtas.
 - Pessoa: se a notícia é sobre uma pessoa pública adulta específica, o nome dela como aparece na Wikipédia em português (ex.: "Anitta", "Gilberto Gil"). Se não houver uma pessoa principal, ou se for menor de idade, deixe vazio.
 - Busca de imagem: de 2 a 4 palavras em inglês que descrevam uma foto genérica de banco de imagens para ilustrar o tema, sem nomes de pessoas nem marcas (ex.: "deep sea fish", "television studio", "smartphone social media").
@@ -299,8 +300,9 @@ ESQUEMA = {
         "tags": {"type": "array", "items": {"type": "string"}},
         "pessoa": {"type": "string"},
         "busca_imagem": {"type": "string"},
+        "categoria": {"type": "string", "enum": ["celebridades", "televisao", "virais", "curiosidades", "fora_do_tema"]},
     },
-    "required": ["publicar", "titulo", "linha_fina", "paragrafos", "tags", "pessoa", "busca_imagem"],
+    "required": ["publicar", "titulo", "linha_fina", "paragrafos", "tags", "pessoa", "busca_imagem", "categoria"],
     "additionalProperties": False,
 }
 
@@ -761,7 +763,7 @@ def ilustrar(noticias, limite=40):
 REVISAO = """Você é editor-chefe e revisor jurídico de um site brasileiro de notícias. Compare o resumo com a matéria original e decida se ele pode ser publicado sem risco de processo, de erro ou de violar as políticas do Google AdSense.
 
 Reprove se qualquer item abaixo acontecer:
-- algum fato, número, data, nome ou fala do resumo não está na matéria original;
+- algum fato, número, data, nome ou fala do resumo não está na matéria original. Exceção: contexto geral amplamente conhecido e correto sobre quem é a pessoa ou o programa (ex.: "a cantora", "apresentador do programa X"); se esse contexto estiver errado ou for duvidoso, reprove;
 - o resumo afirma como fato algo que a matéria trata como boato, suspeita ou versão de alguém;
 - alguém é apontado como culpado de crime sem condenação, ou sem a palavra "suspeito", "acusado" ou "investigado";
 - identifica criança ou adolescente em crime ou tragédia, vítima de violência sexual, ou descreve método de suicídio;
@@ -870,9 +872,27 @@ def escrever_resumo(cliente, noticia, materia):
         dados = chamar_ia(cliente, INSTRUCOES, pedido, ESQUEMA, IA.get("esforco", "low"))
         if dados is None:
             return None
-    if not dados.get("publicar") or not dados.get("titulo") or len(dados.get("paragrafos", [])) < 2:
+    if (not dados.get("publicar") or not dados.get("titulo") or dados.get("categoria") not in TEMA
+            or palavras_do_texto(dados) < IA.get("min_palavras", 350)):
         return {"recusado": True}
     return dados
+
+
+TEMA = ("celebridades", "televisao", "virais", "curiosidades")
+
+
+def palavras_do_texto(r):
+    return len(" ".join(r.get("paragrafos", [])).split())
+
+
+def no_tema(r):
+    """Matéria de famosos, TV, virais ou curiosidades: fica no Google. As de outros assuntos saem da busca."""
+    return r.get("categoria") in TEMA
+
+
+def completa(r):
+    """Matéria do tema do site e com texto suficiente: só essas vão para o Google e para a capa."""
+    return r.get("categoria") in TEMA and palavras_do_texto(r) >= IA.get("min_palavras", 350)
 
 
 def resumir_novas(noticias):
@@ -904,9 +924,11 @@ def resumir_novas(noticias):
     for n in noticias:
         if n["link"] in resumos or removido(n):
             continue
+        if n["categoria"] not in TEMA and not (n.get("em_alta") and n["categoria"] == "em-alta"):
+            continue  # só o tema do site; assuntos em alta passam pela IA, que recusa o que for de fora
         vistas_cat[n["categoria"]] = vistas_cat.get(n["categoria"], 0) + 1
         fila.append((vistas_cat[n["categoria"]], n))
-    fila = [n for _, n in sorted(fila, key=lambda t: (not t[1].get("em_alta"), t[0]))]
+    fila = [n for _, n in sorted(fila, key=lambda t: (t[1]["categoria"] not in TEMA, not t[1].get("em_alta"), t[0]))]
 
     tentativas = 0
     for n in fila:
@@ -918,7 +940,7 @@ def resumir_novas(noticias):
         except Exception as e:
             print(f"  ! Não abri a matéria de {n['fonte']}: {e}")
             continue
-        if len(materia) < 600 or TEMAS_PROIBIDOS.search(n["titulo"] + " " + materia[:3000]):
+        if len(materia) < 1500 or TEMAS_PROIBIDOS.search(n["titulo"] + " " + materia[:3000]):
             resumos[n["link"]] = {"recusado": True, "criado": AGORA.isoformat()}
             continue
         dados = escrever_resumo(cliente, n, materia)
@@ -935,7 +957,7 @@ def resumir_novas(noticias):
             base = slugify(dados["titulo"]) or "noticia"
             registro.update({
                 "slug": f"{base}-{hashlib.sha1(n['link'].encode()).hexdigest()[:6]}",
-                "fonte": n["fonte"], "link": n["link"], "categoria": n["categoria"],
+                "fonte": n["fonte"], "link": n["link"], "categoria": dados["categoria"],
                 "data": n["data"], "titulo_original": n["titulo"], "post": post,
                 "imagem": n["imagem"], "credito": n.get("credito", ""), "credito_link": "",
             })
@@ -1339,7 +1361,38 @@ def selo_calor(item, calor):
     return ""
 
 
-def gerar_capa(itens):
+def itens_proprios(itens, resumos):
+    """Nossas matérias (as completas e do tema), mais novas primeiro."""
+    por_link = {i.n["link"]: i for i in itens if i.r}
+    saida = []
+    todas = sorted(publicadas(resumos), key=lambda r: r["criado"], reverse=True)
+    escolhidas = [r for r in todas if completa(r)]
+    # transição: enquanto houver poucas matérias completas, completa com as nossas mais antigas (nunca com links de fora)
+    if len(escolhidas) < 40:
+        escolhidas += [r for r in todas if not completa(r) and r.get("categoria") in TEMA]
+        escolhidas += [r for r in todas if r.get("categoria") not in TEMA][:max(0, 40 - len(escolhidas))]
+    for r in escolhidas:
+        if r["link"] in por_link:
+            item = por_link[r["link"]]
+            item.cat = r["categoria"]
+        else:
+            item = Item({"titulo": r["titulo_original"], "link": r["link"], "fonte": r["fonte"],
+                         "categoria": r["categoria"], "data": r["data"], "imagem": r.get("imagem", "")}, r)
+        saida.append(item)
+    return saida
+
+
+def na_imprensa(externos, qtd=10):
+    """Links para reportagens de outros veículos: lista discreta, sem foto, depois do nosso conteúdo."""
+    if not externos:
+        return ""
+    lista = "".join(f'<li><a href="{E(i.n["link"])}" target="_blank" rel="noopener nofollow">{E(i.titulo)}</a>'
+                    f' <small>{E(i.fonte)}</small></li>' for i in sorted(externos, key=idade_horas)[:qtd])
+    return (f'<section class="bloco imprensa"><h2 class="rotulo">Na imprensa</h2>'
+            f'<p class="intro-cat">Reportagens de outros veículos sobre o tema, para quem quer ler mais.</p><ul>{lista}</ul></section>')
+
+
+def gerar_capa(itens, externos=()):
     itens = sorted(itens, key=frescor)
     calor = calcular_calor(itens)
     quentes = sorted(itens, key=lambda i: -calor[id(i)][0])
@@ -1411,6 +1464,7 @@ def gerar_capa(itens):
     resto = [i for i in itens if id(i) not in usados][:36]
     if resto:
         blocos.append(f'<section class="bloco"><div class="bloco-topo cat-ultimas"><h2>Últimas</h2></div>{grade(resto)}</section>')
+    blocos.append(na_imprensa(list(externos), 12))
     ld = json.dumps([
         {"@context": "https://schema.org", "@type": "WebSite", "name": CFG["nome"], "url": BASE + "/", "inLanguage": "pt-BR"},
         {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": CFG["nome"], "url": BASE + "/",
@@ -1606,7 +1660,7 @@ def gerar_materias(itens, resumos):
 {leia}
 </main>{SCRIPT_COMPARTILHAR}"""
         pagina(caminho, r["titulo"], conteudo, ativo=r["categoria"], descricao=r["linha_fina"],
-               imagem=previa, tipo="article",
+               imagem=previa, tipo="article", indexar=no_tema(r),
                extra_head=(f'<meta property="article:published_time" content="{r["criado"]}">\n'
                            f'<meta property="article:section" content="{E(CATS.get(r["categoria"], ""))}">\n'
                            f'<script type="application/ld+json">{ld}</script>'))
@@ -1682,8 +1736,9 @@ def gerar_pessoas(itens, resumos):
         conteudo = (f'<main><div class="pessoa-topo">{retrato}<div><div class="bloco-topo grande cat-celebridades">'
                     f'<h1>{E(nome)}</h1></div><p class="intro-cat">{E(intro)}</p></div></div>'
                     f'{extra}{anuncio()}{grade(lista[:40], "../")}</main>')
+        proprias = sum(1 for i in lista if i.r and completa(i.r))
         pagina(f"pessoa/{slug}.html", f"{nome}: últimas notícias", conteudo, ativo="celebridades",
-               descricao=intro, imagem=foto_p.get("imagem", ""),
+               descricao=intro, imagem=foto_p.get("imagem", ""), indexar=proprias >= 2 and not extra,
                extra_head=f'<script type="application/ld+json">{ld}</script>')
     PESSOAS_ARQ.write_text(json.dumps(registro, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -1742,20 +1797,23 @@ def gerar(noticias, resumos):
         APROVADAS.update({k: v for k, v in json.loads(FOTOS.read_text(encoding="utf-8")).items() if k.startswith("c:")})
     itens = montar_itens(noticias, resumos)
     gerar_pessoas(itens, resumos)
-    gerar_capa(itens)
+    proprios = itens_proprios(itens, resumos)
+    externos = [i for i in itens if not i.r and i.cat in TEMA]
+    gerar_capa(proprios, externos)
     gerar_materias(itens, resumos)
     gerar_arquivo(resumos)
 
     for slug, nome in CATS.items():
         if slug == "ultimas":
             continue
-        da_cat = [i for i in itens if i.cat == slug][:60]
+        da_cat = [i for i in proprios if i.cat == slug][:60]
         topo = next((i for i in da_cat if i.imagem), None)
         resto = [i for i in da_cat if i is not topo]
         abre = f'<section class="abre so-hero">{capa_item(topo, "hero")}</section>' if topo else ""
         texto_cat = DESCRICOES.get(slug, f"Notícias de {nome.lower()} explicadas de um jeito rápido.")
+        fora = na_imprensa([i for i in externos if i.cat == slug])
         conteudo = (f'<main><div class="bloco-topo grande cat-{slug}"><h1>{E(nome)}</h1></div>'
-                    f'<p class="intro-cat">{E(texto_cat)}</p>{abre}{anuncio()}{grade(resto)}</main>')
+                    f'<p class="intro-cat">{E(texto_cat)}</p>{abre}{anuncio()}{grade(resto)}{fora}</main>')
         pagina(f"{slug}.html", f"{nome}: últimas notícias", conteudo, ativo=slug,
                descricao=texto_cat,
                imagem=topo.imagem if topo else "")
@@ -1774,7 +1832,7 @@ def gerar(noticias, resumos):
     urls = [(u, hoje) for u in ["index.html"] + [f"{s}.html" for s in CATS if s != "ultimas"]
             + ["sobre.html", "politica-editorial.html", "termos.html", "privacidade.html", "contato.html"]]
     urls += [(f'noticia/{r["slug"]}.html', r["criado"][:10]) for r in resumos.values()
-             if r.get("slug") and not removido(r)]
+             if r.get("slug") and not removido(r) and no_tema(r)]
     urls += [("arquivo.html", hoje)] + [(f"pessoa/{s}.html", hoje) for s in PAGINAS_PESSOAS]
     (SAIDA / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
