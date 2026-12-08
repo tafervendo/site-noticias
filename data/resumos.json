@@ -19202,9 +19202,9 @@
   "data": "2026-12-08T06:04:00+00:00",
   "titulo_original": "Hannah Arendt, filósofa alemã: “O perdão é a única reação que não se limita a reagir, mas age de maneira nova e inesperada”. Uma reflexão sobre recomeçar",
   "post": null,
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Elderly_person_reading_a_book_while_lying_on_a_couch_in_a_living_room_during_the_afternoon.jpg/1280px-Elderly_person_reading_a_book_while_lying_on_a_couch_in_a_living_room_during_the_afternoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "credito": "Foto: Shixart1985 / CC BY 2.0, via Wikimedia Commons",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Elderly_person_reading_a_book_while_lying_on_a_couch_in_a_living_room_during_the_afternoon.jpg",
+  "imagem": "",
+  "credito": "",
+  "credito_link": "",
   "em_alta": ""
  },
  "https://revistagalileu.globo.com/sociedade/noticia/2026/12/malasia-retoma-buscas-por-destrocos-de-aviao-desaparecido-ha-mais-de-12-anos.ghtml": {
@@ -19218,5 +19218,59 @@
  "https://gshow.globo.com/horoscopo-etc/noticia/dinheiro-supera-amor-entre-os-interesses-para-2027-veja-ranking.ghtml": {
   "recusado": true,
   "criado": "2026-12-08T08:46:20.912706+00:00"
+ },
+ "https://gshow.globo.com/globoplay/noticia/socrates-brasileiro-no-globoplay-por-que-o-idolo-do-futebol-tinha-esse-nome-documentario-explica.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T10:08:21.736054+00:00"
+ },
+ "https://revistaquem.globo.com/saude/noticia/2026/12/laura-fernandez-comemora-tres-semanas-de-sobriedade-e-avalia-possibilidade-de-voltar-a-beber.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T10:08:21.736054+00:00"
+ },
+ "https://catracalivre.com.br/noticias/cientistas-encontram-especies-podem-ser-novas-montanhas-isoladas/": {
+  "publicar": true,
+  "titulo": "Expedição na Amazônia reúne candidatas a espécies novas em serras isoladas",
+  "linha_fina": "Equipe passou 19 dias no Aracá e no Aracazinho, e os nomes oficiais só virão após publicação científica",
+  "paragrafos": [
+   "Entre agosto e setembro de 2026, pesquisadores passaram quase três semanas em serras do norte do Amazonas, regiões que ficam escondidas sob a copa contínua da floresta. Ao final de 19 dias de trabalho de campo, a equipe trouxe amostras de organismos que podem representar espécies inéditas para a ciência.",
+   "A base principal foi montada em um terreno elevado da Serra do Aracá, por volta de 1,2 mil metros acima do nível do mar. Um acampamento secundário ficou na montanha vizinha Aracazinho, que chega a 850 metros. Os expedicionários chegaram ao Aracá no dia 24 de agosto e retornaram a Barcelos em 12 de setembro. Entre os dois pontos há mais de 400 metros de diferença de altitude, o suficiente para abrigar ambientes bem distintos.",
+   "Quem comanda o trabalho é o zoólogo Miguel Trefaut, pesquisador ligado ao Instituto de Biociências da USP. Ele é responsável por um projeto de cinco anos, iniciado em novembro de 2024 e previsto até outubro de 2029, que busca levantar a biodiversidade das montanhas do norte amazônico. A viagem ao Aracá é apenas uma etapa desse esforço, que já reuniu coletas no Pico da Neblina e na Serra do Imeri.",
+   "Além de fazer um inventário, a equipe quer ir mais longe. A proposta é descrever táxons até agora desconhecidos e entender como esses territórios foram ocupados ao longo do tempo, comparando esse histórico com o que se observa em espécies da Mata Atlântica. Cada nova coleta entra nessa comparação.",
+   "Não há um número fechado de descobertas. Os grupos mencionados pelos pesquisadores somam algo próximo de vinte candidatas, mas esse valor é uma estimativa de campo, e não uma contagem definitiva. Cada uma precisa ser confrontada com o que a ciência já registrou antes de ser considerada uma espécie nova.",
+   "O processo formal depende de publicação em revista científica. A reportagem lembra o caso dos lagartos do Pico da Neblina, coletados em 2017 e nomeados em 2020 como Riolama grandis e Riolama stellata. Até que haja uma descrição oficial, as candidatas funcionam como hipóteses de trabalho.",
+   "Para quem acompanha a pesquisa, o episódio mostra a dimensão do que ainda falta catalogar no norte amazônico. Uma única expedição trouxe material de répteis, anfíbios e plantas, grupos bastante diferentes entre si. Os próximos passos são as análises em laboratório e a comparação com coleções, que vão indicar quais candidatas se confirmam."
+  ],
+  "tags": [
+   "Amazônia",
+   "espécies novas",
+   "biodiversidade",
+   "expedição científica"
+  ],
+  "pessoa": "",
+  "busca_imagem": "rainforest mountain expedition",
+  "categoria": "curiosidades",
+  "criado": "2026-12-08T10:08:21.736054+00:00",
+  "slug": "expedicao-na-amazonia-reune-candidatas-a-especies-novas-em-serras-isol-9ce642",
+  "fonte": "Catraca Livre",
+  "link": "https://catracalivre.com.br/noticias/cientistas-encontram-especies-podem-ser-novas-montanhas-isoladas/",
+  "data": "2026-12-08T10:04:00+00:00",
+  "titulo_original": "Cientistas encontram espécies que podem ser novas em montanhas isoladas da Amazônia: o que a expedição descobriu",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/4079/4742751335_f61c824219_b.jpg",
+  "credito": "Foto: D.Eickhoff / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/50823119@N08/4742751335",
+  "em_alta": ""
+ },
+ "https://catracalivre.com.br/noticias/sem-raspar-nem-arranhar-tirar-residuo-tecido-queimado/": {
+  "recusado": true,
+  "criado": "2026-12-08T10:08:21.736054+00:00"
+ },
+ "https://revistaquem.globo.com/entretenimento/tv-e-novelas/noticia/2026/12/marina-ruy-barbosa-rebate-walcyr-carrasco.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T10:08:21.736054+00:00"
+ },
+ "https://gshow.globo.com/realities/bbb/bbb-27/noticia/bbb-ja-teve-campeoes-mundiais-medalhistas-olimpicos-e-mais-veja-os-atletas-que-entraram-no-reality.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T10:08:21.736054+00:00"
  }
 }
