@@ -19507,5 +19507,71 @@
  "https://revistaquem.globo.com/noticias/noticia/2026/12/marina-ruy-barbosa-sera-homenageada-com-a-mais-alta-honraria-da-fundacao-casa-de-rui-barbosa.ghtml": {
   "recusado": true,
   "criado": "2026-12-08T15:36:08.708820+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/famosos/noticia/bruna-marquezine-curte-praia-com-shawn-mendes.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/bruna-marquezine-e-shawn-mendes-curtem-dia-de-sol-em-praia-no-rio-de-janeiro.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
+ },
+ "https://revistagalileu.globo.com/saude/noticia/2026/12/ia-revela-fraqueza-do-tipo-mais-grave-de-cancer-cerebral.ghtml": {
+  "publicar": true,
+  "titulo": "IA identifica brecha em tumor cerebral agressivo e abre novo caminho de tratamento",
+  "linha_fina": "Ferramenta de inteligência artificial mapeou padrões das células do glioblastoma e apontou a molécula MYT1L como alvo para tornar o tumor menos perigoso",
+  "paragrafos": [
+   "Uma inteligência artificial ajudou pesquisadores a encontrar uma fragilidade no glioblastoma, tipo de câncer cerebral considerado o mais agressivo e frequente entre adultos. Os achados foram divulgados na sexta-feira (4) em dois estudos publicados ao mesmo tempo na revista Nature, resultado de um trabalho conjunto de instituições da Europa e da Alemanha.",
+   "Para quem não acompanha o tema, o glioblastoma é um tumor que se forma no cérebro e costuma ser muito difícil de tratar. Uma das razões é que um mesmo tumor abriga células com aparências bem diferentes: algumas lembram neurônios, outras se parecem com células-tronco e há ainda as que assumem um perfil ligado à reação do organismo a machucados.",
+   "Além dessa variedade, as células conseguem trocar de perfil, processo conhecido como plasticidade celular. Essa capacidade de adaptação permite que o tumor escape de medicamentos que funcionariam contra determinados grupos de células, e é justamente esse ponto que os cientistas quiseram investigar.",
+   "Para entender esse comportamento, a equipe analisou amostras de tumores de 12 pacientes e reuniu informações sobre DNA, RNA e marcas epigenéticas, que indicam quais genes devem ser ligados ou desligados. Segundo Omer Bayraktar, líder de grupo no Instituto Wellcome Sanger, a proposta foi reconstruir o funcionamento das células a partir dos próprios dados, sem depender de suposições anteriores. O resultado mostrou que, mesmo mudando de identidade, as células seguem trajetórias relativamente previsíveis e ocupam regiões definidas dentro do tumor.",
+   "Quem liderou a análise das redes que controlam os genes foi Moritz Mall, do Centro Alemão de Pesquisa do Câncer, que examinou mais de 1 milhão de células de glioblastoma. Para dar conta de tanta informação, o grupo usou o scDORI, uma ferramenta de IA baseada em aprendizado profundo, capaz de identificar padrões complexos e reconstruir os mecanismos que regulam a atividade genética. Entre os reguladores encontrados estão moléculas que mantêm as células presas em determinados estados, dificultando que assumam outras identidades.",
+   "Uma dessas moléculas, a MYT1L, foi testada em células de glioblastoma coletadas de pacientes. Ao aumentar sua atividade, os cientistas viram cair a capacidade de transformação das células e a presença de características ligadas à malignidade. Quando essas células modificadas foram transplantadas em camundongos, os animais viveram mais do que os que receberam células tumorais sem alteração. Mall afirmou que a intenção é mudar o que as células fazem, e não apenas eliminá-las.",
+   "Apesar dos resultados animadores, a estratégia ainda está longe da aplicação clínica. Os experimentos foram feitos em células e em animais, e serão necessárias novas pesquisas para avaliar segurança e eficácia em seres humanos. Os cientistas planejam estender o método a outros tipos de câncer e a enfermidades do sistema nervoso central, na expectativa de que o mapeamento revele novas formas de intervenção."
+  ],
+  "tags": [
+   "glioblastoma",
+   "inteligência artificial",
+   "câncer cerebral",
+   "células tumorais"
+  ],
+  "pessoa": "",
+  "busca_imagem": "brain cells microscope",
+  "categoria": "curiosidades",
+  "criado": "2026-12-08T17:08:08.427261+00:00",
+  "slug": "ia-identifica-brecha-em-tumor-cerebral-agressivo-e-abre-novo-caminho-d-faf923",
+  "fonte": "Galileu",
+  "link": "https://revistagalileu.globo.com/saude/noticia/2026/12/ia-revela-fraqueza-do-tipo-mais-grave-de-cancer-cerebral.ghtml",
+  "data": "2026-12-08T17:08:08.427261+00:00",
+  "titulo_original": "IA descobre fraqueza do tipo mais grave de câncer cerebral",
+  "post": null,
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pyramidal_cells_-_brain_tissue.jpg",
+  "credito": "Foto: Juan Carlos Fonseca Mata / CC BY-SA 4.0",
+  "credito_link": "https://commons.wikimedia.org/w/index.php?curid=81667861",
+  "em_alta": ""
+ },
+ "https://catracalivre.com.br/saude-bem-estar/sentir-tontura-depois-de-comer-pode-estar-relacionado-a-queda-da-pressao-arterial/": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/noticia/frank-miller-lenda-dos-quadrinhos-morre-aos-69-anos.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
+ },
+ "https://revistaquem.globo.com/qual-comprar/noticia/2026/12/novo-membro-na-familia-de-ze-felipe-inspira-formas-de-homenagear-melhor-amigo.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
+ },
+ "https://revistagalileu.globo.com/ciencia/noticia/2026/12/quem-e-o-cientista-brasileiro-para-ficar-de-olho-em-2027-segundo-a-nature.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
+ },
+ "https://catracalivre.com.br/saude-bem-estar/fronha-cetim-ajuda-reduzir-frizz-quebra-fios-cabeleireiros/": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
+ },
+ "https://contigo.com.br/noticias/famosos/marido-de-sasha-meneghel-joao-lucas-abre-o-jogo-sobre-sua-masculinidade.phtml": {
+  "recusado": true,
+  "criado": "2026-12-08T17:08:08.427261+00:00"
  }
 }
