@@ -19061,5 +19061,47 @@
  "https://revistaquem.globo.com/noticias/noticia/2026/12/apos-ze-felipe-citar-portuguesa-interacao-dele-com-atriz-agita-a-web.ghtml": {
   "recusado": true,
   "criado": "2026-12-08T03:06:14.839430+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/noticia/2026/12/filhos-de-leandro-vao-a-justica-pelo-legado-do-pai-conheca-os-herdeiros-do-cantor.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T03:16:13.251155+00:00"
+ },
+ "https://gshow.globo.com/novelas/quem-ama-cuida/vem-por-ai/noticia/quem-ama-cuida-dora-revela-chantagem-de-ademir-a-dora.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-08T03:16:13.251155+00:00"
+ },
+ "https://catracalivre.com.br/noticias/tesouro-200-moedas-prata-2-2-mil-anos/": {
+  "publicar": true,
+  "titulo": "Tesouro de moedas de prata celtas com 2,2 mil anos é achado em obra na Hungria",
+  "linha_fina": "Mais de 200 peças pesando cerca de 2 quilos estavam a 40 centímetros do solo em terreno de Szombathely",
+  "paragrafos": [
+   "Em um antigo terreno agrícola na região de Szombathely, no oeste da Hungria, arqueólogos encontraram um conjunto de mais de 200 moedas de prata que ficou soterrado por cerca de 2,2 mil anos. O total pesa aproximadamente 2 quilos e estava a uns 40 centímetros da superfície. A descoberta aconteceu de maneira inesperada, durante estudos realizados antes da instalação de uma subestação de energia elétrica no local, e o achado agora ajuda a entender melhor o cotidiano da região no fim da Idade do Ferro.",
+   "As escavações no terreno começaram entre 2023 e 2025. Nas primeiras etapas, os pesquisadores encontraram apenas algumas moedas próximas à superfície. Com o auxílio de detectores de metal, a equipe conseguiu chegar ao ponto central onde o depósito estava concentrado. Uma parte das peças estava guardada dentro de um recipiente pequeno de argila, enquanto outras tinham sido espalhadas pelo trabalho do arado ao longo de séculos, motivo pelo qual apareciam soltas na terra.",
+   "As moedas pertencem ao tipo Velem, nome que faz referência a um povoado celta fortificado situado a cerca de 15 quilômetros dali. Os especialistas acreditam que elas tenham sido produzidas na própria região. Trata-se de tetradracmas, peças que imitavam o modelo das moedas gregas, fabricadas entre o fim do século 2 a.C. e o começo do século 1 a.C.",
+   "Por que o conjunto foi enterrado ainda não tem resposta definitiva. Uma linha de interpretação sugere que as moedas foram oferecidas como presente às divindades. Outra aposta que se tratava de uma reserva de dinheiro guardada no subsolo durante um período de instabilidade, por alguém que planejava recuperá-la depois. Como não há documentos escritos daquela época, nenhuma dessas hipóteses pode ser comprovada, e o fato de o local ser um campo agrícola deixa a questão em aberto.",
+   "De acordo com Eszter Kreiter, arqueóloga do Instituto Nacional de Arqueologia da Hungria, depósitos desse tipo são incomuns no continente europeu. Segundo ela, o caso anterior semelhante no país remonta ao fim da década de 1960. Para a especialista, o terreno revela que pessoas ocuparam a área por longos períodos, e as moedas se juntam a outros objetos encontrados no mesmo sítio arqueológico.",
+   "O conhecimento sobre os celtas da região vai além das moedas. Nas montanhas do oeste húngaro fica o povoado fortificado de Velem-Szent Vid, onde foram encontradas ferramentas agrícolas de ferro, sinal de que já havia plantio organizado no fim da Idade do Ferro. Esse quadro combina com a ideia de uma economia baseada em comércio e agricultura, na qual a prata tinha papel importante.",
+   "Instituições da área também acompanham o material. O Instituto Nacional de Arqueologia integra o Museu Nacional Húngaro, que possui quase 6 mil moedas de celtas e de outros grupos que viveram na Bacia dos Cárpatos. Já o Museu Savaria, em Szombathely, prepara uma mostra temporária com as peças do achado. Assim como outras moedas antigas, as de Velem revelam detalhes sobre a circulação da prata entre os celtas, um povo que se inspirava na arte grega, mas produzia o próprio dinheiro."
+  ],
+  "tags": [
+   "moedas celtas",
+   "Hungria",
+   "arqueologia",
+   "Idade do Ferro"
+  ],
+  "pessoa": "",
+  "busca_imagem": "ancient silver coins",
+  "categoria": "curiosidades",
+  "criado": "2026-12-08T03:16:13.251155+00:00",
+  "slug": "tesouro-de-moedas-de-prata-celtas-com-2-2-mil-anos-e-achado-em-obra-na-6d47da",
+  "fonte": "Catraca Livre",
+  "link": "https://catracalivre.com.br/noticias/tesouro-200-moedas-prata-2-2-mil-anos/",
+  "data": "2026-12-08T03:04:00+00:00",
+  "titulo_original": "Tesouro com mais de 200 moedas de prata de 2,2 mil anos é encontrado a 40 centímetros de profundidade em obra na Hungria",
+  "post": null,
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5a/02021_Hoard_of_Roman_silver_coins_from_Cichob%C3%B3rz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Gabinet Numizmatyczny D. Marciniak / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:02021_Hoard_of_Roman_silver_coins_from_Cichob%C3%B3rz.jpg",
+  "em_alta": ""
  }
 }
