@@ -132722,5 +132722,525 @@
   "morte": null
  },
  "b:dizzy woman sitting after meal": null,
- "b:satin pillowcase hair frizz": null
+ "b:satin pillowcase hair frizz": null,
+ "b:person back pain office": null,
+ "v:Val Marchiori": {
+  "descricao": "socialite, empresária, apresentadora e ex-modelo brasileira",
+  "nasc": 1974,
+  "morte": null
+ },
+ "p:Val Marchiori": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Val_Marchiori.jpg/1280px-Val_Marchiori.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Renato Cipriano / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Val_Marchiori.jpg"
+ },
+ "b:family gathering birthday party": [
+  {
+   "imagem": "https://live.staticflickr.com/5811/31259225755_36001491fd_b.jpg",
+   "credito": "Foto: vallgall / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/21223543@N02/31259225755"
+  }
+ ],
+ "v:Guerreiros do Sol": {
+  "descricao": "telenovela brasileira produzida e exibida pelo Globoplay",
+  "nasc": null,
+  "morte": null
+ },
+ "b:snake specimen museum collection": [
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Preserved_snakes%2C_Lee_Kong_Chian_Natural_History_Museum%2C_Singapore_-_20150808.jpg/1280px-Preserved_snakes%2C_Lee_Kong_Chian_Natural_History_Museum%2C_Singapore_-_20150808.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Jacklee / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Preserved_snakes,_Lee_Kong_Chian_Natural_History_Museum,_Singapore_-_20150808.jpg"
+  }
+ ],
+ "b:k-pop group stage performance": [
+  {
+   "imagem": "https://live.staticflickr.com/8095/8550423604_60a96fccbd_b.jpg",
+   "credito": "Foto: USAG-Humphreys / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31687107@N07/8550423604"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7067/6949288382_751259e3fb_b.jpg",
+   "credito": "Foto: USAG-Humphreys / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31687107@N07/6949288382"
+  }
+ ],
+ "b:vitamin b6 pills supplement": [
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/B_vitamin_supplement_tablets.jpg/1280px-B_vitamin_supplement_tablets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Ragesoss / CC BY-SA 3.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg"
+  }
+ ],
+ "v:Castelo de Chantilly": {
+  "descricao": "palácio acastelado em França",
+  "nasc": null,
+  "morte": null
+ },
+ "b:french chateau garden celebration": [
+  {
+   "imagem": "https://live.staticflickr.com/4027/4524109406_aafe752fdb_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/4524109406"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2750/4523475919_dd78e0dea4_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/4523475919"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4019/4524111558_6ae99a95fa_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/4524111558"
+  }
+ ],
+ "b:skincare serum face cream": null,
+ "b:brazilian government budget documents": null,
+ "b:white spots fingernails closeup": null,
+ "b:jewelry store robbery police": null,
+ "b:comic book graphic novel": [
+  {
+   "imagem": "https://live.staticflickr.com/4060/4385738784_513f49a01a_b.jpg",
+   "credito": "Foto: Enokson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47823583@N03/4385738784"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2731/4385738848_472d35d4c7_b.jpg",
+   "credito": "Foto: Enokson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47823583@N03/4385738848"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4026/4664670387_2cb5f0a3b6_b.jpg",
+   "credito": "Foto: jurvetson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124348109@N01/4664670387"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7071/7261036482_488a6cfa83_b.jpg",
+   "credito": "Foto: University of Salford / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/32104790@N02/7261036482"
+  }
+ ],
+ "b:brain scan mri artificial intelligence": null,
+ "v:Liga dos Campeões": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:football stadium night champions league": [
+  {
+   "imagem": "https://live.staticflickr.com/3811/13133794054_3cf80c7e77_b.jpg",
+   "credito": "Foto: Ungry Young Man / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/14385354@N00/13133794054"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3755/13133628773_e116bd4eec_b.jpg",
+   "credito": "Foto: Ungry Young Man / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/14385354@N00/13133628773"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3010/3006937755_e4c7bbc7c3_b.jpg",
+   "credito": "Foto: George M. Groutas / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22083482@N03/3006937755"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3040/3007699518_83fe48b589_b.jpg",
+   "credito": "Foto: George M. Groutas / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22083482@N03/3007699518"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7321/13397525344_361041ecc5_b.jpg",
+   "credito": "Foto: Terry Kearney / domínio público",
+   "credito_link": "https://www.flickr.com/photos/24490288@N04/13397525344"
+  }
+ ],
+ "b:highway accident crashed cars": [
+  {
+   "imagem": "https://live.staticflickr.com/2068/2477374996_0d95848ca0_b.jpg",
+   "credito": "Foto: daveynin / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124370018@N01/2477374996"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/126/361092149_0f367df15e_b.jpg",
+   "credito": "Foto: sylvar / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124401501@N01/361092149"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/135/361092965_c4fffe6ef0_b.jpg",
+   "credito": "Foto: sylvar / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124401501@N01/361092965"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/127/361094690_927676a16e_b.jpg",
+   "credito": "Foto: sylvar / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124401501@N01/361094690"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8009/7612509534_d1cef7cd1b_b.jpg",
+   "credito": "Foto: Highway Patrol Images / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/34236324@N05/7612509534"
+  }
+ ],
+ "b:emperor penguins antarctica ice": [
+  {
+   "imagem": "https://live.staticflickr.com/5538/11240212095_e1d923ee90_b.jpg",
+   "credito": "Foto: Christopher.Michel / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50979393@N00/11240212095"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5523/11240231654_ccabcc350c_b.jpg",
+   "credito": "Foto: Christopher.Michel / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50979393@N00/11240231654"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5106/5668754719_54baed0260_b.jpg",
+   "credito": "Foto: eliduke / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/80547277@N00/5668754719"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3830/11240225716_5a9c037a8d_b.jpg",
+   "credito": "Foto: Christopher.Michel / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50979393@N00/11240225716"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3769/11240254856_3d01e3f86e_b.jpg",
+   "credito": "Foto: Christopher.Michel / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50979393@N00/11240254856"
+  }
+ ],
+ "b:blue crab seafood market": [
+  {
+   "imagem": "https://live.staticflickr.com/1086/836957225_f1ab622484_b.jpg",
+   "credito": "Foto: avlxyz / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/10559879@N00/836957225"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1434/836960599_7b5749d074_b.jpg",
+   "credito": "Foto: avlxyz / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/10559879@N00/836960599"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1348/837799496_e996414a68_b.jpg",
+   "credito": "Foto: avlxyz / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/10559879@N00/837799496"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1002/836951255_650c578bb5_b.jpg",
+   "credito": "Foto: avlxyz / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/10559879@N00/836951255"
+  }
+ ],
+ "v:Aston Villa": {
+  "descricao": "clube de futebol sediado em Birmingham, Inglaterra",
+  "nasc": null,
+  "morte": null
+ },
+ "b:football stadium floodlights match": [
+  {
+   "imagem": "https://live.staticflickr.com/7363/13994724156_b5018ff605_b.jpg",
+   "credito": "Foto: Florian Christoph / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/113417287@N08/13994724156"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6040/6210008643_ecc08efa3f_b.jpg",
+   "credito": "Foto: Soft Surfaces Ltd / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/68055546@N03/6210008643"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7275/7142676073_34389a5781_b.jpg",
+   "credito": "Foto: Richard_of_England / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/57827564@N03/7142676073"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5737/21012398505_03db0c9e25_b.jpg",
+   "credito": "Foto: It's No Game / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/29057345@N04/21012398505"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3027/3003297699_1433d56f9b_b.jpg",
+   "credito": "Foto: EoinGardiner / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/18091975@N00/3003297699"
+  }
+ ],
+ "v:Grande Florianópolis": {
+  "descricao": "Grande Florianópolis",
+  "nasc": null,
+  "morte": null
+ },
+ "b:football stadium crowd match": [
+  {
+   "imagem": "https://live.staticflickr.com/2076/2487740918_0a39e271e2_b.jpg",
+   "credito": "Foto: Lawrie Cate / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/24298372@N04/2487740918"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4131/5203688754_ab989419e8_b.jpg",
+   "credito": "Foto: martha_chapa95 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/56192190@N05/5203688754"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4089/5219349188_0b6a10db9a_b.jpg",
+   "credito": "Foto: martha_chapa95 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/56192190@N05/5219349188"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1081/1275204899_43ac288a5e_b.jpg",
+   "credito": "Foto: Kieran Lynam / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17568422@N00/1275204899"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/165/388193664_b5e088e601_b.jpg",
+   "credito": "Foto: Art01852 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31491248@N00/388193664"
+  }
+ ],
+ "b:soccer team signing players": [
+  {
+   "imagem": "https://live.staticflickr.com/6152/6181424933_15e52ff972_b.jpg",
+   "credito": "Foto: wonker / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/94056408@N00/6181424933"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7413/11289009063_a59d0e89c4_b.jpg",
+   "credito": "Foto: wonker / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/94056408@N00/11289009063"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2942/15343537705_c1a8dc6d0b_b.jpg",
+   "credito": "Foto: US Embassy Canada / domínio público",
+   "credito_link": "https://www.flickr.com/photos/38144472@N04/15343537705"
+  }
+ ],
+ "b:wedding bride singing guests laughing": null,
+ "v:Ceia de Natal": {
+  "descricao": "refeição tradicionalmente consumida no Natal",
+  "nasc": null,
+  "morte": null
+ },
+ "b:christmas meat box gift": [
+  {
+   "imagem": "https://live.staticflickr.com/2822/11355657756_9eece3b7e7_b.jpg",
+   "credito": "Foto: morebyless / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/27121172@N00/11355657756"
+  }
+ ],
+ "b:prison cell door escape": null,
+ "b:luxury mansion aerial view": null,
+ "b:human eye close up": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/49443584791_4863b7d2ae_b.jpg",
+   "credito": "Foto: Ivan Radic / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/26344495@N05/49443584791"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8251/8508106614_ff8d2bd311_b.jpg",
+   "credito": "Foto: the_tphipps / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/63207059@N06/8508106614"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3469/3356357188_4be1e144c3_b.jpg",
+   "credito": "Foto: comedy_nose / domínio público",
+   "credito_link": "https://www.flickr.com/photos/23408922@N07/3356357188"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8341/8162626598_bfef3bf02b_b.jpg",
+   "credito": "Foto: Hugo Quintero / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/92529460@N00/8162626598"
+  }
+ ],
+ "b:shopping mall parking garage": [
+  {
+   "imagem": "https://live.staticflickr.com/7447/12547283093_e211ca6bb8_b.jpg",
+   "credito": "Foto: Phillip Pessar / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/25955895@N03/12547283093"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/50210147268_91e6067fcd_b.jpg",
+   "credito": "Foto: Elvert Barnes / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/95413346@N00/50210147268"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5516/9656006986_07ab256b16_b.jpg",
+   "credito": "Foto: Clotee Pridgen Allochuku / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44846110@N07/9656006986"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/50210146773_a3cc51c47b_b.jpg",
+   "credito": "Foto: Elvert Barnes / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/95413346@N00/50210146773"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/50210904237_8b215e0998_b.jpg",
+   "credito": "Foto: Elvert Barnes / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/95413346@N00/50210904237"
+  }
+ ],
+ "b:luxury sports car showroom": [
+  {
+   "imagem": "https://live.staticflickr.com/2818/9834385724_5c9b1472f2_b.jpg",
+   "credito": "Foto: motorblog / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/63114865@N02/9834385724"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5167/5252503356_f18df08617_b.jpg",
+   "credito": "Foto: nakhon100 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/8058098@N07/5252503356"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3757/19869744229_4e30282bb1_b.jpg",
+   "credito": "Foto: Uddhav Gupta / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/130113777@N08/19869744229"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5082/5226931851_c622869405_b.jpg",
+   "credito": "Foto: nakhon100 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/8058098@N07/5226931851"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5731/29332220693_41271bd6a4_b.jpg",
+   "credito": "Foto: docoverachiever / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/90692748@N04/29332220693"
+  }
+ ],
+ "v:Fernando Scherer": {
+  "descricao": "nadador brasileiro",
+  "nasc": 1974,
+  "morte": null
+ },
+ "p:Fernando Scherer": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fernando_Scherer_crop.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Raphael Koerich / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Fernando_Scherer_crop.jpg"
+ },
+ "b:dry frizzy hair treatment": null,
+ "b:rock music festival crowd stage": [
+  {
+   "imagem": "https://live.staticflickr.com/3498/3735171010_90582fc99c_b.jpg",
+   "credito": "Foto: Anirudh Koul / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/84856173@N00/3735171010"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3254/2722387472_a33e60021b_b.jpg",
+   "credito": "Foto: Jamiecat * / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/27330325@N08/2722387472"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2452/3734369273_fbac700f72_b.jpg",
+   "credito": "Foto: Anirudh Koul / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/84856173@N00/3734369273"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3812/9208348347_d413570e56_b.jpg",
+   "credito": "Foto: Gwyrosydd / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/57201140@N08/9208348347"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3155/2721560733_0c688a59dd_b.jpg",
+   "credito": "Foto: Jamiecat * / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/27330325@N08/2721560733"
+  }
+ ],
+ "b:boiled eggs cooking pot water": [
+  {
+   "imagem": "https://live.staticflickr.com/3922/14678151442_83938ab9fb_b.jpg",
+   "credito": "Foto: nan palmero / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/97402086@N00/14678151442"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3891/14492009097_6f55ab2b97_b.jpg",
+   "credito": "Foto: nan palmero / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/97402086@N00/14492009097"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2917/14698362413_d7235425bd_b.jpg",
+   "credito": "Foto: nan palmero / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/97402086@N00/14698362413"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2906/14655501306_2cc8c2b13e_b.jpg",
+   "credito": "Foto: nan palmero / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/97402086@N00/14655501306"
+  }
+ ],
+ "b:house fire destroyed home": [
+  {
+   "imagem": "https://live.staticflickr.com/4014/4385582269_875ce3d2e8_b.jpg",
+   "credito": "Foto: slagheap / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21414007@N00/4385582269"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2751/4248211922_c081695c02_b.jpg",
+   "credito": "Foto: mira66 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21804434@N02/4248211922"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3007/2927440015_6140d877ec_b.jpg",
+   "credito": "Foto: Kathleen Tyler Conklin / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/79865753@N00/2927440015"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7070/6899903335_8716eb87dd_b.jpg",
+   "credito": "Foto: Sydney Heritage / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/72079496@N04/6899903335"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2768/4234358616_f001a99c4c_b.jpg",
+   "credito": "Foto: mira66 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21804434@N02/4234358616"
+  }
+ ],
+ "b:travel luggage airport trip": [
+  {
+   "imagem": "https://live.staticflickr.com/2544/4105786757_fe77b12d14_b.jpg",
+   "credito": "Foto: skyepeale / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/36373626@N02/4105786757"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/170/467189004_f7dc3054ba_b.jpg",
+   "credito": "Foto: geishaboy500 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/49503154413@N01/467189004"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1016/4603358068_d2a61cc1c0_b.jpg",
+   "credito": "Foto: Drew Coffman / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39898825@N02/4603358068"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8090/8446326042_f8a96ba986_b.jpg",
+   "credito": "Foto: Strange Luke / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52741348@N02/8446326042"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3945/15710694686_cef4e43c36_b.jpg",
+   "credito": "Foto: hernanpba / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/67430875@N03/15710694686"
+  }
+ ],
+ "b:itchy skin doctor consultation": null,
+ "b:old apartment building living room": [
+  {
+   "imagem": "https://live.staticflickr.com/3078/3156631237_404f825e91_b.jpg",
+   "credito": "Foto: longlostcousin / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/67469019@N00/3156631237"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5239/7211702218_01b1e74a22_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/7211702218"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6068/6050057165_672ebe1959_b.jpg",
+   "credito": "Foto: ell brown / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/39415781@N06/6050057165"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/791/39004827160_4fe406b5bc_b.jpg",
+   "credito": "Foto: Queensland State Archives / domínio público",
+   "credito_link": "https://www.flickr.com/photos/60455048@N02/39004827160"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/130/392853871_d0b66ca2f4_b.jpg",
+   "credito": "Foto: krossbow / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/13194817@N00/392853871"
+  }
+ ]
 }
