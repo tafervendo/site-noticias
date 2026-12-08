@@ -2682,6 +2682,15 @@
   "nome": "Patrícia Poeta",
   "itens": [
    {
+    "titulo": "Choro de Caruso, surpresa de Faustão, 50 anos de Patrícia Poeta: relembre momentos emocionantes do Encontro",
+    "link": "https://gshow.globo.com/tv/encontro-com-patricia-poeta/noticia/choro-de-caruso-surpresa-de-faustao-50-anos-de-patricia-poeta-relembre-momentos-emocionantes-do-encontro.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-08T07:14:55.470317+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Patr%C3%ADcia_Poeta_001_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: BemDevassa / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Vídeos do episódio de 'Encontro com Patrícia Poeta' de segunda-feira, 7 de dezembro de 2026",
     "link": "https://gshow.globo.com/tv/encontro-com-patricia-poeta/episodio/2026/12/07/videos-do-episodio-de-encontro-com-patricia-poeta-de-segunda-feira-7-de-dezembro-de-2026.ghtml",
     "fonte": "Gshow",
@@ -10880,6 +10889,15 @@
  "roberto-carlos": {
   "nome": "Roberto Carlos",
   "itens": [
+   {
+    "titulo": "Roberto Carlos revela que fez música para namorada misteriosa e dispara: 'Quem manda é ela'",
+    "link": "https://www.terra.com.br/diversao/gente/roberto-carlos-revela-que-fez-musica-para-namorada-misteriosa-e-dispara-quem-manda-e-ela,72dd5a739055762eaf4f39fb9a075fffgo39wqgs.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-08T06:49:06+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/1280px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Teca Lamboglia from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Roberto Carlos, aos 85 anos, sobre aposentadoria após susto com calhambeque: 'Enquanto eu estiver cantando e em pé no palco eu não pretendo sair'",
     "link": "https://www.terra.com.br/diversao/tv/roberto-carlos-aos-85-anos-sobre-aposentadoria-apos-susto-com-calhambeque-enquanto-eu-estiver-cantando-e-em-pe-no-palco-eu-nao-pretendo-sair,55fbf9e9e5c902cb01eeec5da56f4b74b42h61k7.html",
@@ -31430,6 +31448,15 @@
   "nome": "Scheila Carvalho",
   "itens": [
    {
+    "titulo": "Após cirurgia, Scheila Carvalho revela por que trocou preenchimentos por lifting facial",
+    "link": "https://gshow.globo.com/comportamento/beleza/noticia/apos-cirurgia-scheila-carvalho-revela-por-que-trocou-preenchimentos-por-lifting-facial.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-08T07:14:55.470317+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/SCarvalho_em_2014.jpg/1280px-SCarvalho_em_2014.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Renato Cipriano / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Scheila Carvalho volta ao treinos da ioga e mostra boa forma após se recuperar de lifting facial",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/scheila-carvalho-volta-ao-treinos-da-ioga-e-mostra-boa-forma-apos-se-recuperar-de-lifting-facial.ghtml",
     "fonte": "Gshow",
@@ -35672,6 +35699,15 @@
   "nome": "Renato Góes",
   "itens": [
    {
+    "titulo": "Renato Góes mostra jeito 'draga' de Thaila: almoço na travessa e panetone inteiro; vídeos",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/renato-goes-brinca-com-jeito-draga-de-thaila-e-sobremesa-trazer-panetone-inteiro-videos.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-08T07:14:55.470317+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Renato_Goes.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: FaculdadeSenacPE / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Como Thaila Ayala e Renato Góes organizam a rotina com os filhos? Casal revela os segredos da criação",
     "link": "https://caras.com.br/atualidades/como-thaila-ayala-e-renato-goes-organizam-a-rotina-com-os-filhos-casal-revela-os-segredos-da-criacao.phtml",
     "fonte": "Caras",
@@ -35680,7 +35716,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Renato_Goes.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: FaculdadeSenacPE / CC BY 3.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "rita-ora": {
   "nome": "Rita Ora",

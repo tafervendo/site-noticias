@@ -130121,5 +130121,95 @@
  "b:baby video call smartphone": null,
  "b:man surfing ocean wave": null,
  "b:tv drama family argument": null,
- "b:brazilian money cash envelope": null
+ "b:brazilian money cash envelope": null,
+ "b:stairs staircase city building": [
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/City_Hall%2C_London%2C_Spiral_Staircase_-_1.jpg/1280px-City_Hall%2C_London%2C_Spiral_Staircase_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Colin / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:City_Hall,_London,_Spiral_Staircase_-_1.jpg"
+  }
+ ],
+ "v:Hannah Arendt": {
+  "descricao": "escritora e pensadora judia, nascida na Alemanha e radicada nos EUA",
+  "nasc": 1906,
+  "morte": 1975
+ },
+ "b:family tree genealogy chart": [
+  {
+   "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ajilesoro_Family_Tree%28SAKA_OLADELE_AJILESORO%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Foto: WaleBadiora / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Ajilesoro_Family_Tree(SAKA_OLADELE_AJILESORO).png"
+  }
+ ],
+ "v:São Vicente": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:colonial church brazil coast": null,
+ "b:butterfly dreaming sleeping man": null,
+ "b:soccer jersey football shirt": null,
+ "b:credit card payment bill": [
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Credit-cards.jpg/1280px-Credit-cards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Lotus Head from Johannesburg, Gauteng, South… / CC BY-SA 2.5, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg"
+  }
+ ],
+ "b:tired man after lunch": null,
+ "b:antarctica ozone hole satellite": null,
+ "b:homeless person pushing shopping cart": null,
+ "b:galaxy deep space nebula": null,
+ "b:christmas baby birthday cake": null,
+ "b:hungary silver coins hoard": [
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_05.jpg/1280px-Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: ZemplinTemplar / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_05.jpg"
+  },
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_01.jpg/1280px-Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: ZemplinTemplar / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_01.jpg"
+  },
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_02.jpg/1280px-Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: ZemplinTemplar / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_02.jpg"
+  },
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_04.jpg/1280px-Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: ZemplinTemplar / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_04.jpg"
+  },
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_03.jpg/1280px-Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: ZemplinTemplar / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_Treasury_permanent_exhibition_-_Ceramic_vessel_with_hoard_of_15th-16th_century_silver_coins_found_in_Michalovce_03.jpg"
+  }
+ ],
+ "b:red carpet gala dresses": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/51933295693_a1d45779e1_b.jpg",
+   "credito": "Foto: videek / domínio público",
+   "credito_link": "https://www.flickr.com/photos/193845755@N03/51933295693"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/741/21333144106_34b286f8d6_b.jpg",
+   "credito": "Foto: Peter Kudlacz / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/35457763@N07/21333144106"
+  }
+ ],
+ "b:cosmetic lip gloss tube": null,
+ "b:soap opera tv screen": [
+  {
+   "imagem": "https://live.staticflickr.com/1440/988926822_fededf4c83_b.jpg",
+   "credito": "Foto: Chris Bloom / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/51048785@N00/988926822"
+  }
+ ],
+ "b:car registration vehicle tax document": null,
+ "b:grandparent baby video call": null,
+ "b:car hit pedestrian street": null,
+ "b:child birthday party cake": null
 }
