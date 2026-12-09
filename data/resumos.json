@@ -20158,5 +20158,47 @@
  "https://revistaquem.globo.com/noticias/noticia/2026/12/influencer-diz-que-marido-jogou-no-lixo-pen-drive-com-r-280-mil-em-bitcoin.ghtml": {
   "recusado": true,
   "criado": "2026-12-09T08:35:42.180653+00:00"
+ },
+ "https://gshow.globo.com/carnaval/2027/noticia/leo-foguete-vai-pela-primeira-vez-em-ensaio-da-grande-rio-e-surpreende-anitta-com-visita.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-09T10:47:21.212514+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/amamentando-isabella-scherer-tira-leite-durante-shooting-e-explica-ordenha-limitada.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-09T10:47:21.212514+00:00"
+ },
+ "https://catracalivre.com.br/saude-bem-estar/cientistas-descobriram-um-fator-surpreendente-que-impulsiona-o-alzheimer-fora-do-cerebro/": {
+  "publicar": true,
+  "titulo": "Alzheimer pode ter impulso de células de defesa que começam fora do cérebro",
+  "linha_fina": "Em camundongos, bloquear sinais vindos dos linfonodos reduziu de forma drástica a degeneração cerebral",
+  "paragrafos": [
+   "Pesquisadores da Universidade de Washington, em St. Louis, nos Estados Unidos, identificaram uma possível origem para células de defesa que se acumulam no cérebro em casos de Alzheimer. O trabalho foi divulgado em 3 de setembro na revista Nature Neuroscience e aponta para um ponto de partida que fica longe do sistema nervoso.",
+   "Para quem não acompanha o tema, os linfócitos T são células do sistema imunológico que costumam atacar microrganismos invasores e células infectadas. Em pessoas com Alzheimer e em outras doenças ligadas à proteína tau, esse tipo de célula aparece em quantidade muito acima do normal no cérebro. Até agora, porém, os especialistas não sabiam de onde elas vinham nem o que as empurrava para dentro do órgão, e isso dificultava a criação de tratamentos direcionados.",
+   "O grupo liderado por David Holtzman já havia mostrado, em um trabalho anterior, que retirar as células T do cérebro de camundongos evitou boa parte da degeneração que surge nos animais que reproduzem os danos provocados pela proteína tau. A pergunta seguinte era justamente entender a origem dessas células e o motivo de elas migrarem para o tecido cerebral.",
+   "Os cientistas observaram que as células dendríticas, responsáveis por apresentar aos linfócitos T os alvos que eles devem atacar, quase não existem no cérebro. Ao eliminar essas células dos linfonodos e de outros locais do corpo dos roedores, a quantidade de células T cerebrais, sobretudo as do tipo CD8, caiu quase a zero, e os danos associados diminuíram junto. Os emaranhados de tau, no entanto, continuaram presentes.",
+   "Os animais também preservaram a memória e outras funções cognitivas. Isso sugere que reduzir a atividade das células T pode ajudar a desacelerar o declínio mental, mesmo quando as alterações da tau permanecem no cérebro. Segundo Holtzman, uma hipótese é que os danos causados pela tau liberem material de células cerebrais, que seguiria até os linfonodos do pescoço. Lá, as células dendríticas captariam esse material e o transformariam em alvo para as células T, que depois seriam enviadas ao cérebro. Essa explicação ainda não foi confirmada, pois o sinal exato não foi identificado.",
+   "Holtzman destacou que o achado é interessante justamente porque o processo começa fora do cérebro, região de acesso difícil para remédios por causa da barreira hematoencefálica. Ele lembrou que existem formas de manipular as células T já estudadas e aprovadas para outras enfermidades, mas pouco exploradas em doenças neurodegenerativas. Assim, em vez de levar o medicamento ao órgão, talvez seja possível agir na fonte, nos linfonodos e no próprio sistema imunológico.",
+   "Os próximos passos já estão em andamento. A equipe pretende testar se bloquear as células dendríticas na meia-idade, período em que os emaranhados de tau costumam começar a surgir, produz a mesma proteção vista quando o bloqueio foi feito desde o nascimento dos animais. Os pesquisadores também tentam descobrir o sinal que orienta as células T em direção ao cérebro. Se ele for identificado, poderá abrir mais uma forma de impedir que essas células cheguem ao tecido e causem danos. Todos os resultados até aqui vêm de experimentos com camundongos, e ainda será preciso verificar se o mesmo mecanismo ocorre em humanos."
+  ],
+  "tags": [
+   "Alzheimer",
+   "células T",
+   "neurodegeneração",
+   "sistema imunológico"
+  ],
+  "pessoa": "",
+  "busca_imagem": "human brain research",
+  "categoria": "curiosidades",
+  "criado": "2026-12-09T10:47:21.212514+00:00",
+  "slug": "alzheimer-pode-ter-impulso-de-celulas-de-defesa-que-comecam-fora-do-ce-6e8c60",
+  "fonte": "Catraca Livre",
+  "link": "https://catracalivre.com.br/saude-bem-estar/cientistas-descobriram-um-fator-surpreendente-que-impulsiona-o-alzheimer-fora-do-cerebro/",
+  "data": "2026-12-09T10:40:57+00:00",
+  "titulo_original": "Cientistas descobriram um fator surpreendente que impulsiona o Alzheimer fora do cérebro",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/4482/37484649246_490c5e358f_b.jpg",
+  "credito": "Foto: National Institutes of Health (NIH) / domínio público",
+  "credito_link": "https://www.flickr.com/photos/132318516@N08/37484649246",
+  "em_alta": ""
  }
 }
