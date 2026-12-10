@@ -142640,5 +142640,267 @@
   }
  ],
  "b:mascara eyelash makeup application": null,
- "b:television drama cast": null
+ "b:television drama cast": null,
+ "b:science fiction books stack": [
+  {
+   "imagem": "https://live.staticflickr.com/4014/4399929811_4c5ef1ce6f_b.jpg",
+   "credito": "Foto: romana klee / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/28581290@N08/4399929811"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/52038597994_e4f2d64f4f_b.jpg",
+   "credito": "Foto: generalising / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/97534175@N00/52038597994"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/52038602199_b3fdfa6ffa_b.jpg",
+   "credito": "Foto: generalising / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/97534175@N00/52038602199"
+  }
+ ],
+ "b:desk globe on table": [
+  {
+   "imagem": "https://live.staticflickr.com/4118/5439996103_74727f61a5_b.jpg",
+   "credito": "Foto: creecher94 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/42736403@N08/5439996103"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4023/4380002054_291e51a29a_b.jpg",
+   "credito": "Foto: Orin Zebest / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/33917831@N00/4380002054"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8155/7635563722_e4ea88f146_b.jpg",
+   "credito": "Foto: The Official CTBTO Photostream / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40662521@N07/7635563722"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6234/6373816035_3253d5d3c2_b.jpg",
+   "credito": "Foto: poweron / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17392435@N00/6373816035"
+  }
+ ],
+ "b:antique science books library": [
+  {
+   "imagem": "https://live.staticflickr.com/4143/4771825575_2f6d5bc1e1_b.jpg",
+   "credito": "Foto: Enokson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47823583@N03/4771825575"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1777/43118277285_254e239e51_b.jpg",
+   "credito": "Foto: Free Public Domain Illustrations by rawpixel / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/153584064@N07/43118277285"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7725/16685212913_1f6f1c5880_b.jpg",
+   "credito": "Foto: Provenance Online Project / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/58558794@N07/16685212913"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7707/16683016964_8ed90b3d1c_b.jpg",
+   "credito": "Foto: Provenance Online Project / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/58558794@N07/16683016964"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7723/17117714668_2bea66e73e_b.jpg",
+   "credito": "Foto: Provenance Online Project / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/58558794@N07/17117714668"
+  }
+ ],
+ "b:jigsaw puzzle world map": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/52997695057_57e0fa4c6b_b.jpg",
+   "credito": "Foto: Nate Loper • #ArizonaGuide ️ / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/46478303@N03/52997695057"
+  }
+ ],
+ "b:forest themed interior decor": null,
+ "v:Mark Zuckerberg": {
+  "descricao": "Diretor-executivo do Facebook",
+  "nasc": 1984,
+  "morte": null
+ },
+ "p:Mark Zuckerberg": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mark_Zuckerberg_%282025%29.jpg/1280px-Mark_Zuckerberg_%282025%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Jeff Sainlar; Social Producer and Editor, Meta / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025).jpg"
+ },
+ "b:luxury car gift keys": null,
+ "v:David Beckham": {
+  "descricao": "futebolista inglês",
+  "nasc": 1975,
+  "morte": null
+ },
+ "p:David Beckham": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Soccer Aid for Unicef / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_(cropped2).jpg"
+ },
+ "b:vintage black evening gown": null,
+ "v:Lan Lanh": {
+  "descricao": "percussionista, compositora e vocalista brasileira",
+  "nasc": 1968,
+  "morte": null
+ },
+ "p:Lan Lanh": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Lan_Lan.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Tiago Celestino from Bahia, Brazil / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Lan_Lan.jpg"
+ },
+ "b:silver charm pendant jewelry": null,
+ "b:tv series script pages": [
+  {
+   "imagem": "https://live.staticflickr.com/74/194358237_7f5bf27f95_b.jpg",
+   "credito": "Foto: shrff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/36256722@N00/194358237"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/49785612067_8fcaa643e7_b.jpg",
+   "credito": "Foto: Corvair Owner / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/59398780@N00/49785612067"
+  }
+ ],
+ "b:brazilian backyard garden": null,
+ "b:satellite orbiting earth space": null,
+ "b:oat banana pancakes breakfast": null,
+ "b:flash flood river rescue": null,
+ "b:coronavirus hospital ward doctor": null,
+ "b:football coach tactical board": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/49834167477_4cf96dcd15_b.jpg",
+   "credito": "Foto: footycomimages / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/188197504@N02/49834167477"
+  }
+ ],
+ "b:christmas gift box ribbon": null,
+ "b:luxury sports car gift": null,
+ "b:pickup truck semi trailer crash highway": null,
+ "b:retirement pension money calculator": null,
+ "b:mature skin cream jar": null,
+ "b:ancient greek river flowing stones": null,
+ "b:senior woman balance exercise chair": null,
+ "b:court gavel money debt": null,
+ "b:music studio headphones mixing console": null,
+ "b:online shopping scam phone": null,
+ "v:Palavra Cantada": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:farm eggs milk basket": [
+  {
+   "imagem": "https://live.staticflickr.com/5327/7414362638_510e1e10b0_b.jpg",
+   "credito": "Foto: USDAgov / domínio público",
+   "credito_link": "https://www.flickr.com/photos/41284017@N08/7414362638"
+  }
+ ],
+ "b:historic italian house courtyard": null,
+ "b:mattress bedroom cleaning": null,
+ "b:heel skin close-up": [
+  {
+   "imagem": "https://live.staticflickr.com/3230/2331455705_37aa8e363d_b.jpg",
+   "credito": "Foto: geishaboy500 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/49503154413@N01/2331455705"
+  }
+ ],
+ "b:minimalist nail polish manicure": null,
+ "b:young woman apartment keys": null,
+ "b:child custody court gavel": null,
+ "b:helicopter accident wreckage": [
+  {
+   "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Iron_44_Helicopter_Crash_Wreckage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Foto: Unknown author Unknown author / Public domain, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:Iron_44_Helicopter_Crash_Wreckage.jpg"
+  }
+ ],
+ "b:resort private villa pool": [
+  {
+   "imagem": "https://live.staticflickr.com/4079/5394897504_b5b2922bbd_b.jpg",
+   "credito": "Foto: Jeda Villa Bali / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53779476@N08/5394897504"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4154/5394853740_6721631299_b.jpg",
+   "credito": "Foto: Jeda Villa Bali / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53779476@N08/5394853740"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5095/5394903920_cd975fc09c_b.jpg",
+   "credito": "Foto: Jeda Villa Bali / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53779476@N08/5394903920"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8512/8475181617_fee3766997_b.jpg",
+   "credito": "Foto: Prayitno / Thank you for (12 millions +) view / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/34128007@N04/8475181617"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8380/8472062913_b1efbbee0f_b.jpg",
+   "credito": "Foto: Prayitno / Thank you for (12 millions +) view / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/34128007@N04/8472062913"
+  }
+ ],
+ "b:vineyard estate house garden": null,
+ "b:movie film set cinema": [
+  {
+   "imagem": "https://live.staticflickr.com/132/330726508_fc243e0a19_b.jpg",
+   "credito": "Foto: mark sebastian / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/71865026@N00/330726508"
+  }
+ ],
+ "b:deodorant stick bathroom night": null,
+ "b:luxury apartment renovation interior": [
+  {
+   "imagem": "https://live.staticflickr.com/3088/3122656639_fe751fb98c_b.jpg",
+   "credito": "Foto: Jeremy Levine Design / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/25186605@N04/3122656639"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3388/3640922830_279fd38fa1_b.jpg",
+   "credito": "Foto: Jeremy Levine Design / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/25186605@N04/3640922830"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3332/3640921488_c3a578da95_b.jpg",
+   "credito": "Foto: Jeremy Levine Design / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/25186605@N04/3640921488"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3086/2819492584_9e81ddffe7_b.jpg",
+   "credito": "Foto: Jeremy Levine Design / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/25186605@N04/2819492584"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6023/5997466993_b88c9bdd74_b.jpg",
+   "credito": "Foto: Mike Hauser / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/35314767@N00/5997466993"
+  }
+ ],
+ "b:cockatiel bird cage": [
+  {
+   "imagem": "https://live.staticflickr.com/6173/6262825604_8c8cbedb79_b.jpg",
+   "credito": "Foto: audreyjm529 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/98799884@N00/6262825604"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3215/3115891195_fd285c423c_b.jpg",
+   "credito": "Foto: sun dazed / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/8411191@N07/3115891195"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2130/2487735402_bb614b933d_b.jpg",
+   "credito": "Foto: Xymena / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/33606314@N00/2487735402"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2673/4128875700_3ff19d66c9_b.jpg",
+   "credito": "Foto: Ishan Manjrekar / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/33777810@N08/4128875700"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3257/2909104381_c872ff84a7_b.jpg",
+   "credito": "Foto: liberalmind1012 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50631797@N00/2909104381"
+  }
+ ]
 }
