@@ -145413,5 +145413,317 @@
  "b:philosophy book open reading": null,
  "b:movie theater popcorn comedy": null,
  "b:plastic bottle recycled bridge": null,
- "b:comic book pages": null
+ "b:comic book pages": null,
+ "b:bronze sculpture thinker replica": null,
+ "p:Susana Werner": null,
+ "b:healthy sweets sugar free": [
+  {
+   "imagem": "https://live.staticflickr.com/2926/14811072986_1b8f824393_b.jpg",
+   "credito": "Foto: oonhs / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/51903019@N05/14811072986"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8331/8366541897_b3cbeae4fc_b.jpg",
+   "credito": "Foto: Lablascovegmenu / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/35022955@N06/8366541897"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6075/6064306475_0226f9bf30_b.jpg",
+   "credito": "Foto: Chocolate-Dessert-Recipes.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/66677611@N08/6064306475"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7791/18260974566_712cc3e558_b.jpg",
+   "credito": "Foto: James St. John / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47445767@N05/18260974566"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5595/15093413180_6aa4c3eb9a_b.jpg",
+   "credito": "Foto: PersonalCreations.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/127294011@N07/15093413180"
+  }
+ ],
+ "b:blind lioness wildlife": null,
+ "v:Doces Bárbaros": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:vintage book stack 1970s": null,
+ "b:reality show TV studio": null,
+ "b:black summer dress outfit": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/51318152086_ae2862f34b_b.jpg",
+   "credito": "Foto: wrinkledgal / domínio público",
+   "credito_link": "https://www.flickr.com/photos/184513163@N07/51318152086"
+  }
+ ],
+ "v:Janet Jackson": {
+  "descricao": "artista norte-americana",
+  "nasc": 1966,
+  "morte": null
+ },
+ "b:baby first tooth fairy": null,
+ "v:Rebecca Romijn": {
+  "descricao": "atriz e modelo norte-americana",
+  "nasc": 1972,
+  "morte": null
+ },
+ "p:Rebecca Romijn": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Rebecca_Romijn_by_Gage_Skidmore_2.jpg/1280px-Rebecca_Romijn_by_Gage_Skidmore_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Gage Skidmore / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Rebecca_Romijn_by_Gage_Skidmore_2.jpg"
+ },
+ "b:woman stretching in bed": [
+  {
+   "imagem": "https://live.staticflickr.com/3337/3261746496_5980283204_b.jpg",
+   "credito": "Foto: Lars Plougmann / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/75062596@N00/3261746496"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2400/2317317521_ce122c2737_b.jpg",
+   "credito": "Foto: Todd Baker << technowannabe / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/99911874@N00/2317317521"
+  }
+ ],
+ "b:acoustic guitar pantanal": null,
+ "b:school children classroom activities": [
+  {
+   "imagem": "https://live.staticflickr.com/4356/36166611564_5f358bb703_b.jpg",
+   "credito": "Foto: pellethepoet / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47201412@N02/36166611564"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5174/5457510153_a05a7f9aaa_b.jpg",
+   "credito": "Foto: USAG-Humphreys / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31687107@N07/5457510153"
+  }
+ ],
+ "v:Tia Surica": {
+  "descricao": "cantora brasileira",
+  "nasc": 1940,
+  "morte": null
+ },
+ "p:Tia Surica": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Tia_Surica_2016_%284819%29.jpg/1280px-Tia_Surica_2016_%284819%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Cristina Índio do Brasil/Agência Brasil / CC BY 3.0 br, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Tia_Surica_2016_(4819).jpg"
+ },
+ "b:modern house interior decoration": [
+  {
+   "imagem": "https://live.staticflickr.com/5563/15050671098_d3df879d98_b.jpg",
+   "credito": "Foto: Luna Jubilee / !bang poses / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/13959690@N05/15050671098"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3894/14211466038_fe3a2fac90_b.jpg",
+   "credito": "Foto: tnssofres / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/124561666@N02/14211466038"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2819/10843366123_4c57183626_b.jpg",
+   "credito": "Foto: pavlinajane / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/60291025@N05/10843366123"
+  }
+ ],
+ "b:baby monkey zoo": [
+  {
+   "imagem": "https://live.staticflickr.com/36/95080116_9f525ae878_b.jpg",
+   "credito": "Foto: ff137 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/96208357@N00/95080116"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/241/462583446_6b555e1dca_b.jpg",
+   "credito": "Foto: bartdubelaar / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/7859299@N04/462583446"
+  }
+ ],
+ "b:decorated nails manicure": null,
+ "b:lemon mousse dessert glass": null,
+ "b:chocolate boxes customs inspection": null,
+ "b:baby monkey sitting": [
+  {
+   "imagem": "https://live.staticflickr.com/36/95080116_9f525ae878_b.jpg",
+   "credito": "Foto: ff137 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/96208357@N00/95080116"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8072/8330463364_2d42040332_b.jpg",
+   "credito": "Foto: Nupur Dasgupta / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/48904977@N02/8330463364"
+  }
+ ],
+ "b:vineyard mountain winery landscape": [
+  {
+   "imagem": "https://live.staticflickr.com/22/93640977_475ac7e97d_b.jpg",
+   "credito": "Foto: john weiss / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/30682070@N00/93640977"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/66/190284514_59ac2e8e1c_b.jpg",
+   "credito": "Foto: jimg944 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21203533@N00/190284514"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4123/4774777082_662d0a6d55_b.jpg",
+   "credito": "Foto: stefano lubiana wines / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50979249@N06/4774777082"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/72/198487813_cc826307b8_b.jpg",
+   "credito": "Foto: jimg944 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21203533@N00/198487813"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7264/13585362273_781b5f440c_b.jpg",
+   "credito": "Foto: Malcolm Carlaw / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/48865807@N06/13585362273"
+  }
+ ],
+ "b:soccer jersey folded": null,
+ "b:esports arena gaming stage": null,
+ "b:esports trophy gaming": null,
+ "b:mansion garden fruit trees": [
+  {
+   "imagem": "https://live.staticflickr.com/8459/8064326073_78252b840b_b.jpg",
+   "credito": "Foto: Dave Catchpole / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52957117@N04/8064326073"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8310/8064331832_d69559115b_b.jpg",
+   "credito": "Foto: Dave Catchpole / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52957117@N04/8064331832"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8454/8064326955_472235b6b9_b.jpg",
+   "credito": "Foto: Dave Catchpole / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52957117@N04/8064326955"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8182/8064327606_6851c8b528_b.jpg",
+   "credito": "Foto: Dave Catchpole / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52957117@N04/8064327606"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8038/8064332276_e5fa7807e3_b.jpg",
+   "credito": "Foto: Dave Catchpole / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52957117@N04/8064332276"
+  }
+ ],
+ "b:television reality show stage": [
+  {
+   "imagem": "https://live.staticflickr.com/5323/10070233306_20dd7443d3_b.jpg",
+   "credito": "Foto: Sacred Heart Rehabilitation Center / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/54300448@N05/10070233306"
+  }
+ ],
+ "b:framed picture hanging wall": [
+  {
+   "imagem": "https://live.staticflickr.com/4029/4304581412_f424b2e6d1_b.jpg",
+   "credito": "Foto: Horia Varlan / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10361931@N06/4304581412"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7497/15539774240_181960cf8b_b.jpg",
+   "credito": "Foto: mariana abasolo / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/56777603@N00/15539774240"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6161/6219258060_c4f8816771_b.jpg",
+   "credito": "Foto: david_shankbone / domínio público",
+   "credito_link": "https://www.flickr.com/photos/27865228@N06/6219258060"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3080/3202175707_bc6cb57407_b.jpg",
+   "credito": "Foto: CarbonNYC [in SF!] / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/15923063@N00/3202175707"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3261/2770632689_442fa75742_b.jpg",
+   "credito": "Foto: anyjazz65 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/49024304@N00/2770632689"
+  }
+ ],
+ "b:garden pond with fountain": [
+  {
+   "imagem": "https://live.staticflickr.com/3630/3477519503_d4b67bce6a_b.jpg",
+   "credito": "Foto: Mo Kaiwen 莫楷文 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/23282118@N05/3477519503"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3397/3477519887_7c639ae0ba_b.jpg",
+   "credito": "Foto: Mo Kaiwen 莫楷文 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/23282118@N05/3477519887"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4650/28326237119_6d1cbda379_b.jpg",
+   "credito": "Foto: cultivar413 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/131880272@N06/28326237119"
+  }
+ ],
+ "b:christmas tree with led lights": [
+  {
+   "imagem": "https://live.staticflickr.com/69/31428241082_7662a21c2d_b.jpg",
+   "credito": "Foto: MIKI Yoshihito. (#mikiyoshihito) / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/7940758@N07/31428241082"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2714/4189051802_67a0fe091e_b.jpg",
+   "credito": "Foto: MSVG / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/13907834@N00/4189051802"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4005/4260617446_9dbe6258a0_b.jpg",
+   "credito": "Foto: MSVG / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/13907834@N00/4260617446"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7474/15792336310_ccd5f4339b_b.jpg",
+   "credito": "Foto: Thad Zajdowicz / domínio público",
+   "credito_link": "https://www.flickr.com/photos/40632439@N00/15792336310"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2746/4191807014_c670a6a4be_b.jpg",
+   "credito": "Foto: MSVG / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/13907834@N00/4191807014"
+  }
+ ],
+ "b:horse ranch lake farm": [
+  {
+   "imagem": "https://live.staticflickr.com/3509/3214954790_0f5f9c907e_b.jpg",
+   "credito": "Foto: John-Morgan / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/24742305@N00/3214954790"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4010/4571258714_e5712e5b7d_b.jpg",
+   "credito": "Foto: dimsis / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/62001345@N00/4571258714"
+  }
+ ],
+ "b:gift wrapped present books": null,
+ "b:zodiac signs astrology cards": null,
+ "b:beach summer clothes shopping": null,
+ "b:stainless steel frying pan": null,
+ "b:medieval knight armor": [
+  {
+   "imagem": "https://live.staticflickr.com/3726/9534915722_4148ebd3e0_b.jpg",
+   "credito": "Foto: Sam Howzit / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/12508217@N08/9534915722"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8105/8461795897_3f5847eec9_b.jpg",
+   "credito": "Foto: Mike65444 / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/27684119@N03/8461795897"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1477/26752084696_9d97f908e8_b.jpg",
+   "credito": "Foto: One lucky guy / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/8765199@N07/26752084696"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3749/9534913622_2257196f23_b.jpg",
+   "credito": "Foto: Sam Howzit / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/12508217@N08/9534913622"
+  }
+ ]
 }
