@@ -1,5 +1,62 @@
 [
  {
+  "titulo": "Você no BBB: último dia para escanear o QR Code e participar da promoção inédita",
+  "link": "https://gshow.globo.com/realities/bbb/bbb-27/noticia/voce-no-bbb-ultimo-dia-para-escanear-o-qr-code-e-participar-da-promocao-inedita.ghtml",
+  "trecho": "Tadeu Schmidt explica a dinâmica do Você no BBB O BBB 27 estreia em janeiro, e ainda dá tempo de realizar o sonho de fazer parte do reality show! Esta sexta-feira (11) é o último dia para participar da promoção VOCÊ NO…",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "data": "2026-12-11T04:07:48.875887+00:00",
+  "busca_imagem": "qr code smartphone scan",
+  "vetadas": [
+   "https://live.staticflickr.com/7238/7223045392_5c9eb9f9d7_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/8397/8693340030_12520e2d01_b.jpg",
+  "credito": "Foto: pr_ip / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/35889705@N04/8693340030",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "'Bolão da Firma', nova comédia do Núcleo de Filmes dos Estúdios Globo, ganha cena inédita; assista",
+  "link": "https://gshow.globo.com/cultura-pop/filmes/noticia/bolao-da-firma-nova-comedia-do-nucleo-de-filmes-dos-estudios-globo-ganha-cena-inedita-assista.ghtml",
+  "trecho": "Assista cena exclusiva de \"Bolão da Firma\" \"Bolão da Firma\", nova comédia do Núcleo de Filmes dos Estúdios Globo que estreia nesta sexta-feira (11) no Globoplay, ganhou uma cena inédita, com Ed Gama fazendo uma…",
+  "credito": "Foto: Elijah Flores baesik / CC0, via Wikimedia Commons",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Movie_theater_seats_%28Unsplash%29.jpg/1280px-Movie_theater_seats_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-11T04:07:48.875887+00:00",
+  "busca_imagem": "movie theater cinema seats",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Movie_theater_seats_(Unsplash).jpg",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Léo Foguete perde 13 kg no Dança dos Famosos e personal explica estratégia para recuperar massa muscular",
+  "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/leo-foguete-perde-13-kg-no-danca-dos-famosos-e-personal-explica-estrategia-para-recuperar-massa-muscular.ghtml",
+  "trecho": "Veja o treino de Léo Foguete com seu personal trainer Léo Foguete revelou que perdeu 13 quilos durante sua participação no Dança dos Famosos 2026. Segundo ele, a rotina intensa de shows com os treinos o levaram a perda…",
+  "credito": "Foto: Governo de Sergipe / CC BY 4.0, via Wikimedia Commons",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/41/L%C3%A9o_Foguete_-_Arrai%C3%A1_do_Povo_-_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-11T04:07:48.875887+00:00",
+  "busca_imagem": "man gym weight loss",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:L%C3%A9o_Foguete_-_Arrai%C3%A1_do_Povo_-_2025.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Léo Foguete"
+ },
+ {
+  "titulo": "GiroPop: Ludmilla, Ivete Sangalo e DENNIS lançam apostas para o Carnaval 2027",
+  "link": "https://gshow.globo.com/cultura-pop/noticia/giropop-ludmilla-ivete-sangalo-e-dennis-lancam-apostas-para-o-carnaval-2027.ghtml",
+  "trecho": "O ano ainda nem acabou, mas os artistas já estão de olho no Carnaval 2027! Ludmilla, Ivete Sangalo e DENNIS estão entre os nomes que…",
+  "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg/1280px-Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-11T04:07:48.875887+00:00",
+  "busca_imagem": "carnival party crowd night",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Ivete_Sangalo_SAM_0058_(54481946217)_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Ivete Sangalo"
+ },
+ {
   "titulo": "Quem Ama Cuida: Pilar invade apartamento e leva tapa na cara; veja de quem",
   "link": "https://gshow.globo.com/novelas/quem-ama-cuida/vem-por-ai/noticia/quem-ama-cuida-pilar-invade-apartamento-e-leva-tapa-na-cara-veja-de-quem.ghtml",
   "trecho": "Quem Ama Cuida: confira cenas do próximo capítulo, dia 11/12 Pilar (Isabel Teixeira) vive uma espiral de derrotas que só parece crescer, em Quem Ama Cuida. Despejo, processo movido contra ela pela filha mais velha, bens…",
@@ -7,8 +64,8 @@
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-11T02:17:00.374408+00:00",
-  "busca_imagem": "woman slapped face argument"
+  "data": "2026-12-11T04:36:31+00:00",
+  "busca_imagem": "slap in face argument"
  },
  {
   "titulo": "Live-action de 'Como Treinar o Seu Dragão 2' ganha trailer com Cate Blanchett; assista",
@@ -18,8 +75,8 @@
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-11T02:17:00.374408+00:00",
-  "busca_imagem": ""
+  "data": "2026-12-11T04:14:25+00:00",
+  "busca_imagem": "dragon flying fantasy movie"
  },
  {
   "titulo": "Chay Suede opina sobre quem matou Arthur Brandão em Quem Ama Cuida",
@@ -29,7 +86,7 @@
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Chay_Suede_%28cropped%29.jpg/1280px-Chay_Suede_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-11T02:17:00.374408+00:00",
+  "data": "2026-12-11T04:10:16+00:00",
   "busca_imagem": "",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Chay_Suede_(cropped).jpg",
   "imagem_tipo": "pessoa",
@@ -43,8 +100,8 @@
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/68/Grazi_Massafera_como_D%C3%A9bora_no_Travessia.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-11T02:17:00.374408+00:00",
-  "busca_imagem": "fernando de noronha beach",
+  "data": "2026-12-11T04:04:55+00:00",
+  "busca_imagem": "tropical beach island sunset",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Grazi_Massafera_como_D%C3%A9bora_no_Travessia.png",
   "imagem_tipo": "pessoa",
   "pessoa": "Grazi Massafera"
@@ -57,45 +114,158 @@
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-11T02:17:00.374408+00:00",
-  "busca_imagem": "carnival parade samba dancer"
+  "data": "2026-12-11T03:59:21+00:00",
+  "busca_imagem": "carnival samba dancer costume"
+ },
+ {
+  "titulo": "Vitor Belfort remove 39 lipomas do corpo e choca com imagem: ‘Nas mãos certas’",
+  "link": "https://contigo.com.br/noticias/famosos/vitor-belfort-remove-39-lipomas-do-corpo-e-choca-com-imagem-nas-maos-certas.phtml",
+  "trecho": "QUE SUSTO! Vitor Belfort passa por operação e surpreende com foto do que foi removido do corpo O post Vitor Belfort remove 39 lipomas do corpo e choca com imagem: ‘Nas mãos certas’ apareceu primeiro em Contigo! .",
+  "credito": "Foto: https://www.flickr.com/photos/tiagoluiz/ / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Contigo",
+  "categoria": "celebridades",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Vitor_belfort_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-11T03:50:57+00:00",
+  "busca_imagem": "medical surgery operation room",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Vitor_belfort_cropped.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Vitor Belfort"
+ },
+ {
+  "titulo": "Calendário do Pé-de-Meia de dezembro: Veja data do pagamento e quem tem direito",
+  "link": "https://tvfoco.uai.com.br/calendario-do-pe-de-meia-de-dezembro-veja-data-do-pagamento/",
+  "trecho": "Pé-de-Meia de dezembro: confira as datas de pagamento e quem pode receber O Governo Federal inicia os pagamentos do Pé-de-Meia de dezembro no dia 21 e encerra o calendário no dia 28. Nesta etapa, o programa libera a…",
+  "credito": "",
+  "fonte": "OTV Foco",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-11T03:50:53+00:00",
+  "busca_imagem": "calendar december payment money"
  },
  {
   "titulo": "Vídeos do capítulo de 'Quem Ama Cuida' de quinta-feira, 10 de dezembro de 2026",
   "link": "https://gshow.globo.com/novelas/quem-ama-cuida/capitulo/2026/12/10/videos-do-capitulo-de-quem-ama-cuida-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
   "trecho": "Assista gratuitamente aos vídeos de 'Quem Ama Cuida' de quinta, 10/12",
-  "credito": "",
   "fonte": "Gshow",
   "categoria": "televisao",
+  "data": "2026-12-11T03:50:00+00:00",
+  "busca_imagem": "television streaming watching tv",
+  "vetadas": [
+   "https://live.staticflickr.com/6234/6329871795_a017b7e1ea_b.jpg"
+  ],
+  "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L25zNzA4OC1pbWFnZS1rejJlMDFrdC5qcGc.jpg",
+  "credito": "Foto: autor desconhecido / domínio público",
+  "credito_link": "https://www.rawpixel.com/image/6111750/photo-image-public-domain-logo-hand",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Star Wars: Knights of the Old Republic | Trailer e imagens do remake vazam antes do TGA",
+  "link": "https://www.omelete.com.br/games/star-wars-knights-of-the-old-republic-remake-trailer-vaza-tga",
+  "trecho": "",
+  "fonte": "Omelete",
+  "categoria": "em-alta",
+  "data": "2026-12-11T03:50:00+00:00",
+  "em_alta": "star wars knights of the old republic · 500+ buscas",
+  "busca_imagem": "retro video game controller",
+  "vetadas": [
+   "https://live.staticflickr.com/4049/4345983934_af7ce2a3aa_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/2103/2440470860_596dd3edb1_b.jpg",
+  "credito": "Foto: goodrob13 / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/25030443@N03/2440470860",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Nikolas reage a Eduardo e diz que não sairá do PL: ‘Só vão parar quando eu for escravo deles'",
+  "link": "https://www.estadao.com.br/politica/nikolas-reage-eduardo-diz-nao-saira-pl-so-vao-parar-quando-eu-for-escravo-nprp/",
+  "trecho": "",
+  "fonte": "Estadão",
+  "categoria": "em-alta",
+  "data": "2026-12-11T03:50:00+00:00",
   "imagem": "",
-  "data": "2026-12-11T02:17:00.374408+00:00",
-  "busca_imagem": ""
+  "em_alta": "bolsonaro · 200+ buscas",
+  "busca_imagem": "political debate microphone podium"
+ },
+ {
+  "titulo": "Skull and Bones, jogo “AAAA” da Ubisoft, está grátis na Epic Games por tempo limitado",
+  "link": "https://www.estadao.com.br/tecmundo/voxel/skull-and-bones-jogo-aaaa-da-ubisoft-esta-gratis-na-epic-games-por-tempo-limitado/",
+  "trecho": "",
+  "fonte": "Estadão",
+  "categoria": "em-alta",
+  "data": "2026-12-11T03:50:00+00:00",
+  "em_alta": "epic games store · 200+ buscas",
+  "busca_imagem": "video game console gaming setup",
+  "vetadas": [
+   "https://live.staticflickr.com/3937/15358431627_2d93ed9286_b.jpg"
+  ],
+  "imagem": ""
+ },
+ {
+  "titulo": "Garrafa PET furada vira vaso suspenso de onze-horas e forma um jardim florido e colorido: o passo a passo para fazer em casa",
+  "link": "https://catracalivre.com.br/noticias/garrafa-pet-furada-vira-vaso-suspenso-onze-horas/",
+  "trecho": "Veja como transformar garrafa PET furada em vaso suspenso para a onze-horas, com passo a passo, cuidados no corte e rega certa. O post Garrafa PET furada vira vaso suspenso de onze-horas e forma um jardim florido e…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-11T03:44:00+00:00",
+  "busca_imagem": "plastic bottle flower planter garden"
+ },
+ {
+  "titulo": "Injustice 3 é revelado no TGA 2026 com Constantine e Super Choque; veja o trailer",
+  "link": "https://www.estadao.com.br/tecmundo/voxel/injustice-3-e-revelado-no-the-game-awards-com-superman-batman-e-constantine/",
+  "trecho": "",
+  "fonte": "Estadão",
+  "categoria": "em-alta",
+  "data": "2026-12-11T03:40:00+00:00",
+  "imagem": "",
+  "em_alta": "injustice 3 · 1000+ buscas",
+  "busca_imagem": "fighting game arena video game"
  },
  {
   "titulo": "Sabrina Sato posta ensaio nu aos 9 meses e Nicolas Prattes se declara: 'Mamãe mais linda. Te amo, meu amor'",
   "link": "https://gshow.globo.com/comportamento/moda/noticia/sabrina-sato-compartilha-cliques-com-barrigao.ghtml",
   "trecho": "No último mês de gravidez, Sabrina Sato mostra o quartinho do segundo filho Rio Nesta quinta-feira (10), Sabrina Sato compartilhou cliques do barrigão de 9 meses do seu segundo filho, Rio. O bebê é fruto de seu…",
-  "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-11T02:17:00.374408+00:00",
+  "data": "2026-12-11T03:34:28+00:00",
   "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Sabrina_Sato_at_the_Lady_Night_in_2022_(02).png",
+  "vetadas": [
+   "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  ],
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nicolas_Prattes_in_2020.jpg/1280px-Nicolas_Prattes_in_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Giselle de Prattes / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Nicolas_Prattes_in_2020.jpg",
   "imagem_tipo": "pessoa",
-  "pessoa": "Sabrina Sato"
+  "pessoa": "Nicolas Prattes"
  },
  {
   "titulo": "Game Awards 2026: veja lista de vencedores",
   "link": "https://g1.globo.com/pop-arte/games/noticia/2026/12/10/game-awards-2026-veja-lista-de-vencedores.ghtml",
   "trecho": "Hunter Schaffer, Sophia Lillis e Hideo Kojima chegam ao Game Awards 2026 Patrick T. Fallon/AFP O Game Awards 2026 anuncia nesta quinta-feira (10) sua lista de vencedores. Entre os indicados, o grande destaque é \"Grand…",
-  "credito": "Foto: USAG-Humphreys / CC BY 2.0",
+  "credito": "Foto: PattayaPatrol / CC BY-SA 4.0",
   "fonte": "g1",
   "categoria": "ultimas",
-  "imagem": "https://live.staticflickr.com/3213/3152613537_7d5dd647a0_b.jpg",
-  "data": "2026-12-11T02:17:00.374408+00:00",
-  "busca_imagem": "video game trophy award",
-  "credito_link": "https://www.flickr.com/photos/31687107@N07/3152613537",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/24/DFC_2934_Hosts_present_on_a_brightly_lit_stage_in_front_of_large_screens_as_an_audience_watches_an_evening_awards_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "data": "2026-12-11T03:34:07+00:00",
+  "busca_imagem": "awards trophy ceremony stage",
+  "credito_link": "https://commons.wikimedia.org/w/index.php?curid=189481917",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "R$40 milhões: Pedrinho BH define valor para vender Gabigol ao Santos",
+  "link": "https://tvfoco.uai.com.br/pedrinho-bh-define-valor-para-vender-gabigol-ao-santos/",
+  "trecho": "O Santos terá que investir um valor elevado caso queira manter Gabigol em seu elenco. O Cruzeiro estabeleceu o preço para liberar o atacante em definitivo O Cruzeiro pediu 6,5 milhões de euros, aproximadamente R$ 40…",
+  "fonte": "OTV Foco",
+  "categoria": "televisao",
+  "data": "2026-12-11T03:32:53+00:00",
+  "busca_imagem": "soccer player football stadium",
+  "vetadas": [
+   "https://live.staticflickr.com/8301/7986654741_c928f35251_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/92/371240270_e8c71194c7_b.jpg",
+  "credito": "Foto: Phalinn Ooi / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/17868205@N00/371240270",
   "imagem_tipo": "banco"
  },
  {
@@ -106,11 +276,33 @@
   "fonte": "Quem",
   "categoria": "celebridades",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/49/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-11T02:17:00.374408+00:00",
+  "data": "2026-12-11T03:30:00+00:00",
   "busca_imagem": "music festival stage crowd",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Calvin Harris"
+ },
+ {
+  "titulo": "‘A Fazenda 18’: Bruna é eliminada com rejeição da Roça e Mayk se choca com revelação",
+  "link": "https://contigo.com.br/noticias/a-fazenda/a-fazenda-18-bruna-e-eliminada-com-rejeicao-da-roca-e-mayk-se-choca-com-revelacao.phtml",
+  "trecho": "TÁ ACABANDO! Bruna foi eliminada de A Fazenda 18 e Mayk se surpreendeu com novidade revelada por Adriane Galisteu O post ‘A Fazenda 18’: Bruna é eliminada com rejeição da Roça e Mayk se choca com revelação apareceu…",
+  "credito": "",
+  "fonte": "Contigo",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-11T03:25:33+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Ficar na ponta dos pés por 30 segundos aos 50 anos: o teste simples que treinadores usam para avaliar força e equilíbrio",
+  "link": "https://catracalivre.com.br/saude-bem-estar/ficar-ponta-pes-30-segundos-50-anos-teste/",
+  "trecho": "ja como fazer e os cuidados. O post Ficar na ponta dos pés por 30 segundos aos 50 anos: o teste…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-11T03:24:00+00:00",
+  "busca_imagem": "man standing on tiptoe balance"
  },
  {
   "titulo": "Vitor Belfort retira 39 lipomas do corpo e faz reflexão religiosa",
@@ -120,7 +312,7 @@
   "fonte": "Quem",
   "categoria": "celebridades",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Vitor_belfort_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-11T02:17:00.374408+00:00",
+  "data": "2026-12-11T03:22:24+00:00",
   "busca_imagem": "",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Vitor_belfort_cropped.jpg",
   "imagem_tipo": "pessoa",
@@ -134,7 +326,7 @@
   "fonte": "g1",
   "categoria": "ultimas",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/49/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-11T02:17:00.374408+00:00",
+  "data": "2026-12-11T03:21:02+00:00",
   "busca_imagem": "music festival stage crowd",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg",
   "imagem_tipo": "pessoa",
@@ -148,11 +340,25 @@
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/49/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-11T02:17:00.374408+00:00",
+  "data": "2026-12-11T03:20:55+00:00",
   "busca_imagem": "music festival stage crowd",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Calvin Harris"
+ },
+ {
+  "titulo": "The Game Awards | Novo Armored Core é revelado durante o evento; veja",
+  "link": "https://www.omelete.com.br/games/the-game-awards-novo-armored-core-e-revelado-durante-o-evento-veja",
+  "trecho": "",
+  "fonte": "Omelete",
+  "categoria": "em-alta",
+  "data": "2026-12-11T03:10:00+00:00",
+  "em_alta": "fromsoftware · 200+ buscas",
+  "busca_imagem": "video game controller awards",
+  "vetadas": [
+   "https://live.staticflickr.com/65535/52372771211_5a0ecd1546_b.jpg"
+  ],
+  "imagem": ""
  },
  {
   "titulo": "Jão publica foto de beijo com Pedro Tófani e lança 'Língua Particular'",
@@ -174,23 +380,46 @@
   "categoria": "televisao",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fe/2023-06-23_Viviane_Ara%C3%BAjo_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T03:07:19+00:00",
-  "busca_imagem": "samba parade drummers carnival",
+  "busca_imagem": "samba parade carnival drummers",
   "credito_link": "https://commons.wikimedia.org/wiki/File:2023-06-23_Viviane_Ara%C3%BAjo_02.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Viviane Araujo"
  },
  {
+  "titulo": "Coroas de 2.200 anos são encontradas em túmulo do tamanho de um campo de futebol na Europa: o que os arqueólogos descobriram",
+  "link": "https://catracalivre.com.br/noticias/coroas-2-200-anos-sao-encontradas-tumulo-tamanho/",
+  "trecho": "Seis coroas funerárias de bronze e ouro, com cerca de 2.200 anos, foram achadas em túmulo grego na Romênia. Veja o que a equipe descobriu. O post Coroas de 2.200 anos são encontradas em túmulo do tamanho de um campo de…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-11T03:04:00+00:00",
+  "busca_imagem": "ancient gold crowns archaeology excavation"
+ },
+ {
   "titulo": "Influenciadora fitness revela que tem mais de 2.500 biquínis e peça de ouro avaliada em mais de R$ 1,5 mil",
   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/influenciadora-fitness-revela-que-tem-mais-de-2500-biquinis-e-peca-de-ouro-avaliada-em-mais-de-r-1500.ghtml",
   "trecho": "Karol Rosalin, de 26 anos, transformou a paixão por moda praia em uma coleção com mais de 2.500 biquínis. A influenciadora fitness, eleita a “mulher fitness perfeita” pela Playboy Austrália, revelou que seu acervo reúne…",
-  "credito": "Foto: InterGem Jewelry / CC BY-SA 2.0",
+  "credito": "",
   "fonte": "Quem",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/8491/8314559349_63e914fbef_b.jpg",
+  "imagem": "",
   "data": "2026-12-11T03:00:00+00:00",
-  "busca_imagem": "gold necklace jewelry closeup",
-  "credito_link": "https://www.flickr.com/photos/64239811@N03/8314559349",
-  "imagem_tipo": "banco"
+  "busca_imagem": "bikini swimsuit jewelry gold"
+ },
+ {
+  "titulo": "Lívia Andrade se choca com cobrança da Receita Federal e faz revelação: ‘Violência patrimonial’",
+  "link": "https://contigo.com.br/noticias/famosos/livia-andrade-se-choca-com-cobranca-da-receita-federal-e-faz-revelacao-violencia-patrimonial.phtml",
+  "trecho": "FOI PARAR NA DELEGACIA! Lívia Andrade abre o jogo após ser cobrada e faz acusação contra o ex O post Lívia Andrade se choca com cobrança da Receita Federal e faz revelação: ‘Violência patrimonial’ apareceu primeiro em…",
+  "credito": "Foto: Renato Cipriano / CC BY-SA 4.0, via Wikimedia Commons",
+  "fonte": "Contigo",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Live_Casa_Mimosa_-_Participa%C3%A7%C3%A3o_Livia_Andrade_%28cropped%29.jpg/1280px-Live_Casa_Mimosa_-_Participa%C3%A7%C3%A3o_Livia_Andrade_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-11T02:59:55+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Live_Casa_Mimosa_-_Participa%C3%A7%C3%A3o_Livia_Andrade_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Lívia Andrade"
  },
  {
   "titulo": "Lost chega ao Globoplay nesta quinta-feira",
@@ -201,7 +430,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-11T02:50:03+00:00",
-  "busca_imagem": "tv streaming remote couch"
+  "busca_imagem": "television streaming remote couch"
  },
  {
   "titulo": "Viviane Araújo e Erika Schneider brilham em ensaio de rua do Salgueiro",
@@ -212,45 +441,111 @@
   "categoria": "celebridades",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fe/2023-06-23_Viviane_Ara%C3%BAjo_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T02:46:36+00:00",
-  "busca_imagem": "samba parade dancers street",
+  "busca_imagem": "samba parade carnival dancers",
   "credito_link": "https://commons.wikimedia.org/wiki/File:2023-06-23_Viviane_Ara%C3%BAjo_02.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Viviane Araújo"
  },
  {
+  "titulo": "Luigi Mangione é levado à solitária após suposta tentativa de contrabandear objeto proibido na prisão; entenda A estratégia seria evitar dois julgamentos e diminuir a pena. (Foto: Getty)",
+  "link": "https://hugogloss.uol.com.br/buzz/vinoinstagram/luigi-mangione/",
+  "trecho": "Mangione teria recebido dispositivo de alguém na área de visitas de presídio em Nova York O post Luigi Mangione é levado à solitária após suposta tentativa de contrabandear objeto proibido na prisão; entenda apareceu…",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "data": "2026-12-11T02:36:33+00:00",
+  "busca_imagem": "prison cell corridor",
+  "vetadas": [
+   "https://live.staticflickr.com/3642/3589144475_56e3183e99_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/7520/15292547913_7f2efd3015_b.jpg",
+  "credito": "Foto: mikecogh / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/89165847@N00/15292547913",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "EXCLUSIVO: 'A Fazenda 18': É micro? Médico explica condição rara que envolve as partes íntimas de Serginho",
+  "link": "https://www.terra.com.br/diversao/tv/a-fazenda/exclusivo-a-fazenda-18-e-micro-medico-explica-condicao-rara-que-envolve-as-partes-intimas-de-serginho,f53236cfbbf95f907dc82af4ab2a5a20i8o56g0f.html",
+  "trecho": "Em A Fazenda 18, reality show da Record apresentado por Adriane Galisteu, Serginho foi acusado ...",
+  "credito": "",
+  "fonte": "Terra",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-11T02:29:59+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Samira rebate comentários sobre seu corpo após fotos de biquíni viralizarem e esclarece estado de saúde; veja Globo/ Beatriz Damy",
+  "link": "https://hugogloss.uol.com.br/famosos/samira-corpo-foto/",
+  "trecho": "Samira lamentou as mensagens sobre sua aparência física e recebeu apoio de tia Milena O post Samira rebate comentários sobre seu corpo após fotos de biquíni viralizarem e esclarece estado de saúde; veja apareceu…",
+  "credito": "",
+  "fonte": "Hugo Gloss",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-11T02:26:20+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Kendall Jenner abre o jogo sobre suposto romance com Justin Bieber Kendall falou sobre rumores de ter relacionado com Bieber. (Foto: Getty)",
+  "link": "https://hugogloss.uol.com.br/famosos/kardashians/kendall-jenner-abre-o-jogo-sobre-suposto-romance-com-justin-bieber/",
+  "trecho": "Kendall Jenner desabafou sobre rumores envolvendo romance com Justin Bieber e outros famosos em “The Kardashians”. O post Kendall Jenner abre o jogo sobre suposto romance com Justin Bieber apareceu primeiro em Hugo…",
+  "credito": "Foto: Adanola / CC BY 3.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/54/Kendall_Jenner_for_Adanola_2_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-11T02:25:21+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Kendall_Jenner_for_Adanola_2_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Kendall Jenner"
+ },
+ {
+  "titulo": "Lírio-da-paz, zamioculca e mais 4 plantas que vivem bem em apartamento sem sol direto",
+  "link": "https://catracalivre.com.br/noticias/lirio-paz-zamioculca-4-plantas-vivem-bem-apartamento/",
+  "trecho": "Seis plantas de apartamento que seguem bem sem sol direto, com o tipo de luz que cada uma pede e alerta para cães e gatos. O post Lírio-da-paz, zamioculca e mais 4 plantas que vivem bem em apartamento sem sol direto…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-11T02:24:00+00:00",
+  "busca_imagem": "peace lily houseplant apartment"
+ },
+ {
   "titulo": "Mãe sarada de Marvvila intensifica o treino para o Natal: ‘Quem resiste àquela mesa gigante?’",
   "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/mae-sarada-de-marvvila-intensifica-o-treino-para-no-natal-quem-resiste-aquela-mesa-gigante.ghtml",
   "trecho": "Mãe sarada de Marvvila, Claudia Bonfim, mostra treino pré-Natal Claudia Bonfim, mãe de Marvvila, que chama a atenção nas redes com seus músculos definidos, intensificou a malhação. A influenciadora fitness de 50 anos…",
-  "credito": "Foto: dpstyles™ / CC BY 2.0",
+  "credito": "",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/3239/3056384421_dfbdd67464_b.jpg",
+  "imagem": "",
   "data": "2026-12-11T02:23:17+00:00",
-  "busca_imagem": "family dining table feast",
-  "credito_link": "https://www.flickr.com/photos/77725780@N00/3056384421",
-  "imagem_tipo": "banco"
+  "busca_imagem": "christmas dinner table feast"
  },
  {
   "titulo": "Vídeos do capítulo de 'Por Você' de quinta-feira, 10 de dezembro de 2026",
   "link": "https://gshow.globo.com/novelas/por-voce/capitulo/2026/12/10/videos-do-capitulo-de-por-voce-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
   "trecho": "Assista gratuitamente aos vídeos de 'Por Você' de quinta, 10/12",
-  "credito": "",
+  "credito": "Foto: Abaraphobia / CC BY-SA 2.0",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "",
+  "imagem": "https://live.staticflickr.com/4149/5039289384_d3f0c99554_b.jpg",
   "data": "2026-12-11T02:20:00+00:00",
-  "busca_imagem": ""
+  "busca_imagem": "tv series television studio",
+  "credito_link": "https://www.flickr.com/photos/52585175@N07/5039289384",
+  "imagem_tipo": "banco"
  },
  {
-  "titulo": "Após mudar o visual, Virginia abre álbum de fotos e seguidores se derretem",
+  "titulo": "Virginia Fonseca exibe novos cliques após mudar visual",
   "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/virginia-abre-album-de-fotos-apos-mudanca-no-visual.ghtml",
-  "trecho": "Virginia Fonseca exibe novo visual após 20 horas no salão: 'Tô achando estranho' Virginia Fonseca quer entrar 2027 renovada. Prova disso, é a mudança radical a qual submeteu o cabelão, antes loiríssimo e agora mais…",
-  "credito": "",
+  "trecho": "Virginia Fonseca exibe novo visual após 20 horas no salão: 'Tô achando estranho' Virginia Fonseca quer entrar em 2027 renovada. Prova disso, é a mudança a qual submeteu o cabelão, antes loiríssimo e agora mais escuro…",
+  "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons",
   "fonte": "Gshow",
-  "categoria": "virais",
-  "imagem": "",
+  "categoria": "televisao",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "data": "2026-12-11T02:09:30+00:00",
-  "busca_imagem": ""
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS_02_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Virginia Fonseca"
  },
  {
   "titulo": "Cravos no nariz: por que espremer com as unhas pode piorar a pele e o que dermatologistas recomendam fazer em vez disso",
@@ -261,7 +556,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-11T02:04:00+00:00",
-  "busca_imagem": "blackhead nose close up"
+  "busca_imagem": "facial skin care mirror"
  },
  {
   "titulo": "Por Você: Lia e Vitor se beijam pela primeira vez",
@@ -281,11 +576,14 @@
   "fonte": "Rádio Itatiaia",
   "categoria": "em-alta",
   "data": "2026-12-11T02:00:00+00:00",
-  "imagem": "https://live.staticflickr.com/6046/6363313609_2e8de8fc05_b.jpg",
   "em_alta": "warriors x nuggets · 200+ buscas",
   "busca_imagem": "basketball game arena court",
-  "credito": "Foto: David Jones / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/45457437@N00/6363313609",
+  "vetadas": [
+   "https://live.staticflickr.com/6046/6363313609_2e8de8fc05_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/3464/3248107642_ca2e67215b_b.jpg",
+  "credito": "Foto: Sonnett / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/69815923@N00/3248107642",
   "imagem_tipo": "banco"
  },
  {
@@ -317,23 +615,28 @@
   "fonte": "Estadão",
   "categoria": "em-alta",
   "data": "2026-12-11T01:50:00+00:00",
-  "imagem": "https://live.staticflickr.com/5102/5856616883_2e08acfeb6_b.jpg",
   "em_alta": "isenção fiscal · 100+ buscas",
   "busca_imagem": "tax money calculator documents",
+  "vetadas": [
+   "https://live.staticflickr.com/5102/5856616883_2e08acfeb6_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/5268/5856725357_8e7ba685c8_b.jpg",
   "credito": "Foto: Images_of_Money / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/59937401@N07/5856616883",
+  "credito_link": "https://www.flickr.com/photos/59937401@N07/5856725357",
   "imagem_tipo": "banco"
  },
  {
   "titulo": "Funkeiro Davi Kneip diz que levou golpe de mais de R$ 1 milhão após venda de carro de luxo nos EUA: 'Já chorei demais'",
   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/funkeiro-davi-kneip-diz-que-levou-golpe-de-mais-de-r-1-milhao-apos-venda-de-carro-de-luxo-nos-eua-ja-chorei-demais.ghtml",
   "trecho": "Davi Kneip, que atualmente mora nos Estados Unidos, contou no Instagram nesta quinta-feira (10) que foi vítima de um golpe no país. O funkeiro e influenciador -- conhecido pelo hit Sentadona, que ganhou um remix com…",
-  "credito": "",
+  "credito": "Foto: Brandon Bailey Design/Photography / CC BY 2.0",
   "fonte": "Quem",
   "categoria": "celebridades",
-  "imagem": "",
+  "imagem": "https://live.staticflickr.com/369/19670062793_ccfcfc4f2c_b.jpg",
   "data": "2026-12-11T01:48:51+00:00",
-  "busca_imagem": "luxury car stolen money"
+  "busca_imagem": "luxury car money",
+  "credito_link": "https://www.flickr.com/photos/88268078@N05/19670062793",
+  "imagem_tipo": "banco"
  },
  {
   "titulo": "Após Sucesso de \"O Agente Secreto\", Vitrine Filmes Anuncia Nova Fase de Expansão",
@@ -363,13 +666,16 @@
   "titulo": "Søren Kierkegaard, filósofo dinamarquês: “A vida só pode ser compreendida olhando-se para trás, mas deve ser vivida olhando-se para a frente”. O que a frase ensina sobre decisões",
   "link": "https://catracalivre.com.br/noticias/sren-kierkegaard-filosofo-dinamarques-vida-so-pode-ser/",
   "trecho": "Como a frase de Kierkegaard sobre olhar para trás e viver para a frente ajuda a tomar decisões sem ficar preso ao passado. O post Søren Kierkegaard, filósofo dinamarquês: “A vida só pode ser compreendida olhando-se para…",
-  "credito": "Foto: witchscribe / domínio público",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/65535/48047070401_8cf5e3aa0a_b.jpg",
   "data": "2026-12-11T01:44:00+00:00",
-  "busca_imagem": "philosopher book reading thoughtful",
-  "credito_link": "https://www.flickr.com/photos/157904881@N02/48047070401",
+  "busca_imagem": "philosophy book reading",
+  "vetadas": [
+   "https://live.staticflickr.com/3316/3475543391_9e194ae6ef_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/2209/2131521680_bc82cf7bde_b.jpg",
+  "credito": "Foto: brewbooks / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/93452909@N00/2131521680",
   "imagem_tipo": "banco"
  },
  {
@@ -381,7 +687,7 @@
   "categoria": "ultimas",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Vitor_belfort_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T01:43:31+00:00",
-  "busca_imagem": "medical surgery operating room",
+  "busca_imagem": "",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Vitor_belfort_cropped.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Vitor Belfort"
@@ -390,12 +696,14 @@
   "titulo": "Vídeos do capítulo de 'Lá na Minha Terra' de quinta-feira, 10 de dezembro de 2026",
   "link": "https://gshow.globo.com/novelas/la-na-minha-terra/capitulo/2026/12/10/videos-do-capitulo-de-la-na-minha-terra-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
   "trecho": "Assista gratuitamente aos vídeos de 'Lá na Minha Terra' de quinta, 10/12",
-  "credito": "",
+  "credito": "Foto: Archives New Zealand / CC BY 2.0",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "",
+  "imagem": "https://live.staticflickr.com/7648/26626656473_ae7d838917_b.jpg",
   "data": "2026-12-11T01:40:00+00:00",
-  "busca_imagem": ""
+  "busca_imagem": "tv series television studio",
+  "credito_link": "https://www.flickr.com/photos/35759981@N08/26626656473",
+  "imagem_tipo": "banco"
  },
  {
   "titulo": "Wanessa Camargo aposta em vestido dourado para se despedir do 'TVZ'; fotos",
@@ -406,7 +714,7 @@
   "categoria": "celebridades",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wanessa_Camargo_at_De_Lado_com_a_Loba_2024_01.jpg/1280px-Wanessa_Camargo_at_De_Lado_com_a_Loba_2024_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "data": "2026-12-11T01:39:36+00:00",
-  "busca_imagem": "gold dress fashion stage",
+  "busca_imagem": "gold dress fashion",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Wanessa_Camargo_at_De_Lado_com_a_Loba_2024_01.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Wanessa Camargo"
@@ -415,12 +723,17 @@
   "titulo": "Estudo descobrem maneira inusitada de matar tumores: com excesso de açúcar",
   "link": "https://revistagalileu.globo.com/saude/noticia/2026/12/estudo-descobrem-maneira-inusitada-de-matar-tumores-com-excesso-de-acucar.ghtml",
   "trecho": "Uma equipe de pesquisadores da Universidade do Texas em Austin, nos Estados Unidos, desenvolveu um medicamento experimental que provoca uma sobrecarga no metabolismo das células cancerígenas, levando-as à morte. A…",
-  "credito": "",
   "fonte": "Galileu",
   "categoria": "curiosidades",
-  "imagem": "",
   "data": "2026-12-11T01:36:09+00:00",
-  "busca_imagem": "cancer cells microscope sugar"
+  "busca_imagem": "cancer cells microscope",
+  "vetadas": [
+   "https://live.staticflickr.com/2703/4419704573_bf2abbc91f_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/3622/3614070242_c3b88fe524_b.jpg",
+  "credito": "Foto: euthman / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/78147607@N00/3614070242",
+  "imagem_tipo": "banco"
  },
  {
   "titulo": "EXCLUSIVO: Tokinho revela problemas por causa de vibrador entalado e convite de Andressa Urach: ‘Loucura’",
@@ -445,7 +758,7 @@
   "categoria": "ultimas",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mano_Brown%2C_June_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T01:32:32+00:00",
-  "busca_imagem": "trademark legal document gavel",
+  "busca_imagem": "court gavel legal trademark",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Mano_Brown,_June_2025.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Mano Brown"
@@ -454,14 +767,12 @@
   "titulo": "Morre Don McLean, cantor de 'American Pie', aos 81 anos",
   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/morre-don-mclean-cantor-de-american-pie-aos-81-anos.ghtml",
   "trecho": "Don McLean, cantor e compositor norte-americano conhecido mundialmente pelo sucesso American Pie, morreu aos 81 anos, na quinta-feira (10), em Palm Springs, na Califórnia, nos Estados Unidos. A notícia foi compartilhada…",
-  "credito": "Foto: Robert Bejil Productions / CC BY 2.0",
+  "credito": "",
   "fonte": "Quem",
   "categoria": "celebridades",
-  "imagem": "https://live.staticflickr.com/6027/6005702496_e6d4d8b8a7_b.jpg",
+  "imagem": "",
   "data": "2026-12-11T01:31:57+00:00",
-  "busca_imagem": "vintage microphone guitar stage",
-  "credito_link": "https://www.flickr.com/photos/28618109@N05/6005702496",
-  "imagem_tipo": "banco"
+  "busca_imagem": "acoustic guitar vintage"
  },
  {
   "titulo": "Jensen Huang, CEO da Nvidia, sofre corte drástico no salário após escândalo de traição; saiba valores Jensen Huang NVIDIA (Foto: getty)",
@@ -472,7 +783,7 @@
   "categoria": "celebridades",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "data": "2026-12-11T01:25:22+00:00",
-  "busca_imagem": "",
+  "busca_imagem": "nvidia graphics chip circuit",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Jensen Huang"
@@ -500,7 +811,7 @@
   "categoria": "celebridades",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Robert_Pattinson_Venice_Film_Festival_%28cropped%29.jpg/1280px-Robert_Pattinson_Venice_Film_Festival_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "data": "2026-12-11T01:22:58+00:00",
-  "busca_imagem": "",
+  "busca_imagem": "james bond tuxedo martini",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(cropped).jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Robert Pattinson"
@@ -514,7 +825,7 @@
   "categoria": "ultimas",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Live_Casa_Mimosa_-_Participa%C3%A7%C3%A3o_Livia_Andrade_%28cropped%29.jpg/1280px-Live_Casa_Mimosa_-_Participa%C3%A7%C3%A3o_Livia_Andrade_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "data": "2026-12-11T01:20:07+00:00",
-  "busca_imagem": "stolen money wallet",
+  "busca_imagem": "tax form documents calculator",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Live_Casa_Mimosa_-_Participa%C3%A7%C3%A3o_Livia_Andrade_(cropped).jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Lívia Andrade"
@@ -528,7 +839,7 @@
   "categoria": "ultimas",
   "imagem": "",
   "data": "2026-12-11T01:05:09+00:00",
-  "busca_imagem": ""
+  "busca_imagem": "superhero movie premiere cinema"
  },
  {
   "titulo": "Como funciona a bateria de um carro elétrico, quanto tempo ela dura e o que fabricantes dizem sobre a garantia",
@@ -552,7 +863,6 @@
   "categoria": "ultimas",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Marcia_Sensitiva_-_Bar_do_Gog%C3%B3_2024.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T01:03:26+00:00",
-  "busca_imagem": "tarot cards fortune telling",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Marcia_Sensitiva_-_Bar_do_Gog%C3%B3_2024.png",
   "imagem_tipo": "pessoa",
   "pessoa": "Márcia Sensitiva"
@@ -561,14 +871,12 @@
   "titulo": "Aos 39 anos, apresentadora comanda reforma de apartamento de 300 anos em Portugal e cria refúgio com azulejos históricos",
   "link": "https://caras.com.br/casa-dos-famosos/aos-39-anos-apresentadora-comanda-reforma-de-apartamento-de-300-anos-em-portugal-e-cria-refugio-com-azulejos-historicos.phtml",
   "trecho": "A apresentadora Rafa Brites está realizando um projeto especial em Portugal: montar um apartamento do zero O post Aos 39 anos, apresentadora comanda reforma de apartamento de 300 anos em Portugal e cria refúgio com…",
-  "credito": "Foto: Studio Sarah Lou / CC BY 2.0",
+  "credito": "",
   "fonte": "Caras",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/2689/4110127016_b5b1d8b993_b.jpg",
+  "imagem": "",
   "data": "2026-12-11T01:02:03+00:00",
-  "busca_imagem": "renovated old apartment tiles",
-  "credito_link": "https://www.flickr.com/photos/86665756@N00/4110127016",
-  "imagem_tipo": "banco"
+  "busca_imagem": "renovated historic apartment azulejos"
  },
  {
   "titulo": "Não sacou o Bolsa Família hoje? Você tem outras datas para sacar o benefício",
@@ -579,7 +887,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-11T01:00:23+00:00",
-  "busca_imagem": "bank card cash withdrawal"
+  "busca_imagem": "brazilian cash withdrawal bank"
  },
  {
   "titulo": "Lá na Minha Terra: Raimundo Gerardo tem nova crise de ciúmes e é expulso de casa por Maria Lina",
@@ -601,7 +909,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-11T01:00:00+00:00",
-  "busca_imagem": "woman applying body lotion"
+  "busca_imagem": "woman applying moisturizer after shower"
  },
  {
   "titulo": "Elenco de Bolão da Firma, nova comédia do Globoplay, se reúne em pré-estreia nos Estúdios Globo",
@@ -612,7 +920,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-11T00:59:27+00:00",
-  "busca_imagem": "movie premiere red carpet"
+  "busca_imagem": ""
  },
  {
   "titulo": "Andressa Urach defende Fiuk e cita 8 casamentos de Fábio Jr.: ‘Povão aplaude’",
@@ -623,7 +931,6 @@
   "categoria": "celebridades",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/13/Andressa_Urach_IMG_1686_%2824560607221%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:58:16+00:00",
-  "busca_imagem": "",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Andressa_Urach_IMG_1686_(24560607221)_(cropped).jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Andressa Urach"
@@ -637,7 +944,6 @@
   "categoria": "virais",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/46/Rog%C3%A9rio_Flausino_em_2016.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:54:48+00:00",
-  "busca_imagem": "concert stage microphone",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Rog%C3%A9rio_Flausino_em_2016.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Rogério Flausino"
@@ -651,7 +957,6 @@
   "categoria": "curiosidades",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:52:25+00:00",
-  "busca_imagem": "",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_(cropped)_2.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Ana Castela"
@@ -678,7 +983,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-11T00:43:33+00:00",
-  "busca_imagem": "reality show house interior"
+  "busca_imagem": "reality show house bedroom"
  },
  {
   "titulo": "Rogério Flausino, do Jota Quest, explica por que cancelou show no casamento de Viih Tube e Eliezer",
@@ -689,7 +994,6 @@
   "categoria": "ultimas",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/46/Rog%C3%A9rio_Flausino_em_2016.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:41:24+00:00",
-  "busca_imagem": "concert stage microphone",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Rog%C3%A9rio_Flausino_em_2016.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Rogério Flausino"
@@ -703,7 +1007,6 @@
   "categoria": "ultimas",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/49/Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:40:57+00:00",
-  "busca_imagem": "electronic music festival crowd",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Calvin_Harris_-_Rock_in_Rio_Madrid_2012_-_03_-_cropped.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Calvin Harris"
@@ -728,7 +1031,6 @@
   "categoria": "virais",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fe/2023-06-23_Viviane_Ara%C3%BAjo_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:34:53+00:00",
-  "busca_imagem": "mansion construction site",
   "credito_link": "https://commons.wikimedia.org/wiki/File:2023-06-23_Viviane_Ara%C3%BAjo_02.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Viviane Araujo"
@@ -742,7 +1044,6 @@
   "categoria": "ultimas",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/21/Xande_de_Pilares_-_Lady_Night_-_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:34:21+00:00",
-  "busca_imagem": "live concert album vinyl",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Xande_de_Pilares_-_Lady_Night_-_2025.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Xande de Pilares"
@@ -756,7 +1057,6 @@
   "categoria": "celebridades",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/41/John_Mayer_in_2010.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:33:15+00:00",
-  "busca_imagem": "veteran military uniform medals",
   "credito_link": "https://commons.wikimedia.org/wiki/File:John_Mayer_in_2010.JPG",
   "imagem_tipo": "pessoa",
   "pessoa": "John Mayer"
@@ -765,40 +1065,34 @@
   "titulo": "Kenya Sade anuncia estreia no Carnaval 2027 como Xica da Silva no Salgueiro",
   "link": "https://revistaquem.globo.com/conteudo-de-marca/loreal/carnaval/noticia/2026/12/kenya-sade-e-anunciada-como-xica-da-silva-em-desfile-do-salgueiro-para-o-carnaval-2027.ghtml",
   "trecho": "Kenya Sade, de 33 anos, foi escolhida para representar Xica da Silva (1732 - 1796) no desfile que o Salgueiro prepara para o Carnaval 2027. O anúncio foi feito nesta quinta-feira (10), no barracão da escola. Esta será a…",
-  "credito": "Foto: sfmission.com / CC BY 2.0",
+  "credito": "",
   "fonte": "Quem",
   "categoria": "celebridades",
-  "imagem": "https://live.staticflickr.com/2684/4511026870_3522fa3f1b_b.jpg",
+  "imagem": "",
   "data": "2026-12-11T00:31:09+00:00",
-  "busca_imagem": "samba parade costume feathers",
-  "credito_link": "https://www.flickr.com/photos/17281186@N00/4511026870",
-  "imagem_tipo": "banco"
+  "busca_imagem": "samba carnival parade dancer"
  },
  {
   "titulo": "Don McLean, cantor e compositor de 'American pie', morre aos 81 anos",
   "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/10/don-mclean-cantor-e-compositor-de-american-pie-morre-aos-81-anos.ghtml",
   "trecho": "Cantor Don McLean em imagem de março de 2018 REUTERS/Brendan McDermid Don McLean, cantor e compositor de folk conhecido pelo grande hit \"American pie\", morreu aos 81 anos nesta quinta-feira (10), segundo a revista…",
-  "credito": "Foto: Robert Bejil Productions / CC BY 2.0",
+  "credito": "",
   "fonte": "g1",
   "categoria": "ultimas",
-  "imagem": "https://live.staticflickr.com/6027/6005702496_e6d4d8b8a7_b.jpg",
+  "imagem": "",
   "data": "2026-12-11T00:30:00+00:00",
-  "busca_imagem": "vintage microphone guitar stage",
-  "credito_link": "https://www.flickr.com/photos/28618109@N05/6005702496",
-  "imagem_tipo": "banco"
+  "busca_imagem": "vintage acoustic guitar microphone"
  },
  {
   "titulo": "Grêmio prepara barca para 2027 e pode perder cinco jogadores do setor ofensivo",
   "link": "https://tvfoco.uai.com.br/gremio-prepara-barca-para-2027-e-pode-perder-cinco-jogadores-do-setor-ofensivo/",
   "trecho": "O Grêmio planeja mudanças no elenco para 2027, e cinco jogadores do setor ofensivo podem deixar o clube ao fim da temporada O Grêmio já está de olho na temporada de 2027 e prepara uma boa reformulação no elenco. A…",
-  "credito": "Foto: Shine 2010 - 2010 World Cup good news / CC BY 2.0",
+  "credito": "",
   "fonte": "OTV Foco",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/2779/4079785569_3e29b1103c_b.jpg",
+  "imagem": "",
   "data": "2026-12-11T00:30:00+00:00",
-  "busca_imagem": "football stadium empty seats",
-  "credito_link": "https://www.flickr.com/photos/28125001@N04/4079785569",
-  "imagem_tipo": "banco"
+  "busca_imagem": "football stadium goalkeeper gloves"
  },
  {
   "titulo": "Antes de Michel Teló, Thais Fersoza teve casamento que acabou após a lua de mel; saiba com quem",
@@ -809,7 +1103,6 @@
   "categoria": "celebridades",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f2/ThaisFersoza.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "data": "2026-12-11T00:28:28+00:00",
-  "busca_imagem": "wedding rings honeymoon beach",
   "credito_link": "https://commons.wikimedia.org/wiki/File:ThaisFersoza.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Thais Fersoza"
@@ -831,27 +1124,27 @@
   "titulo": "Atlético-MG prepara anúncio de 1º reforço para 2027",
   "link": "https://tvfoco.uai.com.br/atletico-mg-prepara-anuncio-de-1o-reforco-para-2027/",
   "trecho": "Atlético-MG negocia com profissional que pode reforçar o departamento de futebol em 2027 O Atlético-MG iniciou conversas para contratar Alessandro Brito, atualmente no Crystal Palace, da Inglaterra. A diretoria pretende…",
-  "credito": "Foto: Phalinn Ooi / CC BY 2.0",
+  "credito": "Foto: USAG-Humphreys / CC BY 2.0",
   "fonte": "OTV Foco",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/92/371240270_e8c71194c7_b.jpg",
+  "imagem": "https://live.staticflickr.com/6171/6206003038_e5bfea1b33_b.jpg",
   "data": "2026-12-11T00:19:23+00:00",
-  "busca_imagem": "football soccer ball stadium",
-  "credito_link": "https://www.flickr.com/photos/17868205@N00/371240270",
+  "busca_imagem": "soccer player stadium field",
+  "credito_link": "https://www.flickr.com/photos/31687107@N07/6206003038",
   "imagem_tipo": "banco"
  },
  {
   "titulo": "‘A Fazenda 18’: Não acredita na mãe? Lexa surpreende ao falar sobre quem vai ganhar o reality",
   "link": "https://contigo.com.br/noticias/a-fazenda/a-fazenda-18-nao-acredita-na-mae-lexa-surpreende-ao-falar-sobre-quem-vai-ganhar-o-reality.phtml",
   "trecho": "NÃO QUER QUE A MÃE VENÇA? Filha de Darlin, Lexa choca ao responder sobre torcida em A Fazenda 18 O post ‘A Fazenda 18’: Não acredita na mãe? Lexa surpreende ao falar sobre quem vai ganhar o reality apareceu primeiro em…",
-  "credito": "Foto: WorldIslandInfo.com / CC BY 2.0",
   "fonte": "Contigo",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/1202/528956742_6ff0cd7ce8_b.jpg",
   "data": "2026-12-11T00:14:49+00:00",
   "busca_imagem": "reality show tv television",
-  "credito_link": "https://www.flickr.com/photos/76074333@N00/528956742",
-  "imagem_tipo": "banco"
+  "vetadas": [
+   "https://live.staticflickr.com/1202/528956742_6ff0cd7ce8_b.jpg"
+  ],
+  "imagem": ""
  },
  {
   "titulo": "‘Vestido da vingança’ da princesa Diana é vendido por R$ 38 milhões e estabelece novo recorde em leilão; veja peça",
@@ -862,7 +1155,7 @@
   "categoria": "curiosidades",
   "imagem": "",
   "data": "2026-12-11T00:08:59+00:00",
-  "busca_imagem": "vintage evening gown auction"
+  "busca_imagem": "princess diana dress auction"
  },
  {
   "titulo": "Tutor das filhas de Gloria Maria faz rara aparição em foto com a herdeira da jornalista",
@@ -908,7 +1201,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-11T00:00:00+00:00",
-  "busca_imagem": "moisturizing foundation bottle cosmetics"
+  "busca_imagem": "liquid foundation bottle makeup"
  },
  {
   "titulo": "Leo Dias defende a mãe de Marília Mendonça e faz revelação que envolve Murilo Huff e o filho da cantora: 'Nunca tinha dito isso'",
@@ -941,13 +1234,16 @@
   "titulo": "Don McLean, intérprete do clássico do folk-rock \"American Pie\", morre aos 81 anos",
   "link": "https://www.terra.com.br/diversao/don-mclean-interprete-do-classico-do-folk-rock-american-pie-morre-aos-81-anos,d21c04a88ba38cdab9e0b2c2b2e9e526gsmb4y4z.html",
   "trecho": "Ao dedilhar seu violão em 1971, Don McLean refletiu sobre a série de tragédias que havia posto ...",
-  "credito": "Foto: Ivan Radic / CC BY 2.0",
   "fonte": "Terra",
   "categoria": "ultimas",
-  "imagem": "https://live.staticflickr.com/65535/47795457331_d18f84afb0_b.jpg",
   "data": "2026-12-10T23:54:10+00:00",
   "busca_imagem": "vintage acoustic guitar folk",
-  "credito_link": "https://www.flickr.com/photos/26344495@N05/47795457331",
+  "vetadas": [
+   "https://live.staticflickr.com/65535/47795457331_d18f84afb0_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/7445/9586370179_34c4e27422_b.jpg",
+  "credito": "Foto: Honor Photo Bar / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/88579532@N03/9586370179",
   "imagem_tipo": "banco"
  },
  {
@@ -968,14 +1264,12 @@
   "titulo": "Cantar em grupo pode influenciar o bem-estar emocional e a respiração",
   "link": "https://catracalivre.com.br/saude-bem-estar/cantar-em-grupo-pode-influenciar-o-bem-estar-emocional-e-a-respiracao/",
   "trecho": "Pesquisas investigaram os efeitos fisiológicos, emocionais e sociais associados à participação em atividades de canto coletivo. O post Cantar em grupo pode influenciar o bem-estar emocional e a respiração apareceu…",
-  "credito": "Foto: AMagill / CC BY 2.0",
+  "credito": "",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/34/73148941_4112af1b79_b.jpg",
+  "imagem": "",
   "data": "2026-12-10T23:52:10+00:00",
-  "busca_imagem": "choir singing group concert",
-  "credito_link": "https://www.flickr.com/photos/85473033@N00/73148941",
-  "imagem_tipo": "banco"
+  "busca_imagem": "group choir singing together"
  },
  {
   "titulo": "Vasco acerta salários e tempo de contrato com Henry Mosquera e negocia com o Red Bull Bragantino",
@@ -984,24 +1278,24 @@
   "fonte": "NETVASCO",
   "categoria": "em-alta",
   "data": "2026-12-10T23:50:00+00:00",
-  "imagem": "https://live.staticflickr.com/8211/8430079552_af5919f524_b.jpg",
   "em_alta": "henry mosquera · 100+ buscas",
   "busca_imagem": "soccer player contract signing",
-  "credito": "Foto: wonker / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/94056408@N00/8430079552",
-  "imagem_tipo": "banco"
+  "vetadas": [
+   "https://live.staticflickr.com/8211/8430079552_af5919f524_b.jpg"
+  ],
+  "imagem": ""
  },
  {
   "titulo": "Estudo define 5 personalidades para os cachorros; conheça cada uma",
   "link": "https://revistagalileu.globo.com/ciencia/noticia/2026/12/estudo-define-5-personalidades-para-os-cachorros-conheca-cada-uma.ghtml",
   "trecho": "Se você já conviveu com mais de um cachorro, sabe que cada um costuma ter as suas próprias manias, latidos e preferências. Até então, pesquisadores acreditavam que as distinções de personalidade eram resultado direto…",
-  "credito": "Foto: autor desconhecido / domínio público",
+  "credito": "Foto: Steve @ the alligator farm / CC BY-SA 2.0",
   "fonte": "Galileu",
   "categoria": "curiosidades",
-  "imagem": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJwdXBwaWVzX2RvZ19jdXRlX3BldF8wLWltYWdlLWt5YmN2ZG5lLmpwZw.jpg",
+  "imagem": "https://live.staticflickr.com/3576/3335362542_22e148fb74_b.jpg",
   "data": "2026-12-10T23:47:27+00:00",
-  "busca_imagem": "dog portrait close up",
-  "credito_link": "https://www.rawpixel.com/image/6033044/photo-image-face-public-domain-black",
+  "busca_imagem": "dogs playing park",
+  "credito_link": "https://www.flickr.com/photos/28171941@N04/3335362542",
   "imagem_tipo": "banco"
  },
  {
@@ -1021,14 +1315,12 @@
   "titulo": "Maquiadores profissionais ensinam: “Para a base não craquelar no calor, use pouco produto e finalize com spray fixador no lugar de pó em excesso”",
   "link": "https://catracalivre.com.br/saude-bem-estar/maquiadores-profissionais-ensinam-base-nao-craquelar-calor-use/",
   "trecho": "Veja como evitar que a base craquele no calor, com pouca quantidade de produto, pó só nas áreas oleosas e spray fixador no final. O post Maquiadores profissionais ensinam: “Para a base não craquelar no calor, use pouco…",
-  "credito": "Foto: ajay_suresh / CC BY 2.0",
+  "credito": "",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/65535/51825380981_c79266b923_b.jpg",
+  "imagem": "",
   "data": "2026-12-10T23:44:00+00:00",
-  "busca_imagem": "makeup brushes foundation powder",
-  "credito_link": "https://www.flickr.com/photos/83136374@N05/51825380981",
-  "imagem_tipo": "banco"
+  "busca_imagem": "makeup setting spray face"
  },
  {
   "titulo": "Jota Quest cancelou show no casamento de Viih Tube por 'incômodo', explica Rogério Flausino",
@@ -1136,11 +1428,14 @@
   "fonte": "CBF",
   "categoria": "em-alta",
   "data": "2026-12-10T23:30:00+00:00",
-  "imagem": "https://live.staticflickr.com/8254/8693392777_934e2b7172_b.jpg",
   "em_alta": "copa do brasil 2027 · 2000+ buscas",
   "busca_imagem": "football cup draw ball",
-  "credito": "Foto: Gareth1953 All Right Now / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/40837632@N05/8693392777",
+  "vetadas": [
+   "https://live.staticflickr.com/8254/8693392777_934e2b7172_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/4127/4970677098_61cf70129c_b.jpg",
+  "credito": "Foto: Jeff Attaway / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/33398364@N08/4970677098",
   "imagem_tipo": "banco"
  },
  {
@@ -1180,12 +1475,14 @@
   "titulo": "Mousse de maracujá de liquidificador com 3 ingredientes: o ponto certo para a sobremesa ficar firme e aerada",
   "link": "https://catracalivre.com.br/gastronomia/mousse-maracuja-liquidificador-3-ingredientes-ponto-certo-sobremesa/",
   "trecho": ", rendimento de 20 potinhos e como congelar a polpa. O post Mousse de maracujá de liquidificador com 3…",
-  "credito": "",
+  "credito": "Foto: loustejskal.com / CC BY 2.0",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "",
+  "imagem": "https://live.staticflickr.com/4741/39238013584_343ae1e9f2_b.jpg",
   "data": "2026-12-10T23:24:00+00:00",
-  "busca_imagem": "passion fruit mousse dessert glass"
+  "busca_imagem": "passion fruit mousse dessert",
+  "credito_link": "https://www.flickr.com/photos/63311602@N08/39238013584",
+  "imagem_tipo": "banco"
  },
  {
   "titulo": "Menina ignora onça solta nos EUA por estar distraída \"pensando em Pokémon\"; vídeo",
@@ -1196,7 +1493,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-10T23:20:14+00:00",
-  "busca_imagem": "wild lioness savanna grass"
+  "busca_imagem": "jaguar wild cat forest"
  },
  {
   "titulo": "Nas férias, o amor pelos animais não pode entrar em recesso",
@@ -1274,7 +1571,7 @@
   "categoria": "celebridades",
   "imagem": "",
   "data": "2026-12-10T23:07:37+00:00",
-  "busca_imagem": "google search engine laptop screen"
+  "busca_imagem": "google search engine screen"
  },
  {
   "titulo": "Rainha de bateria da Mocidade, Gaby Mendes faz harmonização glútea para o Carnaval 2027",
@@ -1283,10 +1580,10 @@
   "credito": "Foto: sfmission.com / CC BY 2.0",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/2684/4511026870_3522fa3f1b_b.jpg",
+  "imagem": "https://live.staticflickr.com/3579/3358545771_68c9fba237_b.jpg",
   "data": "2026-12-10T23:05:44+00:00",
-  "busca_imagem": "samba parade costume feathers",
-  "credito_link": "https://www.flickr.com/photos/17281186@N00/4511026870",
+  "busca_imagem": "carnival samba drummers parade",
+  "credito_link": "https://www.flickr.com/photos/17281186@N00/3358545771",
   "imagem_tipo": "banco"
  },
  {
@@ -1309,7 +1606,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-10T23:04:00+00:00",
-  "busca_imagem": "kitchen sponge dirty bacteria"
+  "busca_imagem": "kitchen sponge bacteria"
  },
  {
   "titulo": "Não tem dinheiro? Promessas de Lula têm custo bilionário e governo prevê cortes para bancar novos gastos",
@@ -1331,7 +1628,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-10T23:00:00+00:00",
-  "busca_imagem": "skin scar care cream"
+  "busca_imagem": "skin scar healing care"
  },
  {
   "titulo": "Casa do 'BBB 27' terá decoração inspirada na natureza e nos quatro elementos",
@@ -1342,7 +1639,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-10T22:59:43+00:00",
-  "busca_imagem": "house interior nature elements decor"
+  "busca_imagem": "nature elements decoration house interior"
  },
  {
   "titulo": "Príncipe Harry quebra silêncio sobre teorias envolvendo a morte de Diana",
@@ -1372,14 +1669,12 @@
   "titulo": "Os destaques do concurso de fotos Comédia da Vida Animal 2026",
   "link": "https://revistagalileu.globo.com/ciencia/biologia/noticia/2026/12/os-destaques-do-concurso-de-fotos-comedia-da-vida-animal-2026.ghtml",
   "trecho": "Uma fotografia de um esquilo saltando em direção a uma coruja de olhos arregalados conquistou o primeiro lugar do Nikon Comedy Wildlife Awards 2026, concurso que elege as imagens mais engraçadas e espontâneas de animais…",
-  "credito": "Foto: istolethetv / CC BY 2.0",
+  "credito": "",
   "fonte": "Galileu",
   "categoria": "curiosidades",
-  "imagem": "https://live.staticflickr.com/3062/2956741607_7b77a4c00b_b.jpg",
+  "imagem": "",
   "data": "2026-12-10T22:49:18+00:00",
-  "busca_imagem": "funny animal photo contest",
-  "credito_link": "https://www.flickr.com/photos/44124401641@N01/2956741607",
-  "imagem_tipo": "banco"
+  "busca_imagem": "funny animal photography contest"
  },
  {
   "titulo": "Vem aí o 'BBB 27'! Natureza na decoração, Paredão em duas etapas e eliminado frente a frente com hater: 9 mudanças oficiais que vão sacudir a nova temporada",
@@ -1445,12 +1740,12 @@
   "fonte": "ESPN Brasil",
   "categoria": "em-alta",
   "data": "2026-12-10T22:30:00+00:00",
-  "imagem": "https://live.staticflickr.com/3833/11065948103_1bd610cbc3_b.jpg",
   "em_alta": "micael · 200+ buscas",
   "busca_imagem": "soccer defender running stadium",
-  "credito": "Foto: Kieran Clarke / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/71835142@N08/11065948103",
-  "imagem_tipo": "banco"
+  "vetadas": [
+   "https://live.staticflickr.com/3833/11065948103_1bd610cbc3_b.jpg"
+  ],
+  "imagem": ""
  },
  {
   "titulo": "Rogério Ceni e Dorival Júnior na lista: Flamengo avalia 4 nomes para assumir o time em 2027",
@@ -1474,7 +1769,7 @@
   "categoria": "celebridades",
   "imagem": "",
   "data": "2026-12-10T22:27:00+00:00",
-  "busca_imagem": "christmas tree staircase decoration mansion"
+  "busca_imagem": "christmas tree decorated staircase mansion"
  },
  {
   "titulo": "De onde vêm o peru, o panetone e a árvore de Natal: a história das tradições que chegaram à ceia dos brasileiros",
@@ -1522,11 +1817,14 @@
   "fonte": "ESPN Brasil",
   "categoria": "em-alta",
   "data": "2026-12-10T22:20:00+00:00",
-  "imagem": "https://live.staticflickr.com/3537/3350898050_2af0ca26ae_b.jpg",
   "em_alta": "copa do brasil de futebol de 2027 · 100+ buscas",
   "busca_imagem": "soccer cup match ball",
-  "credito": "Foto: 99 James Kieran Nguyen / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/26966458@N00/3350898050",
+  "vetadas": [
+   "https://live.staticflickr.com/3537/3350898050_2af0ca26ae_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/4072/4719153848_38ba2f0106_b.jpg",
+  "credito": "Foto: Celso Flores / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/17509603@N00/4719153848",
   "imagem_tipo": "banco"
  },
  {
@@ -1549,7 +1847,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-10T22:13:52+00:00",
-  "busca_imagem": "lottery tickets numbers draw"
+  "busca_imagem": "lottery ticket money gold"
  },
  {
   "titulo": "Bournemouth - Viktoria Plzen 2 - 2 | DEFESA DO GOLEIRO - Michele Di Gregorio",
@@ -1575,7 +1873,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-10T22:09:19+00:00",
-  "busca_imagem": "atlantic forest farm wildlife"
+  "busca_imagem": "atlantic forest farm animals refuge"
  },
  {
   "titulo": "Um hábito simples antes de dormir pode favorecer o início do sono",
@@ -1586,7 +1884,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-10T22:08:13+00:00",
-  "busca_imagem": "reading book bed before sleep"
+  "busca_imagem": "bedtime reading book night"
  },
  {
   "titulo": "Filhos de Cristiano Araújo preservam relíquias como herança afetiva do sertanejo",
@@ -1597,7 +1895,7 @@
   "categoria": "celebridades",
   "imagem": "",
   "data": "2026-12-10T22:06:43+00:00",
-  "busca_imagem": "vintage guitar memorabilia shelf"
+  "busca_imagem": "vintage guitar memorabilia"
  },
  {
   "titulo": "Livros de ficção científica: 4 clássicos para ler nas férias",
@@ -1621,7 +1919,7 @@
   "categoria": "curiosidades",
   "imagem": "",
   "data": "2026-12-10T22:05:39+00:00",
-  "busca_imagem": "desk globe earth models"
+  "busca_imagem": "world globe desk"
  },
  {
   "titulo": "Juliana Paiva posta fotos inéditas do casamento e exibe beijo apaixonado na pista de dança: 'Te amo daqui até a lua'",
@@ -1645,7 +1943,7 @@
   "categoria": "curiosidades",
   "imagem": "",
   "data": "2026-12-10T22:05:33+00:00",
-  "busca_imagem": "history of science books"
+  "busca_imagem": "old science books stack"
  },
  {
   "titulo": "4 quebra-cabeças com mapas e obras de arte para montar nas férias",
@@ -1656,7 +1954,7 @@
   "categoria": "curiosidades",
   "imagem": "",
   "data": "2026-12-10T22:05:27+00:00",
-  "busca_imagem": "jigsaw puzzle map pieces"
+  "busca_imagem": "map jigsaw puzzle pieces"
  },
  {
   "titulo": "Charli XCX relembra 2026 (e critica John Summit)",
@@ -1744,7 +2042,7 @@
   "categoria": "curiosidades",
   "imagem": "",
   "data": "2026-12-10T22:00:27+00:00",
-  "busca_imagem": "melting arctic glacier ocean"
+  "busca_imagem": "melting arctic sea ice"
  },
  {
   "titulo": "EXCLUSIVO: Rodrigo Mussi revela se vai para o 'BBB 27', relembra acidente e expõe planos",
@@ -1761,13 +2059,16 @@
   "titulo": "50 anos atrás: Rush toca o único show da era '2112' registrado em vídeo",
   "link": "https://www.terra.com.br/diversao/musica/50-anos-atras-rush-toca-o-unico-show-da-era-2112-registrado-em-video,a3a84e4e55a551f0e18c876f02f7882a7jz8qy03.html",
   "trecho": "Há pouco mais de 13 anos, Geddy Lee passou pelos escritórios da Rolling Stone para relembrar ...",
-  "credito": "Foto: Howdy, I'm H. Michael Karshis / CC BY 2.0",
   "fonte": "Terra",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/2384/2121498060_a2d2932ef3_b.jpg",
   "data": "2026-12-10T21:53:19+00:00",
   "busca_imagem": "vintage rock concert stage",
-  "credito_link": "https://www.flickr.com/photos/48889115061@N01/2121498060",
+  "vetadas": [
+   "https://live.staticflickr.com/2384/2121498060_a2d2932ef3_b.jpg"
+  ],
+  "imagem": "https://live.staticflickr.com/2143/2120617815_c5a13cea47_b.jpg",
+  "credito": "Foto: Howdy, I'm H. Michael Karshis / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/48889115061@N01/2120617815",
   "imagem_tipo": "banco"
  },
  {
@@ -1790,7 +2091,7 @@
   "categoria": "curiosidades",
   "imagem": "",
   "data": "2026-12-10T21:49:04+00:00",
-  "busca_imagem": ""
+  "busca_imagem": "detective evidence magnifying glass"
  },
  {
   "titulo": "Justin Timberlake relembra namoro com Britney Spears e revela promessa que fez à cantora: “Nosso segredo”; assista getty",
@@ -1840,7 +2141,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-10T21:44:00+00:00",
-  "busca_imagem": "facial cleanser bathroom sink"
+  "busca_imagem": "facial exfoliant scrub jar"
  },
  {
   "titulo": "Billie Eilish reflete sobre a fama e tempo em entrevista anual: 'Estou aqui de novo'",
@@ -1925,7 +2226,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-10T21:30:00+00:00",
-  "busca_imagem": "frizzy hair brushing"
+  "busca_imagem": "frizzy hair brush"
  },
  {
   "titulo": "Natanzinho Lima dá carro de R$ 2 milhões para esposa que comemora: 'Eu só falei uma única vez'",
@@ -2003,14 +2304,12 @@
   "titulo": "Dormir em um ambiente desconhecido pode deixar parte do cérebro mais vigilante",
   "link": "https://catracalivre.com.br/saude-bem-estar/dormir-em-um-ambiente-desconhecido-pode-deixar-parte-do-cerebro-mais-vigilante/",
   "trecho": "Pesquisadores identificaram diferenças na profundidade do sono entre regiões cerebrais durante a primeira noite em um ambiente desconhecido. O post Dormir em um ambiente desconhecido pode deixar parte do cérebro mais…",
-  "credito": "Foto: smswigart / CC BY 2.0",
+  "credito": "",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/6052/6217054669_472457b7ae_b.jpg",
+  "imagem": "",
   "data": "2026-12-10T21:16:35+00:00",
-  "busca_imagem": "hotel room bed night",
-  "credito_link": "https://www.flickr.com/photos/7621212@N02/6217054669",
-  "imagem_tipo": "banco"
+  "busca_imagem": "sleeping in hotel room"
  },
  {
   "titulo": "Ofertas 12.12 Amazon: Pura 80 Pro da Huawei com 47% de desconto",
@@ -2079,14 +2378,12 @@
   "titulo": "Roseira que não floresce: jardineiros explicam o erro de poda e a época certa para podar no Brasil",
   "link": "https://catracalivre.com.br/noticias/roseira-nao-floresce-jardineiros-explicam-erro-poda-epoca/",
   "trecho": "Quando podar roseira no Brasil sem atrapalhar as flores: época de menor crescimento, altura do corte e o que pode ser feito a qualquer hora. O post Roseira que não floresce: jardineiros explicam o erro de poda e a época…",
-  "credito": "Foto: sterlingpr / CC BY 2.0",
+  "credito": "",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/3027/2536565605_6ea1f9496f_b.jpg",
+  "imagem": "",
   "data": "2026-12-10T21:04:00+00:00",
-  "busca_imagem": "pruning rose bush garden",
-  "credito_link": "https://www.flickr.com/photos/27112995@N02/2536565605",
-  "imagem_tipo": "banco"
+  "busca_imagem": "rose bush pruning garden"
  },
  {
   "titulo": "'Vestido da vingança' da princesa Diana tem comprador revelado; saiba quem adquiriu a peça por R$ 36 milhões",
@@ -2151,7 +2448,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-10T21:00:00+00:00",
-  "busca_imagem": ""
+  "busca_imagem": "clue on detective board"
  },
  {
   "titulo": "Lan Lanh relembra namoro e apelido com Cássia Eller na data em que a cantora faria 64 anos",
@@ -2274,7 +2571,7 @@
   "categoria": "celebridades",
   "imagem": "",
   "data": "2026-12-10T20:48:52+00:00",
-  "busca_imagem": "silver pendant necklace jewelry"
+  "busca_imagem": "charm pendant necklace jewelry"
  },
  {
   "titulo": "Billie Eilish escolhe Smashing Pumpkins e Deftones como bandas preferidas de 2026",
@@ -2299,7 +2596,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-10T20:45:00+00:00",
-  "busca_imagem": "layered accessories jewelry display"
+  "busca_imagem": "women accessories flat lay"
  },
  {
   "titulo": "O que é o score de crédito, como ele é calculado e quais hábitos podem ajudar a aumentar a pontuação, segundo os birôs",
@@ -2310,7 +2607,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-10T20:44:00+00:00",
-  "busca_imagem": "credit score report documents"
+  "busca_imagem": "credit score report calculator"
  },
  {
   "titulo": "As polêmicas de Roger Waters, que vai se apresentar na posse de Lula",
@@ -2439,14 +2736,12 @@
   "titulo": "Sócrates, filósofo grego: “A vida não examinada não vale a pena ser vivida”. A frase da Apologia de Sócrates e o que ela quer dizer hoje",
   "link": "https://catracalivre.com.br/noticias/socrates-filosofo-grego-vida-nao-examinada-nao-vale/",
   "trecho": "Em 399 a.C., Atenas condenou Sócrates à morte. Veja de onde vem a frase da Apologia sobre a vida não examinada e o que ela quer dizer hoje. O post Sócrates, filósofo grego: “A vida não examinada não vale a pena ser…",
-  "credito": "Foto: Jorge Lascar / CC BY 2.0",
+  "credito": "",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/2841/9159280136_392cd806cf_b.jpg",
+  "imagem": "",
   "data": "2026-12-10T20:24:00+00:00",
-  "busca_imagem": "ancient greek bust statue",
-  "credito_link": "https://www.flickr.com/photos/8721758@N06/9159280136",
-  "imagem_tipo": "banco"
+  "busca_imagem": "ancient greek philosopher bust statue"
  },
  {
   "titulo": "Amanda Kimberlly mostra momento de Helena, sua filha com Neymar, vestida de princesa; foto e vídeo",
@@ -2511,8 +2806,7 @@
   "fonte": "Catraca Livre",
   "categoria": "virais",
   "imagem": "",
-  "data": "2026-12-10T20:07:32+00:00",
-  "busca_imagem": "coffee cup morning kitchen"
+  "data": "2026-12-10T20:07:32+00:00"
  },
  {
   "titulo": "Aos 42 anos, ator descansa das novelas em refúgio ecológico com cisterna, orquidário e energia solar no Rio",
@@ -2542,14 +2836,11 @@
   "titulo": "Pedrinho age nos bastidores, e Vasco tenta contratação de atacante do Santos",
   "link": "https://tvfoco.uai.com.br/pedrinho-age-nos-bastidores-e-vasco-tenta-contratacao-de-atacante-do-santos/",
   "trecho": "O Vasco se movimenta no mercado da bola, e Pedrinho trabalha nos bastidores para tentar fechar a contratação de um atacante do Santos O Vasco já começou a se movimentar nos bastidores para reforçar o elenco em 2027…",
-  "credito": "Foto: pbkwee / CC BY 2.0",
+  "credito": "",
   "fonte": "OTV Foco",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-  "data": "2026-12-10T20:00:00+00:00",
-  "busca_imagem": "soccer player stadium ball",
-  "credito_link": "https://www.flickr.com/photos/11704829@N00/7794221892",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-10T20:00:00+00:00"
  },
  {
   "titulo": "Lost no Globoplay: como estão 16 estrelas da série, 16 anos após o fim?",
@@ -2605,8 +2896,7 @@
   "fonte": "Catraca Livre",
   "categoria": "virais",
   "imagem": "",
-  "data": "2026-12-10T19:54:18+00:00",
-  "busca_imagem": "backyard garden brazil house"
+  "data": "2026-12-10T19:54:18+00:00"
  },
  {
   "titulo": "Aos 72 anos, morre Jair; político não resistiu a falência dos órgãos",
@@ -28580,338 +28870,5 @@
   "imagem": "",
   "data": "2026-12-07T04:17:24+00:00",
   "busca_imagem": "alentejo castle vineyard portugal"
- },
- {
-  "titulo": "Matheus, da dupla com Kauan, leva garrafada no rosto durante show; assista",
-  "link": "https://www.terra.com.br/diversao/gente/matheus-da-dupla-com-kauan-leva-garrafada-no-rosto-durante-show-assista,3f4ff099e3cd3f33108811f2b30518620wz31q7g.html",
-  "trecho": "Neste sábado (5), Matheus, que forma dupla sertaneja com Kauan, foi atingido por uma garrafa no ...",
-  "credito": "",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "",
-  "data": "2026-12-07T03:56:44+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Arquear as costas no supino é trapaça ou técnica? Educadores físicos explicam quando é seguro",
-  "link": "https://catracalivre.com.br/saude-bem-estar/arquear-as-costas-no-supino-e-trapaca-ou-tecnica-educadores-fisicos-explicam-quando-e-seguro/",
-  "trecho": "Arquear as costas no supino pode ser técnica ou erro. Veja o que dizem os estudos, como fazer o arco torácico com segurança e quando evitar. O post Arquear as costas no supino é trapaça ou técnica? Educadores físicos…",
-  "credito": "Foto: U.S. Army / domínio público",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2ZsNTI3MzI1MzEzMDgtaW1hZ2UuanBn.jpg",
-  "data": "2026-12-07T03:44:00+00:00",
-  "busca_imagem": "barbell bench press gym",
-  "credito_link": "https://www.rawpixel.com/image/11072620/10th-mdsb-command-mentorship",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
-  "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
-  "trecho": "",
-  "fonte": "Agência Brasil",
-  "categoria": "em-alta",
-  "data": "2026-12-07T03:40:00+00:00",
-  "imagem": "",
-  "em_alta": "apostas loterias caixa · 20000+ buscas",
-  "busca_imagem": "lottery tickets money winner"
- },
- {
-  "titulo": "Mega-Sena hoje, concurso 3095: confira o resultado sorteado neste domingo (6)",
-  "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3095-confira-o-resultado-sorteado-neste-domingo-6/",
-  "trecho": "",
-  "fonte": "InfoMoney",
-  "categoria": "em-alta",
-  "data": "2026-12-07T03:40:00+00:00",
-  "imagem": "",
-  "em_alta": "apostas loterias caixa · 20000+ buscas",
-  "busca_imagem": "lottery balls draw machine"
- },
- {
-  "titulo": "Caçula de Malu Mader e Tony Bellotto faz aparição raríssima com os pais e namorada",
-  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/cacula-de-malu-mader-e-tony-bellotto-faz-aparicao-rarissima-com-os-pais-e-namorada.ghtml",
-  "trecho": "A atriz Malu Mader, de 60 anos, e o o marido, o músico Tony Bellotto, de 66 anos, guitarrista do Titãs, foram a um cinema na Gávea, na Zona Sul do Rio de Janeiro, onde assistiram ao filme A Terra do Meu Pai e estavam…",
-  "credito": "Foto: Showlivre / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Tony_Bellotto_2019.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-07T03:29:37+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Tony_Bellotto_2019.png",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Tony Bellotto"
- },
- {
-  "titulo": "Dança dos Famosos: penúltima edição seleciona finalistas; veja quem disputa",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/danca-dos-famosos-penultima-edicao-seleciona-finalistas.ghtml",
-  "trecho": "Dança dos Famosos: Descubra quem são os finalistas da temporada Neste domingo, o Brasil conheceu os finalistas da edição de 2026 do Dança dos Famosos! Com notas acirradas e em uma noite repleta de sentimentos no quadro…",
-  "credito": "Foto: anokarina / CC BY-SA 2.0",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/4386/36818106186_8e09d49834_b.jpg",
-  "data": "2026-12-07T03:29:13+00:00",
-  "busca_imagem": "dance show stage spotlight",
-  "credito_link": "https://www.flickr.com/photos/30760976@N04/36818106186",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Quintal sem uso pode virar área de lazer: 6 ideias baratas para transformar o espaço sem grande obra",
-  "link": "https://catracalivre.com.br/noticias/quintal-sem-uso-pode-virar-area-de-lazer-6-ideias-baratas-para-transformar-o-espaco-sem-grande-obra/",
-  "trecho": "Seis ideias baratas para transformar o quintal em área de lazer: deck de paletes, pergolado, horta suspensa, churrasqueira, luz solar e piso drenante. O post Quintal sem uso pode virar área de lazer: 6 ideias baratas…",
-  "credito": "",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "imagem": "",
-  "data": "2026-12-07T03:24:00+00:00",
-  "busca_imagem": "backyard patio leisure space"
- },
- {
-  "titulo": "Marcos Caruso e marido vão ao cinema na Zona Sul do Rio, na companhia de Natália do Vale",
-  "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/marcos-caruso-e-marido-encerram-semana-com-ida-ao-semana.ghtml",
-  "trecho": "Teaser de Avenida Brasil 2 é ovacionado na CCXP 2026 Avenida Brasil 2 é só em janeiro, mas os trabalhos já começaram para o elenco, que conta com o retorno de Marcos Caruso na pele de Leleco. Aproveitando a folga das…",
-  "credito": "Foto: VIVA / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Marcos_Caruso_2024.jpg/1280px-Marcos_Caruso_2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-07T03:22:40+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Marcos_Caruso_2024.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Marcos Caruso"
- },
- {
-  "titulo": "Milei diz que Lula quer impor protecionismo e prejudicar Mercosul",
-  "link": "https://www.cnnbrasil.com.br/blogs/luciana-taddeo/internacional/milei-diz-que-lula-quer-impor-protecionismo-e-prejudicar-mercosul/",
-  "trecho": "",
-  "fonte": "CNN Brasil",
-  "categoria": "em-alta",
-  "data": "2026-12-07T03:20:00+00:00",
-  "imagem": "",
-  "em_alta": "estados unidos · 200+ buscas",
-  "busca_imagem": "mercosur trade flags meeting"
- },
- {
-  "titulo": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
-  "link": "https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
-  "trecho": "",
-  "fonte": "Folha de S.Paulo",
-  "categoria": "em-alta",
-  "data": "2026-12-07T03:20:00+00:00",
-  "imagem": "https://live.staticflickr.com/2452/3907735803_0d7c9cd5b7_b.jpg",
-  "em_alta": "estados unidos · 500+ buscas",
-  "busca_imagem": "execution chamber prison",
-  "credito": "Foto: wootom / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/49337151@N00/3907735803",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Musa da Gaviões, Natacha Horana usa fantasia com mais de 30 mil cristais e 3 mil penas",
-  "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/musa-da-gavioes-natacha-horana-usa-fantasia-com-mais-de-30-mil-cristais-e-3-mil-penas.ghtml",
-  "trecho": "Natacha Horana chamou atenção no minidesfile de São Paulo, realizado na Fábrica do Samba, na noite deste domingo (6). Musa da Gaviões da Fiel, a influenciadora apostou em uma fantasia ousada, adornada com mais de 30 mil…",
-  "credito": "",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-07T03:16:27+00:00",
-  "busca_imagem": "feathered carnival costume samba"
- },
- {
-  "titulo": "Viva do seu jeito: Carnatal conecta grandes marcas a um ecossistema de experiências e negócios",
-  "link": "https://tribunadonorte.com.br/viver/viva-do-seu-jeito-carnatal-conecta-grandes-marcas-a-um-ecossistema-de-experiencias-e-negocios/",
-  "trecho": "",
-  "fonte": "Tribuna do Norte",
-  "categoria": "em-alta",
-  "data": "2026-12-07T03:10:00+00:00",
-  "imagem": "https://live.staticflickr.com/5582/14921699396_275898a00b_b.jpg",
-  "em_alta": "carnatal · 100+ buscas",
-  "busca_imagem": "carnival street party crowd",
-  "credito": "Foto: Dimitry B / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/61533954@N00/14921699396",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Maior micareta do Brasil, Carnatal se consolida como tradição familiar e compromisso de casais",
-  "link": "https://tribunadonorte.com.br/viver/maior-micareta-do-brasil-carnatal-se-consolida-como-tradicao-familiar-e-compromisso-de-casais/",
-  "trecho": "",
-  "fonte": "Tribuna do Norte",
-  "categoria": "em-alta",
-  "data": "2026-12-07T03:10:00+00:00",
-  "imagem": "https://live.staticflickr.com/5582/14921699396_275898a00b_b.jpg",
-  "em_alta": "carnatal · 100+ buscas",
-  "busca_imagem": "carnival street party crowd",
-  "credito": "Foto: Dimitry B / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/61533954@N00/14921699396",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Unhas fracas e quebradiças: 6 hábitos do dia a dia que podem estar enfraquecendo as suas, segundo dermatologistas",
-  "link": "https://catracalivre.com.br/saude-bem-estar/unhas-fracas-e-quebradicas-6-habitos-do-dia-a-dia-que-podem-estar-enfraquecendo-as-suas-segundo-dermatologistas/",
-  "trecho": "Mãos molhadas, acetona e unha usada como ferramenta estão entre os hábitos que enfraquecem a lâmina. Veja o que dermatologistas orientam. O post Unhas fracas e quebradiças: 6 hábitos do dia a dia que podem estar…",
-  "credito": "",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "imagem": "",
-  "data": "2026-12-07T03:04:00+00:00",
-  "busca_imagem": "fragile brittle fingernails close"
- },
- {
-  "titulo": "Eliminada do Dança dos Famosos, Giovana Cordeiro revela que estava com ligamentos dos joelhos rompidos",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/eliminada-do-danca-dos-famosos-giovana-cordeiro-revela-que-estava-com-ligamentos-dos-joelhos-rompidos.ghtml",
-  "trecho": "Giovanna Cordeiro participou do Dança dos Famosos com dois ligamentos rompidos Neste domingo (6), Giovana Cordeiro foi eliminada na semifinal do Dança dos Famosos. Na despedida, a atriz destacou que foi sua fé que a…",
-  "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Giovanna_Cordeiro.jpg/1280px-Giovanna_Cordeiro.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-07T02:55:08+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Giovanna_Cordeiro.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Giovana Cordeiro"
- },
- {
-  "titulo": "O que aconteceu? Luciano Huck corre durante o 'Domingão' após descobrir problema: 'Sair daqui'",
-  "link": "https://www.terra.com.br/diversao/tv/o-que-aconteceu-luciano-huck-corre-durante-o-domingao-apos-descobrir-problema-sair-daqui,0a9cdd76c4a0471680eee5967ad9acd8cvjer5x2.html",
-  "trecho": "Neste domingo (6), durante a Dança dos Famosos, quadro do Domingão com Huck, Luciano Huck foi ...",
-  "credito": "Foto: Romério Cunha / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luciano_Huck_in_April_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-07T02:44:24+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Luciano_Huck_in_April_2019.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Luciano Huck"
- },
- {
-  "titulo": "Virginia curte show sertanejo e volta a trocar beijos com piloto César Ramos",
-  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/virginia-curte-show-sertanejo-e-volta-a-trocar-beijos-com-piloto-cesar-ramos.ghtml",
-  "trecho": "Virginia Fonseca, de 27 anos de idade, e o piloto César Ramos voltaram a ser vistos em clima de romance, neste domingo (6), na Corrida Sertaneja, em Goiânia (GO). Isso porque os dois, que vivem um affair, estiveram…",
-  "credito": "",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-07T02:43:13+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "'Sogra' de Virgínia Fonseca, mãe de Cesar Ramos se mostra fã do casal e reage à foto do piloto com Margareth Serrão. Veja!",
-  "link": "https://www.terra.com.br/diversao/gente/sogra-de-virginia-fonseca-mae-de-cesar-ramos-se-mostra-fa-do-casal-e-reage-a-foto-do-piloto-com-margareth-serrao-veja,975e5afe46c141f01b4a41975f372c47uxq04vs9.html",
-  "trecho": "Parece que o relacionamento entre Virgínia Fonseca e Cesar Ramos está ficando sério ! E já ...",
-  "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-07T02:42:03+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS_02_(cropped).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Virgínia Fonseca"
- },
- {
-  "titulo": "Musa da Gaviões, Natacha Horana aposta em fantasia com 30 mil cristais e 3 mil penas em minidesfile",
-  "link": "https://gshow.globo.com/carnaval/2027/noticia/musa-da-gavioes-natacha-horana-aposta-em-fantasia-com-30-mil-cristais-e-3-mil-penas-em-minidesfile.ghtml",
-  "trecho": "Natacha Horana aposta em fantasia com 30 mil cristais e 3 mil penas Divulgação/Anderson Macedo Natacha Horana chamou atenção no minidesfile das escolas de samba de São Paulo, realizado na Fábrica do Samba, na noite…",
-  "credito": "",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-07T02:37:26+00:00",
-  "busca_imagem": "carnival feather costume sequins"
- },
- {
-  "titulo": "Opinião - Elio Gaspari: O melhor conselho de Warren Buffett",
-  "link": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml",
-  "trecho": "",
-  "fonte": "Folha de S.Paulo",
-  "categoria": "em-alta",
-  "data": "2026-12-07T02:30:00+00:00",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Elio_Gaspari_%2828475196167%29.jpg/1280px-Elio_Gaspari_%2828475196167%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "em_alta": "fortuna warren buffett · 200+ buscas",
-  "busca_imagem": "stock market investment newspaper",
-  "credito": "Foto: Associação Brasileira de Jornalismo Investigativo / CC BY 2.0, via Wikimedia Commons",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Elio_Gaspari_(28475196167).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Elio Gaspari"
- },
- {
-  "titulo": "O gênio do longo prazo",
-  "link": "https://www.estadao.com.br/opiniao/o-genio-do-longo-prazo/",
-  "trecho": "",
-  "fonte": "Estadão",
-  "categoria": "em-alta",
-  "data": "2026-12-07T02:30:00+00:00",
-  "imagem": "https://live.staticflickr.com/374/18412539708_abdb0fc427_b.jpg",
-  "em_alta": "fortuna warren buffett · 200+ buscas",
-  "busca_imagem": "long term investment growth",
-  "credito": "Foto: ITU Pictures / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/42121221@N07/18412539708",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Finalista do 'Dança dos Famosos', Breno revela desafio de conciliar quadro com novela: \"Irmão, é Copa do Mundo\"",
-  "link": "https://www.terra.com.br/diversao/tv/finalista-do-danca-dos-famosos-breno-revela-desafio-de-conciliar-quadro-com-novela-irmao-e-copa-do-mundo,544767499215eee82f497a4ff0e3c6d95136ckoe.html",
-  "trecho": "Classificado para a grande final do Dança dos Famosos, Breno celebrou a conquista ainda com a ...",
-  "credito": "Foto: iangbl / CC BY 2.0",
-  "fonte": "Terra",
-  "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/3007/2574950089_abcb138635_b.jpg",
-  "data": "2026-12-07T02:26:21+00:00",
-  "busca_imagem": "dance competition stage lights",
-  "credito_link": "https://www.flickr.com/photos/67893781@N00/2574950089",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Chuveiro elétrico esquentando pouco no verão: o que a posição da chave faz e quando a resistência precisa ser trocada",
-  "link": "https://catracalivre.com.br/noticias/chuveiro-eletrico-esquentando-pouco-no-verao-eletricistas-explicam-o-que-a-posicao-da-chave-faz-e-quando-a-resistencia-precisa-ser-trocada/",
-  "trecho": "tência precisa ser trocada. O post Chuveiro elétrico esquentando pouco no verão: o que a posição da…",
-  "credito": "Foto: Dvortygirl / CC BY-SA 2.0",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/4038/4278726815_007e55ac7e_b.jpg",
-  "data": "2026-12-07T02:24:00+00:00",
-  "busca_imagem": "electric shower head heater",
-  "credito_link": "https://www.flickr.com/photos/21093323@N02/4278726815",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Hariany Almeida aposta em figurino de trama metálica e recortes ousados em minidesfile",
-  "link": "https://gshow.globo.com/carnaval/2027/noticia/hariany-almeida-aposta-em-figurino-de-trama-metalica-e-recortes-ousados-em-minidesfile.ghtml",
-  "trecho": "Hariany Almeida estreia como musa da Império de Casa Verde no Carnaval de São Paulo Hariany Almeida chamou atenção no minidesfile de Carnaval da Casa Verde, realizado na noite deste domingo (6), em São Paulo. A ex-BBB…",
-  "credito": "",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-07T02:20:25+00:00",
-  "busca_imagem": "metallic fringe fashion dress"
- },
- {
-  "titulo": "Em provocação, Milei acusa Lula de ter abraçado 'os que puseram duas bombas' na Argentina",
-  "link": "https://www1.folha.uol.com.br/mundo/2026/12/em-provocacao-milei-acusa-lula-de-ter-abracado-os-que-puseram-duas-bombas-na-argentina.shtml",
-  "trecho": "",
-  "fonte": "Folha de S.Paulo",
-  "categoria": "em-alta",
-  "data": "2026-12-07T02:20:00+00:00",
-  "imagem": "",
-  "em_alta": "milei lula · 20000+ buscas",
-  "busca_imagem": "argentina argentine flag border"
- },
- {
-  "titulo": "Tá rolando? Bianca Andrade é pega de surpresa com pergunta sobre Giovana Cordeiro no 'Domingão': 'Conexão'",
-  "link": "https://www.terra.com.br/diversao/tv/ta-rolando-bianca-andrade-e-pega-de-surpresa-com-pergunta-sobre-giovana-cordeiro-no-domingao-conexao,47ffb1d1f0badfeb79bbb2f343898474gzbyxptv.html",
-  "trecho": "Neste domingo (6), Bianca Andrade, que foi eliminada da Dança dos Famosos, participou do ...",
-  "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Web_Summit_Rio_2025_-_1251_%2854487944998%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-07T02:19:18+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Web_Summit_Rio_2025_-_1251_(54487944998).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Bianca Andrade"
- },
- {
-  "titulo": "Isabela Garcia repercute paixão por The Strokes e polêmica com vocalista: 'Fã passa pano'",
-  "link": "https://gshow.globo.com/festivais/primavera-sound/noticia/isabela-garcia-vai-ao-primavera-sound-apos-campanha-por-foto-com-vocalista-do-the-strokes.ghtml",
-  "trecho": "Exclusivo: Isabela Garcia fala sobre sua paixão por The Strokes Isabela Garcia fez questão de marcar presença no Primavera Sound, neste sábado (5), para prestigiar pela primeira vez um show da banda The Strokes…",
-  "credito": "",
-  "fonte": "Gshow",
-  "categoria": "virais",
-  "imagem": "",
-  "data": "2026-12-07T02:17:46+00:00",
-  "busca_imagem": ""
  }
 ]
