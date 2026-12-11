@@ -143454,5 +143454,434 @@
   }
  ],
  "b:accessories jewelry flat lay": null,
- "b:hair oil bottle serum": null
+ "b:hair oil bottle serum": null,
+ "b:bikini collection closet": null,
+ "b:giant christmas dinner table": null,
+ "b:tv series episode television": [
+  {
+   "imagem": "https://live.staticflickr.com/3178/3051789738_ec962f3792_b.jpg",
+   "credito": "Foto: kevin dooley / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/12836528@N00/3051789738"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/395/19167516459_2d6a952028_b.jpg",
+   "credito": "Foto: sum.drama / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/126556720@N03/19167516459"
+  }
+ ],
+ "b:photo album pages": [
+  {
+   "imagem": "https://live.staticflickr.com/5005/5358439833_0e514ceb61_b.jpg",
+   "credito": "Foto: queercatkitten / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/36789393@N07/5358439833"
+  }
+ ],
+ "b:luxury car sports car": [
+  {
+   "imagem": "https://live.staticflickr.com/3904/15246507761_df6de32978_b.jpg",
+   "credito": "Foto: hernanpba / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/67430875@N03/15246507761"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7170/6507662257_09655cd970_b.jpg",
+   "credito": "Foto: Rob_sg / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/32601019@N02/6507662257"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4135/4812143761_1bef15cab8_b.jpg",
+   "credito": "Foto: Damian Morys Photography / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/26977717@N02/4812143761"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2234/2107358925_da8930063f_b.jpg",
+   "credito": "Foto: Hugo-90 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/32109282@N00/2107358925"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3848/14602382666_3dc46290cf_b.jpg",
+   "credito": "Foto: *rboed* / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/92082510@N04/14602382666"
+  }
+ ],
+ "b:tumor cells microscope": [
+  {
+   "imagem": "https://live.staticflickr.com/7200/7070656551_f679c8f87c_b.jpg",
+   "credito": "Foto: cnicholsonpath / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/76113756@N07/7070656551"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/94/268018287_a28c0b877a_b.jpg",
+   "credito": "Foto: euthman / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/78147607@N00/268018287"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2751/4351463966_65133cc036_b.jpg",
+   "credito": "Foto: euthman / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/78147607@N00/4351463966"
+  }
+ ],
+ "b:vintage microphone guitar": [
+  {
+   "imagem": "https://live.staticflickr.com/7004/6789778161_d0b438a593_b.jpg",
+   "credito": "Foto: Dave Arcari / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/12220911@N06/6789778161"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7153/6789778961_96c8fff91a_b.jpg",
+   "credito": "Foto: Dave Arcari / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/12220911@N06/6789778961"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7004/6789782983_6cab3a9e00_b.jpg",
+   "credito": "Foto: Dave Arcari / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/12220911@N06/6789782983"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7156/6789777737_1aa768c9d4_b.jpg",
+   "credito": "Foto: Dave Arcari / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/12220911@N06/6789777737"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7006/6789778551_3ee583ca91_b.jpg",
+   "credito": "Foto: Dave Arcari / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/12220911@N06/6789778551"
+  }
+ ],
+ "b:movie set film studio": [
+  {
+   "imagem": "https://live.staticflickr.com/4026/4630596687_d851bd45da_b.jpg",
+   "credito": "Foto: John Pavelka / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/28705377@N04/4630596687"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3149/2703723994_462085f0cc_b.jpg",
+   "credito": "Foto: Rob Young / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/76562640@N00/2703723994"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/132/330726508_fc243e0a19_b.jpg",
+   "credito": "Foto: mark sebastian / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/71865026@N00/330726508"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/119/260996077_35be86a17c_b.jpg",
+   "credito": "Foto: orangeacid / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71753457@N00/260996077"
+  }
+ ],
+ "b:skincare serum bottle dropper": [
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2JzMjMzLWltYWdlLmpwZw.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/11515770/dropper-bottle-blank-retro-label"
+  },
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA0L2JzMjM4LWltYWdlLmpwZw.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/11515788/bottles-beard-oil-blank-label"
+  }
+ ],
+ "b:vintage acoustic guitar folk": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/47795457331_d18f84afb0_b.jpg",
+   "credito": "Foto: Ivan Radic / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/26344495@N05/47795457331"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7445/9586370179_34c4e27422_b.jpg",
+   "credito": "Foto: Honor Photo Bar / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/88579532@N03/9586370179"
+  }
+ ],
+ "b:choir singing group rehearsal": [
+  {
+   "imagem": "https://live.staticflickr.com/3796/10774244795_d9ed19ff06_b.jpg",
+   "credito": "Foto: Adelaide Archivist / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21625416@N08/10774244795"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/105/272465802_5be033e77c_b.jpg",
+   "credito": "Foto: wharman / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/96763131@N00/272465802"
+  }
+ ],
+ "b:dogs playing park": [
+  {
+   "imagem": "https://live.staticflickr.com/3220/2819318227_423e4da684_b.jpg",
+   "credito": "Foto: Beverly & Pack / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10101046@N06/2819318227"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5047/13813414623_2024a9da50_b.jpg",
+   "credito": "Foto: Georgie Pauwels / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/53662163@N06/13813414623"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8656/15210041473_171ffee33e_b.jpg",
+   "credito": "Foto: hernanpba / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/67430875@N03/15210041473"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3671/8954700746_013b61399b_b.jpg",
+   "credito": "Foto: sonstroem / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/96964826@N05/8954700746"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3576/3335362542_22e148fb74_b.jpg",
+   "credito": "Foto: Steve @ the alligator farm / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/28171941@N04/3335362542"
+  }
+ ],
+ "b:makeup brush foundation applying": null,
+ "b:luxury mansion garden farm": [
+  {
+   "imagem": "https://live.staticflickr.com/3159/2808122002_3827428b74_b.jpg",
+   "credito": "Foto: Tony Fischer Photography / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22714323@N06/2808122002"
+  }
+ ],
+ "b:auction gavel bidding paddle": null,
+ "b:football cup draw ball": [
+  {
+   "imagem": "https://live.staticflickr.com/8544/8694349430_019ab983b0_b.jpg",
+   "credito": "Foto: Gareth1953 All Right Now / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40837632@N05/8694349430"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8254/8693392777_934e2b7172_b.jpg",
+   "credito": "Foto: Gareth1953 All Right Now / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40837632@N05/8693392777"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4127/4970677098_61cf70129c_b.jpg",
+   "credito": "Foto: Jeff Attaway / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/33398364@N08/4970677098"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8116/8693235533_d75986a0a6_b.jpg",
+   "credito": "Foto: Gareth1953 All Right Now / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40837632@N05/8693235533"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2213/4143923059_c10b141089_b.jpg",
+   "credito": "Foto: warrenski / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/50811886@N00/4143923059"
+  }
+ ],
+ "b:television drama living room": null,
+ "b:wild jaguar forest": [
+  {
+   "imagem": "https://live.staticflickr.com/8370/8455639548_99a7ff3014_b.jpg",
+   "credito": "Foto: shankar s. / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/77742560@N06/8455639548"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6181/6138815875_9b370976ab_b.jpg",
+   "credito": "Foto: OakleyOriginals / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47264866@N00/6138815875"
+  }
+ ],
+ "b:pet dog beach vacation": [
+  {
+   "imagem": "https://live.staticflickr.com/5011/5522020576_2830d18fe2_b.jpg",
+   "credito": "Foto: LifeSupercharger / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/8047705@N02/5522020576"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7482/27682705890_81b0ec77cc_b.jpg",
+   "credito": "Foto: Frank Shepherd / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/142252831@N04/27682705890"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3358/3525797562_01272aa515_b.jpg",
+   "credito": "Foto: DieselDemon / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/28096801@N05/3525797562"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7462/27147506616_195a1ccb5c_b.jpg",
+   "credito": "Foto: Frank Shepherd / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/142252831@N04/27147506616"
+  }
+ ],
+ "b:dinosaur fossil skeleton museum": [
+  {
+   "imagem": "https://live.staticflickr.com/2893/11847683823_e5c2270166_b.jpg",
+   "credito": "Foto: jurvetson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124348109@N01/11847683823"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3033/2746959577_b991bf4cb9_b.jpg",
+   "credito": "Foto: hoyasmeg / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/62126383@N00/2746959577"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7114/7752050678_ec09c0fe99_b.jpg",
+   "credito": "Foto: Zachi Evenor / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40794167@N05/7752050678"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2630/3824331209_08cfa2c781_b.jpg",
+   "credito": "Foto: Dallas Krentzel / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31867959@N04/3824331209"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5554/15254242656_416060eb0c_b.jpg",
+   "credito": "Foto: Wilson Hui / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/51942038@N04/15254242656"
+  }
+ ],
+ "v:Anthony Mackie": {
+  "descricao": "ator norte-americano",
+  "nasc": 1978,
+  "morte": null
+ },
+ "p:Anthony Mackie": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_%28cropped%29.jpg/1280px-Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Quejaytee / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Anthony_Mackie_on_the_Green_Carpet_at_the_2025_Zurich_Film_Festival_03_(cropped).jpg"
+ },
+ "b:pregnant woman baby belly": [
+  {
+   "imagem": "https://live.staticflickr.com/2520/3794225543_149ed2fdec_b.jpg",
+   "credito": "Foto: Photos by Lina / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21791362@N06/3794225543"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3467/3795044836_e656228f1f_b.jpg",
+   "credito": "Foto: Photos by Lina / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/21791362@N06/3795044836"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1676/26005025555_29d4ea8bc8_b.jpg",
+   "credito": "Foto: freestocks.org / domínio público",
+   "credito_link": "https://www.flickr.com/photos/135396164@N05/26005025555"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5130/5269257102_5327325779_b.jpg",
+   "credito": "Foto: koadmunkee / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/29946035@N08/5269257102"
+  }
+ ],
+ "b:kitchen sponge bacteria closeup": null,
+ "b:skin care cream moisturizer": [
+  {
+   "imagem": "https://live.staticflickr.com/8433/7796400432_d86933aba3_b.jpg",
+   "credito": "Foto: Naomi King / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22141297@N06/7796400432"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8302/7798554426_9657ce2cd0_b.jpg",
+   "credito": "Foto: Naomi King / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22141297@N06/7798554426"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7260/7798556096_75cc0bc890_b.jpg",
+   "credito": "Foto: Naomi King / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22141297@N06/7798556096"
+  }
+ ],
+ "b:tropical house interior plants": [
+  {
+   "imagem": "https://live.staticflickr.com/1355/5113301940_daca272c7d_b.jpg",
+   "credito": "Foto: D.Eickhoff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50823119@N08/5113301940"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4126/5112715079_9656619f6c_b.jpg",
+   "credito": "Foto: D.Eickhoff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50823119@N08/5112715079"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1321/5112715515_e989ba4996_b.jpg",
+   "credito": "Foto: D.Eickhoff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50823119@N08/5112715515"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6220/6336702492_18f6f004b2_b.jpg",
+   "credito": "Foto: D.Eickhoff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50823119@N08/6336702492"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5043/5373677589_2d69363d8a_b.jpg",
+   "credito": "Foto: D.Eickhoff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/50823119@N08/5373677589"
+  }
+ ],
+ "b:animal photo contest award": null,
+ "b:tv reality show living room": null,
+ "b:lottery ticket money draw": null,
+ "b:atlantic forest farm wildlife": null,
+ "b:person sleeping bedroom night": null,
+ "b:vintage guitar on shelf": [
+  {
+   "imagem": "https://live.staticflickr.com/3191/2875460255_4ec5447698_b.jpg",
+   "credito": "Foto: Howdy, I'm H. Michael Karshis / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/48889115061@N01/2875460255"
+  }
+ ],
+ "b:science history books stack": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/49179063467_9775d8e145_b.jpg",
+   "credito": "Foto: dankeck / domínio público",
+   "credito_link": "https://www.flickr.com/photos/140641142@N05/49179063467"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/52199637685_0666310419_b.jpg",
+   "credito": "Foto: jjes84 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/37779177@N03/52199637685"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/65535/54387845270_259763d7a8_b.jpg",
+   "credito": "Foto: jjes84 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/37779177@N03/54387845270"
+  }
+ ],
+ "b:chicken pie baking kitchen": [
+  {
+   "imagem": "https://live.staticflickr.com/7598/16597796347_7a512ae1e0_b.jpg",
+   "credito": "Foto: kurmanstaff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/62558987@N07/16597796347"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8685/16185169933_12a8604e87_b.jpg",
+   "credito": "Foto: kurmanstaff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/62558987@N07/16185169933"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8611/16803981651_f59c380b6c_b.jpg",
+   "credito": "Foto: kurmanstaff / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/62558987@N07/16803981651"
+  }
+ ],
+ "b:arctic sea ice melting": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/53533527147_decbcd40df_b.jpg",
+   "credito": "Foto: Felton Davis / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/106368363@N02/53533527147"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7264/7873355004_eae4c1859a_b.jpg",
+   "credito": "Foto: NASA Goddard Photo and Video / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/24662369@N07/7873355004"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8363/8290528771_2e0ae82427_b.jpg",
+   "credito": "Foto: NOAA's National Ocean Service / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/40322276@N04/8290528771"
+  }
+ ],
+ "b:school hallway classroom students": [
+  {
+   "imagem": "https://live.staticflickr.com/3019/5799066921_7b84269e3a_b.jpg",
+   "credito": "Foto: vauvau / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/98193606@N00/5799066921"
+  }
+ ],
+ "b:people singing choir": [
+  {
+   "imagem": "https://live.staticflickr.com/32/42700877_01b953f065_b.jpg",
+   "credito": "Foto: Martin Burns / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/20545573@N00/42700877"
+  }
+ ]
 }
