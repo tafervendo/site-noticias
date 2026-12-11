@@ -21532,5 +21532,52 @@
   "credito": "",
   "credito_link": "",
   "em_alta": ""
+ },
+ "https://catracalivre.com.br/noticias/hannah-arendt-filosofa-alema-ninguem-tem-direito-obedecer/": {
+  "recusado": true,
+  "criado": "2026-12-11T06:12:31.186250+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/famosos/noticia/leo-foguete-perde-13-kg-no-danca-dos-famosos-e-personal-explica-estrategia-para-recuperar-massa-muscular.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-11T06:12:31.186250+00:00"
+ },
+ "https://contigo.com.br/noticias/famosos/flavio-bolsonaro-detona-alexandre-de-moraes-e-faz-acusacao-que-envolve-suas-filhas-voce-e-um-lixo.phtml": {
+  "recusado": true,
+  "criado": "2026-12-11T06:12:31.186250+00:00"
+ },
+ "https://super.abril.com.br/ciencia/comer-insetos-e-mesmo-mais-sustentavel/": {
+  "publicar": true,
+  "titulo": "Comer insetos é mesmo mais sustentável? O que diz a FAO",
+  "linha_fina": "Relatórios da ONU apontam vantagens ambientais e nutricionais, mas custo e risco de alergia ainda são entraves",
+  "paragrafos": [
+   "A ideia de incluir insetos no cardápio pode soar estranha, mas a Organização das Nações Unidas para Alimentação e Agricultura (FAO) considera que essa prática tende a pesar menos sobre o meio ambiente do que a criação tradicional de animais, sobretudo a de gado bovino. A avaliação foi apresentada pela Superinteressante em reportagem que retoma o tema e discute até onde essa promessa se sustenta.",
+   "Na comparação ambiental, a pecuária ocupa extensas áreas e demanda grande volume de água. A criação de insetos, por sua vez, consome menos recursos hídricos e precisa de menos espaço, além de liberar menos gases ligados ao efeito estufa. Um dos exemplos citados é o das larvas de tenébrio, que emitem entre dez e cem vezes menos desses gases que os porcos.",
+   "O motivo está na fisiologia. Como são animais de sangue frio, os insetos não queimam energia para manter o corpo aquecido, o que os torna muito eficientes em transformar alimento em massa corporal. Em termos de conversão alimentar, os grilos se destacam: precisam de uma quantidade de ração seis vezes menor que a exigida pelo gado e duas vezes menor que a dos porcos para produzir a mesma quantidade de proteína.",
+   "Outra vantagem é o aproveitamento de sobras. Certas espécies conseguem se nutrir de descartes da cozinha, adubo orgânico e dejetos de animais, convertendo esse material em proteína de boa qualidade. Com isso, menos resíduos seguem para aterros sanitários e nutrientes que seriam desperdiçados voltam a circular na cadeia produtiva.",
+   "Do ponto de vista nutricional, insetos são ricos em proteínas e em minerais como ferro, zinco e fósforo, além de vitaminas do complexo B. Grilos e gafanhotos também trazem gorduras consideradas boas, e a quantidade de proteína que oferecem pode rivalizar com a da carne de boi. Hoje, cerca de 2 bilhões de pessoas já incluem insetos na dieta, segundo estimativa da FAO feita em 2013, principalmente na Ásia, na África e na América Latina.",
+   "A pressão por alternativas também cresce. A FAO projeta que a demanda mundial por produtos de origem animal dobre entre 2000 e 2050, alcançando 465 milhões de toneladas por ano, e defende soluções novas para atender a essa procura. Nesse cenário, a entomofagia, nome técnico para o consumo de insetos, já é tratada pela agência como estratégia no combate à fome.",
+   "A prática, porém, não é novidade. No México, gafanhotos, grilos e formigas são vendidos prontos para comer, enquanto em países da África Subsaariana larvas, cupins e formigas aladas há muito tempo fazem parte da mesa. Por aqui, a tanajura, uma formiga-saúva, é apreciada em várias regiões, geralmente tostada na manteiga e servida com farinha de mandioca. Ainda assim, entre europeus e norte-americanos, o hábito costuma ser visto com desconfiança.",
+   "Apesar das vantagens, produzir insetos em larga escala enfrenta gargalos. Em regiões de clima frio, as criações precisam de aquecimento constante, o que eleva o gasto com energia. Muitas delas também usam rações à base de soja e milho por razões sanitárias, o que reduz parte do benefício ambiental. O custo pesa ainda mais: a farinha de inseto fica perto de dez vezes mais cara que o farelo de soja e cerca de três vezes acima do farelo de peixe. Alguns estudos apontam, por fim, risco de reação alérgica, com destaque para quem já é alérgico a camarão."
+  ],
+  "tags": [
+   "entomofagia",
+   "sustentabilidade",
+   "alimentação",
+   "insetos"
+  ],
+  "pessoa": "",
+  "busca_imagem": "edible insects food",
+  "categoria": "curiosidades",
+  "criado": "2026-12-11T06:12:31.186250+00:00",
+  "slug": "comer-insetos-e-mesmo-mais-sustentavel-o-que-diz-a-fao-5a8543",
+  "fonte": "Superinteressante",
+  "link": "https://super.abril.com.br/ciencia/comer-insetos-e-mesmo-mais-sustentavel/",
+  "data": "2026-12-10T19:00:00+00:00",
+  "titulo_original": "Comer insetos é mesmo mais sustentável?",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/5611/15011972853_4b0abc7617_b.jpg",
+  "credito": "Foto: Conor Lawless / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/15489034@N00/15011972853",
+  "em_alta": ""
  }
 }
