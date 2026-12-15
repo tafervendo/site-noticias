@@ -271,6 +271,24 @@
   "nome": "Ana Castela",
   "itens": [
    {
+    "titulo": "Antes e depois: Ana Castela mostra resultado de intervenção no nariz e faz revelação",
+    "link": "https://contigo.com.br/noticias/famosos/antes-e-depois-ana-castela-mostra-resultado-de-intervencao-no-nariz-e-faz-revelacao.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-15T11:01:08+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Ana Castela faz procedimento estético no nariz e fala sobre beleza: 'Estou amando'",
+    "link": "https://revistaquem.globo.com/moda-e-beleza/estetica/noticia/2026/12/ana-castela-faz-procedimento-estetico-no-nariz-e-fala-sobre-beleza-estou-amando.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T04:16:32+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Ana Castela é surpreendida com presente inusitado durante show: 'Não sei mais o que esperar de vocês'",
     "link": "https://revistaquem.globo.com/entretenimento/musica/sertanejo/noticia/2026/12/ana-castela-e-surpreendida-com-presente-inusitado-durante-show-nao-sei-mais-o-que-esperar-de-voces.ghtml",
     "fonte": "Quem",
@@ -789,24 +807,6 @@
     "fonte": "Contigo",
     "categoria": "celebridades",
     "data": "2026-11-18T13:15:31+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Voltaram? Interação entre Ana Castela e Zé Felipe pega fãs de surpresa: 'São lindos'",
-    "link": "https://www.terra.com.br/diversao/gente/voltaram-interacao-entre-ana-castela-e-ze-felipe-pega-fas-de-surpresa-sao-lindos,31817165bf610dd24d0f84b6975ee34c0802n53d.html",
-    "fonte": "Terra",
-    "categoria": "ultimas",
-    "data": "2026-11-18T10:59:35+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Zé Felipe reposta post da ex Ana Castela no qual ela aparece de biquíni com música dele",
-    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/ze-felipe-reposta-post-de-ana-castela-no-qual-ela-aparece-de-biquini-com-musica-dele.ghtml",
-    "fonte": "Gshow",
-    "categoria": "televisao",
-    "data": "2026-11-18T02:48:40+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
    }
@@ -1662,6 +1662,15 @@
  "ivete-sangalo": {
   "nome": "Ivete Sangalo",
   "itens": [
+   {
+    "titulo": "Após cair no samba, Ivete Sangalo vai atrás do trio elétrico com 'Salvador city', boa aposta da cantora para o Carnaval",
+    "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/14/apos-cair-no-samba-ivete-sangalo-volta-a-ir-atras-do-trio-eletrico-e-acerta-com-single-salvador-city-boa-aposta-da-cantora-para-o-carnaval-de-2027.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-14T20:42:17+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg/1280px-Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "GiroPop: Ludmilla, Ivete Sangalo e DENNIS lançam apostas para o Carnaval 2027",
     "link": "https://gshow.globo.com/cultura-pop/noticia/giropop-ludmilla-ivete-sangalo-e-dennis-lancam-apostas-para-o-carnaval-2027.ghtml",
@@ -3133,6 +3142,15 @@
   "nome": "Patrícia Poeta",
   "itens": [
    {
+    "titulo": "Em ensaio especial, Patrícia Poeta fala sobre conquistas, chegada aos 50 anos e solitude: ‘Fase de muita liberdade’",
+    "link": "https://gshow.globo.com/comportamento/noticia/em-ensaio-especial-patricia-poeta-fala-sobre-conquistas-chegada-aos-50-anos-e-solitude-fase-de-muita-liberdade.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-15T10:00:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Patr%C3%ADcia_Poeta_001_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: BemDevassa / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Vídeos do episódio de 'Encontro com Patrícia Poeta' de segunda-feira, 14 de dezembro de 2026",
     "link": "https://gshow.globo.com/tv/encontro-com-patricia-poeta/episodio/2026/12/14/videos-do-episodio-de-encontro-com-patricia-poeta-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
     "fonte": "Gshow",
@@ -3548,6 +3566,15 @@
  "virginia-fonseca": {
   "nome": "Virginia Fonseca",
   "itens": [
+   {
+    "titulo": "Virginia Fonseca se hospeda em hotel com diária de quase R$ 100 mil em Dubai; veja detalhes",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/virginia-fonseca-se-hospeda-em-hotel-com-diaria-de-quase-r-100-mil-em-dubai-veja-detalhes.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-15T06:00:04+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Namoro? Piloto abre o jogo e define status da relação com Virginia Fonseca",
     "link": "https://contigo.com.br/noticias/famosos/namoro-piloto-abre-o-jogo-e-define-status-da-relacao-com-virginia-fonseca.phtml",
@@ -4078,15 +4105,6 @@
     "data": "2026-11-30T03:30:59+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Virginia Fonseca mostra decoração de Natal de sua casa, com direito a visita do Papai Noel",
-    "link": "https://revistaquem.globo.com/casa-dos-famosos/noticia/2026/11/virginia-fonseca-mostra-decoracao-de-natal-de-sua-casa-com-direito-a-visita-do-papai-noel.ghtml",
-    "fonte": "Quem",
-    "categoria": "celebridades",
-    "data": "2026-11-30T01:58:09.001044+00:00",
-    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
    }
   ],
   "publicada": true
@@ -4094,6 +4112,15 @@
  "mell-muzzillo": {
   "nome": "Mell Muzzillo",
   "itens": [
+   {
+    "titulo": "Mell Muzzillo diz que fez terapia durante 'Dança dos Famosos': 'Meus medos me travavam'",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/mell-muzzillo-diz-que-fez-terapia-durante-danca-dos-famosos-meus-medos-me-travavam.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T11:12:23+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mell_Muzzillo_-_Big_Show_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Marcello Melo Jr. revela nervosismo com final da noiva Mell Muzzillo na “Dança dos Famosos” e detalha bastidores Marcello Melo Jr Mell Muzzillo. (Foto: Globo/ Fabio Rocha)",
     "link": "https://hugogloss.uol.com.br/famosos/marcello-mell-danca/",
@@ -11899,6 +11926,15 @@
   "nome": "Giovanna Grigio",
   "itens": [
    {
+    "titulo": "Giovanna Grigio curte folga das gravações de 'Por Você' na praia; veja fotos",
+    "link": "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/giovanna-grigio-curte-folga-das-gravacoes-de-por-voce-na-praia.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T11:56:39.607578+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Giovanna_Grigio.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Albergue 72 / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "No Top 2 da Netflix Brasil: série brasileira com Giovanna Grigio tem 8 episódios de 30 minutos e é um refúgio perfeito para esquecer os problemas da vida adulta com romance e astrologia",
     "link": "https://www.terra.com.br/diversao/no-top-2-da-netflix-brasil-serie-brasileira-com-giovanna-grigio-tem-8-episodios-de-30-minutos-e-e-um-refugio-perfeito-para-esquecer-os-problemas-da-vida-adulta-com-romance-e-astrologia,213ab286d7324d2f20dbe41726e16f46yw801410.html",
     "fonte": "Terra",
@@ -12071,6 +12107,15 @@
  "patricia-abravanel": {
   "nome": "Patrícia Abravanel",
   "itens": [
+   {
+    "titulo": "Patrícia Abravanel na Globo? Luciano Huck expõe desejo envolvendo apresentadora",
+    "link": "https://tvfoco.uai.com.br/patricia-abravanel-na-globo-luciano-huck-expoe-desejo/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-14T15:30:00+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Homenagem_aos_60_anos_do_Programa_Silvio_Santos_%2852952314289%29_%28cropped%29.jpg/1280px-Homenagem_aos_60_anos_do_Programa_Silvio_Santos_%2852952314289%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Vice-Presidência da República / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Diogo Nogueira se pronuncia sobre rumores de flerte com Patrícia Abravanel Diogo Nogueira se pronuncia sobre rumores de flerte com Patrícia Abravanel",
     "link": "https://hugogloss.uol.com.br/famosos/diogo-nogueira-patricia/",
@@ -13774,6 +13819,15 @@
   "nome": "Fernanda Torres",
   "itens": [
    {
+    "titulo": "Fernanda Torres negocia participação em filme com Cate Blanchett e Penélope Cruz; veja detalhes",
+    "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/14/fernanda-torres-negocia-participacao-em-filme-de-todd-haynes-veja-detalhes.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-14T22:22:58+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fernanda_Torres_at_82nd_Venice_International_Film_Festival-7_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: LucaFazPhoto / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Aos 26 e 17 anos, filhos de Fernanda Torres seguem profissões diferentes; atriz acha escolha do mais velho ‘estranhíssima’",
     "link": "https://caras.com.br/atualidades/aos-26-e-17-anos-filhos-de-fernanda-torres-seguem-profissoes-diferentes-atriz-acha-escolha-do-mais-velho-estranhissima.phtml",
     "fonte": "Caras",
@@ -14444,6 +14498,15 @@
  "luciano-huck": {
   "nome": "Luciano Huck",
   "itens": [
+   {
+    "titulo": "Patrícia Abravanel na Globo? Luciano Huck expõe desejo envolvendo apresentadora",
+    "link": "https://tvfoco.uai.com.br/patricia-abravanel-na-globo-luciano-huck-expoe-desejo/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-14T15:30:00+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Homenagem_aos_60_anos_do_Programa_Silvio_Santos_%2852952314289%29_%28cropped%29.jpg/1280px-Homenagem_aos_60_anos_do_Programa_Silvio_Santos_%2852952314289%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Vice-Presidência da República / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "No Domingão, Luciano Huck manda recado para Miriam Leitão após demissão",
     "link": "https://tvfoco.uai.com.br/luciano-huck-manda-recado-para-miriam-leitao-apos-demissao/",
@@ -17427,6 +17490,15 @@
  "gracyanne-barbosa": {
   "nome": "Gracyanne Barbosa",
   "itens": [
+   {
+    "titulo": "Gracyanne Barbosa diz que Belo estava com Rayane Figliuzzi um ano antes de separação: 'A gente tinha um acordo'",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/gracyanne-barbosa-diz-que-belo-estava-com-rayane-figliuzzi-ha-um-ano-antes-de-separacao-a-gente-tinha-um-acordo.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T10:55:57+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gracyanne_Barbosa_-_Mesacast_BBB_2025.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Gracyanne Barbosa revela cachê que não recebeu após bloqueio de contas e conversa com Belo; assista Gracyanne Barbosa toma medida após Belo não cumprir prazo para quitar dívida milionária, diz site: 'Perdeu a confiança' (Reprodução/Instagram; Angélica Goudinho/Globo)",
     "link": "https://hugogloss.uol.com.br/famosos/gracyanne-barbosa-belo-3/",
@@ -20663,6 +20735,15 @@
   "nome": "Penélope Cruz",
   "itens": [
    {
+    "titulo": "Fernanda Torres negocia participação em filme com Cate Blanchett e Penélope Cruz; veja detalhes",
+    "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/14/fernanda-torres-negocia-participacao-em-filme-de-todd-haynes-veja-detalhes.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-14T22:22:58+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fernanda_Torres_at_82nd_Venice_International_Film_Festival-7_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: LucaFazPhoto / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "'O Convite': Penélope Cruz diz que filme ajudou espectadores a se divorciarem",
     "link": "https://www.terra.com.br/diversao/entre-telas/o-convite-penelope-cruz-diz-que-filme-ajudou-espectadores-a-se-divorciarem,bb52a62e0762d8075298741ef4c4ca835vgvztsl.html",
     "fonte": "Terra",
@@ -20803,6 +20884,15 @@
  "adriana-esteves": {
   "nome": "Adriana Esteves",
   "itens": [
+   {
+    "titulo": "Adriana Esteves completa 57 anos e tem mansão que funciona como refúgio em Mangaratiba",
+    "link": "https://caras.com.br/casa-dos-famosos/adriana-esteves-completa-57-anos-e-tem-mansao-que-funciona-como-refugio-em-mangaratiba.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-15T07:11:08+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Adriana_Esteves_em_2019.jpg/1280px-Adriana_Esteves_em_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: VIVA / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Filha de Vladimir Brichta, Agnes Brichta tem Adriana Esteves como referência de mãe",
     "link": "https://caras.com.br/atualidades/filha-de-vladimir-brichta-agnes-brichta-tem-adriana-esteves-como-referencia-de-mae.phtml",
@@ -23433,6 +23523,15 @@
   "nome": "Deolane Bezerra",
   "itens": [
    {
+    "titulo": "Grave? Deolane Bezerra sofre ataque dentro de presídio e irmã faz denúncia preocupante",
+    "link": "https://www.terra.com.br/diversao/gente/grave-deolane-bezerra-sofre-ataque-dentro-de-presidio-e-irma-faz-denuncia-preocupante,717e1594496b7349db196d19af58b011v4kcldeb.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-15T11:40:11+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Deolane_Bezerra.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow | Grupo Globo / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Deolane Bezerra sofre novo revés na Justiça e motivo para mantê-la presa vem à tona",
     "link": "https://contigo.com.br/noticias/famosos/deolane-bezerra-sofre-novo-reves-na-justica-e-motivo-para-mante-la-presa-vem-a-tona.phtml",
     "fonte": "Contigo",
@@ -24691,6 +24790,24 @@
  "ticiane-pinheiro": {
   "nome": "Ticiane Pinheiro",
   "itens": [
+   {
+    "titulo": "Faustão surge sorridente em foto com Ticiane Pinheiro, e apresentadora comemora: 'Que alegria'; confira!",
+    "link": "https://revistaquem.globo.com/saude/noticia/2026/12/ticiane-pinheiro-posta-foto-ao-lado-de-faustao-que-alegria-de-ver-tao-bem.ghtml",
+    "fonte": "Quem",
+    "categoria": "televisao",
+    "data": "2026-12-15T11:56:39.607578+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/51/2013_Ticiane_Pinheiro_%28cropped%2902.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Gerardo Lazzari from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Ticiane Pinheiro revela que mudou a rotina fitness após o 'Dança dos Famosos' e diz: 'Consegui ganhar um tônus'",
+    "link": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/ticiane-pinheiro-revela-que-mudou-a-rotina-fitness-apos-o-danca-dos-famosos-e-diz-consegui-ganhar-um-tonus.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T10:57:04+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/51/2013_Ticiane_Pinheiro_%28cropped%2902.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Gerardo Lazzari from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Ticiane Pinheiro exalta elasticidade da mãe e recorda tentativa de fazer aula com ela: 'Fiquei com labirintite'",
     "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/ticiane-pinheiro-exalta-elasticidade-da-mae-e-recorda-tentativa-de-fazer-aula-com-ela-fiquei-com-labirintite.ghtml",
@@ -27796,6 +27913,15 @@
   "nome": "Dua Lipa",
   "itens": [
    {
+    "titulo": "Anitta, Tchakabum e Dua Lipa: relembre músicas que fizeram história no BBB",
+    "link": "https://gshow.globo.com/realities/bbb/bbb-27/noticia/anitta-tchakabum-e-dua-lipa-relembre-musicas-que-fizeram-historia-no-bbb.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-15T11:56:39.607578+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dua_Lipa-69798_%28cropped%29.jpg/1280px-Dua_Lipa-69798_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Harald Krichel / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "GiroPop: IZA lança disco reggae e GTA VI ganha trilha com músicas novas de Dua Lipa e Zara Larsson",
     "link": "https://gshow.globo.com/cultura-pop/noticia/giropop-iza-lanca-disco-reggae-e-gta-vi-ganha-trilha-com-musicas-novas-de-dua-lipa-e-zara-larsson.ghtml",
     "fonte": "Gshow",
@@ -28394,6 +28520,15 @@
  "igor-rickli": {
   "nome": "Igor Rickli",
   "itens": [
+   {
+    "titulo": "Aos 43 anos, Igor Rickli revela situação envolvendo fã que o levou a registrar queixa-crime",
+    "link": "https://caras.com.br/atualidades/aos-42-anos-igor-rickli-revela-situacao-envolvendo-fa-que-o-levou-a-registrar-queixa-crime.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-15T06:48:24+00:00",
+    "imagem": "",
+    "credito": ""
+   },
    {
     "titulo": "Aos 42 e 44 anos, Igor Rickli e Aline Wirley comandam construção de refúgio de 850 m² em meio à natureza para a família",
     "link": "https://caras.com.br/casa-dos-famosos/aos-42-e-44-anos-igor-rickli-e-aline-wirley-comandam-construcao-de-refugio-de-850-m%c2%b2-em-meio-a-natureza-para-a-familia.phtml",
@@ -30258,6 +30393,15 @@
   "nome": "Pedro Sampaio",
   "itens": [
    {
+    "titulo": "Quem é MC Marsha, a funkeira de 'Bate Coxa', aposta de Pedro Sampaio para o carnaval",
+    "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/15/quem-e-mc-marsha-a-funkeira-de-bate-coxa-aposta-de-pedro-sampaio-para-o-carnaval.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-15T10:00:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Pedro_Sampaio_-_Lady_Night_2024.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Anitta indica foco no mercado do Brasil ao confirmar álbum com Pedro Sampaio em 2027 e anunciar 'Equilibrium III' para 2028",
     "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/10/anitta-indica-foco-no-mercado-do-brasil-ao-confirmar-album-com-pedro-sampaio-em-2027-e-anunciar-equilibrium-iii-para-2028.ghtml",
     "fonte": "g1",
@@ -31154,6 +31298,15 @@
  "maite-proenca": {
   "nome": "Maitê Proença",
   "itens": [
+   {
+    "titulo": "Leonardo DiCaprio, Sting, Maitê Proença e mais famosos lamentam morte do cacique Raoni",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/famosos-lamentam-morte-de-raoni.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-15T03:14:41+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Maite_Proenca_cropped_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Jorge_Forbes_e_Maite_Proença_2.jpg : CPFL Cultura… / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Aos 68 anos, Maitê Proença descansa da TV em refúgio no campo com rio, animais e espaço para pintar",
     "link": "https://caras.com.br/casa-dos-famosos/aos-68-anos-maite-proenca-descansa-da-tv-em-refugio-no-campo-com-rio-animais-e-espaco-para-pintar.phtml",
@@ -33831,6 +33984,15 @@
   "nome": "Mano Brown",
   "itens": [
    {
+    "titulo": "Mano Brown e ex-esposa, Eliane Dias, surgem em clique raro em estreia da filha; veja",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/mano-brown-e-ex-esposa-eliane-dias-surgem-em-clique-raro-em-estreia-da-filha-veja.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T03:47:09+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mano_Brown%2C_June_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Lula Oficial / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Equipe de Carlinhos Brown desiste de processo para anular marca 'Mano Brown'",
     "link": "https://g1.globo.com/pop-arte/noticia/2026/12/10/equipe-de-carlinhos-brown-desiste-de-processo-para-anular-marca-de-mano-brown.ghtml",
     "fonte": "g1",
@@ -34024,6 +34186,15 @@
  "juliana-paes": {
   "nome": "Juliana Paes",
   "itens": [
+   {
+    "titulo": "Juliana Paes aproveita praia com bons drinks e pose de sereia",
+    "link": "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/juliana-paes-aproveita-praia-com-bons-drinks-e-pose-de-sereia.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T09:52:11+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/9_-_Juliana_Paes-003_%2816925722197%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Renan Katayama / CC BY-SA 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Juliana Paes explica por que deixou de fazer papéis maiores em novelas e escolha como 'luxo'",
     "link": "https://www.terra.com.br/diversao/gente/juliana-paes-explica-por-que-deixou-de-fazer-papeis-maiores-em-novelas-e-escolha-como-luxo,3fc2d96ab9740a08c475b01bb56e4a5555mcf528.html",
@@ -36165,6 +36336,15 @@
   "nome": "Scheila Carvalho",
   "itens": [
    {
+    "titulo": "Scheila Carvalho conta como mantém o shape e fala da volta aos treinos após lifting facial: 'Disciplina'",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/scheila-carvalho-conta-como-mantem-o-shape-e-fala-da-volta-aos-treinos-apos-lifting-facial-disciplina.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-15T10:00:00+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/SCarvalho_em_2014.jpg/1280px-SCarvalho_em_2014.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Renato Cipriano / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Scheila Carvalho dança na sala e relembra adolescência com a mãe: ‘Hoje eu te entendo’",
     "link": "https://gshow.globo.com/cultura-pop/noticia/scheila-carvalho-danca-na-sala-e-relembra-adolescencia-com-a-mae-hoje-eu-te-entendo.ghtml",
     "fonte": "Gshow",
@@ -36980,6 +37160,15 @@
  "justin-timberlake": {
   "nome": "Justin Timberlake",
   "itens": [
+   {
+    "titulo": "Joey Fatone reage a rumores de nova briga entre Justin Timberlake e NSYNC após documentário Artista abriu o jogo sobre suposto climão entre membros do NSYNC e Justin Timberlake. (Foto: Reprodução; YouTube)",
+    "link": "https://hugogloss.uol.com.br/famosos/joey-fatone-reage-a-rumores-de-nova-briga-entre-justin-timberlake-e-nsync-apos-documentario/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-15T01:44:50+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Justin_Timberlake_Cannes_2016_-_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Justin Timberlake não se arrepende do que aconteceu com Britney Spears: 24 anos após separação polêmica, cantor dispara sobre acusações da ex. 'Não é nada que eu não consiga lidar'",
     "link": "https://www.terra.com.br/diversao/gente/justin-timberlake-nao-se-arrepende-do-que-aconteceu-com-britney-spears-24-anos-apos-separacao-polemica-cantor-dispara-sobre-acusacoes-da-ex-nao-e-nada-que-eu-nao-consiga-lidar,001c8e00c9be1ac3fe04b4d2b8cbb984sv8xhd2u.html",
@@ -40487,6 +40676,15 @@
   "nome": "Chico Chico",
   "itens": [
    {
+    "titulo": "Atriz Luisa Arraes, grávida de Chico Chico, curte praia de biquíni na folga",
+    "link": "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/gravida-luisa-arraes-aproveita-folga-para-curtir-praia.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T08:35:47+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/54/Chico_Chico_se_apresentando_em_2022.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: TV ALERJ / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Chico Chico, que espera primeiro filho com Luisa Arraes, teve infância marcada por disputa familiar após a morte da mãe, Cássia Eller",
     "link": "https://caras.com.br/personalidades/chico-chico-que-espera-primeiro-filho-com-luisa-arraes-teve-infancia-marcada-por-disputa-familiar-apos-a-morte-da-mae-cassia-eller.phtml",
     "fonte": "Caras",
@@ -41538,6 +41736,33 @@
  "kevin-feige": {
   "nome": "Kevin Feige",
   "itens": [
+   {
+    "titulo": "Kevin Feige fala sobre 'grande sacrifício' em 'Vingadores: Doutor Destino'",
+    "link": "https://www.terra.com.br/diversao/entre-telas/kevin-feige-fala-sobre-grande-sacrificio-em-vingadores-doutor-destino,dd75c4660aa3486a8027d2252524323bf20huwr9.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-15T11:55:05+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kevin_Feige_by_Gage_Skidmore.jpg/1280px-Kevin_Feige_by_Gage_Skidmore.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Gage Skidmore / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "O que Kevin Feige acha de um possível retorno de James Gunn à Marvel? Produtor responde",
+    "link": "https://www.terra.com.br/diversao/entre-telas/o-que-kevin-feige-acha-de-um-possivel-retorno-de-james-gunn-a-marvel-produtor-responde,5c8f77d5c94709b784811aaf40c12c93stp7dr1x.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-15T11:23:29+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kevin_Feige_by_Gage_Skidmore.jpg/1280px-Kevin_Feige_by_Gage_Skidmore.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Gage Skidmore / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Kevin Feige reconhece maior erro da Marvel que pode ter afastado o público do MCU; assista Kevin Feige admite maior erro da Marvel antes de “Vingadores: Doutor Destino”; assista! (Foto: Reprodução; YouTube/ Divulgação)",
+    "link": "https://hugogloss.uol.com.br/filmes/kevin-feige-marvel/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-14T21:39:49+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kevin_Feige_by_Gage_Skidmore.jpg/1280px-Kevin_Feige_by_Gage_Skidmore.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Gage Skidmore / CC BY-SA 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Como a Marvel pretende usar inteligência artificial em suas produções, segundo Kevin Feige",
     "link": "https://www.terra.com.br/diversao/entre-telas/como-a-marvel-pretende-usar-inteligencia-artificial-em-suas-producoes-segundo-kevin-feige,c539d2c0a8890fe6dc790d67f427fd10x9z6r8ql.html",
@@ -43015,6 +43240,15 @@
   "nome": "Christina Rocha",
   "itens": [
    {
+    "titulo": "‘A Fazenda 18’: Tina rebate Christina Rocha após pergunta sobre romance com Serginho",
+    "link": "https://contigo.com.br/noticias/a-fazenda/a-fazenda-18-tina-rebate-christina-rocha-apos-pergunta-sobre-romance-com-serginho.phtml",
+    "fonte": "Contigo",
+    "categoria": "televisao",
+    "data": "2026-12-15T10:48:18+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Christina_Rocha_2006.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Sergio Savarese / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "A Fazenda 18: Thaíde descobre favoritismo de Serginho e reação chama atenção de Christina Rocha; assista Thaíde Christina Rocha. (Foto: Reprodução/Instagram)",
     "link": "https://hugogloss.uol.com.br/tv/realities/a-fazenda/thaide-serginho/",
     "fonte": "Hugo Gloss",
@@ -43023,7 +43257,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Christina_Rocha_2006.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Sergio Savarese / CC BY 2.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "bianca-castanho": {
   "nome": "Bianca Castanho",
@@ -47697,6 +47932,15 @@
   "nome": "Timothée Chalamet",
   "itens": [
    {
+    "titulo": "Timothée Chalamet perde fã-clube de oito anos após criadora anunciar fim do projeto: “Graças a Deus!” Timothée Chalamet perde fã-clube de oito anos após criadora anunciar afastamento: “Graças a Deus!” (Foto: Getty)",
+    "link": "https://hugogloss.uol.com.br/buzz/vinoinstagram/timothee-chalamet/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-15T01:32:59+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Timoth%C3%A9e_Chalamet-63541_%28cropped%29.jpg/1280px-Timoth%C3%A9e_Chalamet-63541_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Harald Krichel / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Timothée Chalamet faz raro comentário sobre Kylie Jenner e diz o que ela achou de visual careca para ‘Duna 3’ Timothée Chalamet contou o que Kylie Jenner achou de seu cabelo raspado para “Duna: Parte 3. (Foto: Getty)",
     "link": "https://hugogloss.uol.com.br/buzz/vinoinstagram/kylie-cabelo-timothee/",
     "fonte": "Hugo Gloss",
@@ -47951,6 +48195,15 @@
  "chris-hemsworth": {
   "nome": "Chris Hemsworth",
   "itens": [
+   {
+    "titulo": "Chris Hemsworth diz que precisou convencer a filha a reprisar o papel dela na Marvel",
+    "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/chris-hemsworth-diz-que-precisou-convencer-a-filha-a-reprisar-o-papel-dela-na-marvel.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T11:20:58+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Hemsworth_-_Crime_101.jpg/1280px-Chris_Hemsworth_-_Crime_101.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Kevin Paul / CC BY 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Chris Hemsworth: Detalhe em evento chama atenção em meio a rumores de separação de Elsa Pataky; veja Chris Hemsworth: Detalhe em evento chama atenção em meio a rumores de separação de Elsa Pataky; veja",
     "link": "https://hugogloss.uol.com.br/famosos/chris-hemsworth-elsa-pataky/",
@@ -51449,6 +51702,15 @@
   "nome": "Megan Fox",
   "itens": [
    {
+    "titulo": "Megan Fox reage a rumores de romance com Michele Morrone, astro de “365 Dias”, e faz revelação sobre vida íntima A química entre os artistas fez com que surgissem especulações de envolvimento amoroso. (Foto: Reprodução; Instagram)",
+    "link": "https://hugogloss.uol.com.br/famosos/megan-fox-reage-a-rumores-de-romance-com-michele-morrone-astro-de-365-dias-e-faz-revelacao-sobre-vida-intima/",
+    "fonte": "Hugo Gloss",
+    "categoria": "virais",
+    "data": "2026-12-14T21:04:50+00:00",
+    "imagem": "",
+    "credito": ""
+   },
+   {
     "titulo": "Megan Fox e Michele Morrone estrelam curta erótico inspirado em '365 Dias'; veja teaser",
     "link": "https://www.terra.com.br/diversao/entre-telas/megan-fox-e-michele-morrone-estrelam-curta-erotico-inspirado-em-365-dias-veja-teaser,78de6e1761d93db7ec3e3bc31723e6f4mqti0c5j.html",
     "fonte": "Terra",
@@ -51674,6 +51936,15 @@
   "nome": "Marcus Menna",
   "itens": [
    {
+    "titulo": "Marcus Menna: relembre drama do cantor do LS Jack que emocionou o público no Altas Horas",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/marcus-menna-relembre-drama-do-cantor-do-ls-jack-que-emocionou-o-publico-no-altas-horas.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-15T11:00:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/46/Marcus_Menna_2018.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: [ https://www.youtube.com/user/LuaMorena1 Canal Foca na… / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Como está Marcus Menna, ex-vocalista do LS Jack, 22 anos após parada cardiorrespiratória",
     "link": "https://caras.com.br/atualidades/como-esta-marcus-menna-ex-vocalista-do-ls-jack-22-anos-apos-parada-cardiorrespiratoria.phtml",
     "fonte": "Caras",
@@ -51707,5 +51978,57 @@
     "credito": "Foto: Desconhecido Unknown author / CC BY 3.0, via Wikimedia Commons"
    }
   ]
+ },
+ "cameron-diaz": {
+  "nome": "Cameron Diaz",
+  "itens": [
+   {
+    "titulo": "Cameron Diaz diz que teve promessa de diretor de seu primeiro teste no cinema: 'Vou fazer de você uma estrela'",
+    "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/cameron-diaz-diz-que-teve-promessa-de-diretor-de-seu-primeiro-teste-no-cinema-vou-fazer-de-voce-uma-estrela.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-15T11:56:39.607578+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg/1280px-Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Kevin Paul / CC BY 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "ibaneis-rocha": {
+  "nome": "Ibaneis Rocha",
+  "itens": [
+   {
+    "titulo": "Ibaneis Rocha, ex-governador do DF, é alvo de buscas da PF no caso Master",
+    "link": "https://www.cnnbrasil.com.br/politica/ibaneis-rocha-ex-governador-do-df-e-alvo-de-buscas-da-pf-no-caso-master/",
+    "fonte": "CNN Brasil",
+    "categoria": "em-alta",
+    "data": "2026-12-15T11:40:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ibaneis_Rocha%2C_January_2023_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Agência Brasília from Brasília, Brasil / CC BY 2.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "ana-rosa": {
+  "nome": "Ana Rosa",
+  "itens": [
+   {
+    "titulo": "Aos 84 anos, Ana Rosa é mãe de 8 filhos e avó de 5 netos que vivem em 3 países diferentes",
+    "link": "https://caras.com.br/atualidades/aos-84-anos-ana-rosa-e-mae-de-8-filhos-e-avo-de-5-netos-que-vivem-em-3-paises-diferentes.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-15T10:40:24+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ana_Rosa-atriz.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Lumen Snatos / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Lá na Minha Terra: Maria Lina sente ciúmes de Ana Rosa com Raimundo Gerardo",
+    "link": "https://gshow.globo.com/novelas/la-na-minha-terra/vem-por-ai/noticia/la-na-minha-terra-maria-lina-sente-ciumes-de-ana-rosa-com-raimundo-gerardo.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-12T11:00:00+00:00",
+    "imagem": "",
+    "credito": ""
+   }
+  ],
+  "publicada": true
  }
 }
