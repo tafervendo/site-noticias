@@ -22695,5 +22695,72 @@
  "https://catracalivre.com.br/noticias/sao-thome-letras-minas-gerais-cidade-construida-sobre/": {
   "recusado": true,
   "criado": "2026-12-16T05:51:36.405449+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/famosos/noticia/juliette-vence-votacao-de-melhor-vestido-de-noiva-de-2026-veja-ranking.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/luana-piovani-posa-com-pedro-scooby-e-filhos-em-encontro-familiar-familiao.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
+ },
+ "https://g1.globo.com/pop-arte/noticia/2026/12/16/influenciadora-do-onlyfans-e-condenada-a-4-anos-de-prisao-por-usar-apps-de-namoro-para-furtos-nos-eua.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
+ },
+ "https://revistagalileu.globo.com/saude/noticia/2026/12/por-que-deixar-seu-filho-provar-bebida-alcoolica-e-uma-ma-ideia-segundo-estudo.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
+ },
+ "https://gshow.globo.com/novelas/quem-ama-cuida/vem-por-ai/noticia/quem-ama-cuida-pilar-descobre-sobre-gravidez-de-adriana-e-comeca-a-armar.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/vincent-cassel-e-narah-baptista-curtem-praia-no-rio-com-o-filho.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/famosos/noticia/luisa-sonza-mostra-detalhes-do-pedido-de-casamento-feito-por-luis-ribeirinho-veja-video.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
+ },
+ "https://catracalivre.com.br/saude-bem-estar/cientistas-descobrem-a-arma-secreta-do-cerebro-contra-o-cancer/": {
+  "publicar": true,
+  "titulo": "Estudo revela que neurônios inibitórios podem frear o crescimento de gliomas em camundongos",
+  "linha_fina": "Pesquisa publicada na revista Neuron associa a atividade de cálcio nas células tumorais à ação de circuitos cerebrais inibitórios",
+  "paragrafos": [
+   "Um estudo publicado na revista Neuron sugere que o próprio cérebro pode dispor de um mecanismo natural para conter tumores agressivos. Até agora, a maioria das pesquisas havia investigado como sinais elétricos e químicos trocados entre células cerebrais podiam estimular o avanço do câncer. A nova descoberta aponta na direção contrária: determinados circuitos neurais podem atuar para desacelerar a progressão tumoral.",
+   "A pesquisa foi conduzida por uma equipe liderada pelo professor Daisuke Kawauchi, da Universidade Municipal de Nagoya, em parceria estreita com o professor Naofumi Uesaka, o doutor Reo Maruyama e outros colegas. Segundo o estudo, neurônios inibitórios conseguem retardar o crescimento de gliomas em adultos ao reduzir a sinalização de cálcio dentro das células cancerígenas.",
+   "Os gliomas são tumores cerebrais agressivos e mantêm ligações próximas com os neurônios vizinhos. Os trabalhos anteriores concentravam-se sobretudo nos sinais excitatórios, capazes de estimular a multiplicação das células tumorais por meio de contato direto com os neurônios. Já a influência dos neurônios inibitórios, responsáveis normalmente por evitar atividade neural excessiva e manter o cérebro saudável, era pouco conhecida.",
+   "Para investigar o tema, os pesquisadores observaram modelos de glioma em camundongos adultos, além de modelos tumorais derivados de pacientes. Eles verificaram que os neurônios inibitórios formam sinapses, isto é, pontos de comunicação direta, com as células do tumor. Quando esses sinais inibitórios foram reforçados, a multiplicação das células cancerígenas diminuiu e a sobrevida dos animais aumentou nos modelos pré-clínicos.",
+   "A explicação para esse efeito protetor, de acordo com os autores, está em mudanças na sinalização do cálcio, substância envolvida na regulação do crescimento celular e de outras funções biológicas. As células do glioma mostraram picos temporários de atividade do cálcio durante fases de multiplicação intensa, mas a estimulação dos circuitos inibitórios reduziu esses sinais. Ao restabelecer a atividade do cálcio nas células tumorais, o efeito supressor dos neurônios inibitórios ficou mais fraco, o que reforça o papel central desse mecanismo.",
+   "Outras análises indicaram que a estimulação desses circuitos também diminuiu a atividade ligada a YAP1 e mTOR, duas vias moleculares associadas ao crescimento e à sobrevivência dos tumores. Em conjunto, os dados sugerem que os sinais vindos das células ao redor podem limitar o avanço do glioma ao interromper processos que dependem do cálcio para sustentar o câncer.",
+   "Ao comentar o trabalho, o professor Kawauchi afirmou que o cérebro não funciona apenas como um meio passivo para o desenvolvimento do tumor. Segundo ele, nos gliomas de adultos, os circuitos inibitórios podem atuar como uma força que suprime tumores, ao reduzir a atividade do cálcio no tumor e a sinalização oncogênica que se segue. O professor Uesaka destacou que o projeto exigiu a integração entre neurociência e biologia do câncer.",
+   "Os autores ressaltam que os resultados ainda se restringem a modelos pré-clínicos, mas abrem caminhos para futuros tratamentos de gliomas em adultos, como o reforço dos sinais neurais inibitórios ou a redução direta da atividade do cálcio nas células tumorais. Novos estudos serão necessários para verificar se o mecanismo se repete em diferentes tipos de glioma e se pode ser usado com segurança em pacientes."
+  ],
+  "tags": [
+   "gliomas",
+   "câncer cerebral",
+   "neurônios inibitórios",
+   "pesquisa científica"
+  ],
+  "pessoa": "",
+  "busca_imagem": "brain neurons research",
+  "categoria": "curiosidades",
+  "criado": "2026-12-16T16:59:15.430690+00:00",
+  "slug": "estudo-revela-que-neuronios-inibitorios-podem-frear-o-crescimento-de-g-bb377a",
+  "fonte": "Catraca Livre",
+  "link": "https://catracalivre.com.br/saude-bem-estar/cientistas-descobrem-a-arma-secreta-do-cerebro-contra-o-cancer/",
+  "data": "2026-12-16T14:04:12+00:00",
+  "titulo_original": "Cientistas descobrem a arma secreta do cérebro contra o câncer",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/65535/51303502849_e5397fb6cd_b.jpg",
+  "credito": "Foto: jurvetson / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/44124348109@N01/51303502849",
+  "em_alta": ""
+ },
+ "https://revistaquem.globo.com/noticias/noticia/2026/12/bell-rafa-e-pipo-marques-esgotam-ingressos-para-a-corrida-100percent-voce-e-e-anunciam-novidades.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-16T16:59:15.430690+00:00"
  }
 }
