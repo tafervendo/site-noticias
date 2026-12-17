@@ -22754,9 +22754,9 @@
   "data": "2026-12-16T14:04:12+00:00",
   "titulo_original": "Cientistas descobrem a arma secreta do cérebro contra o câncer",
   "post": null,
-  "imagem": "https://live.staticflickr.com/65535/51303502849_e5397fb6cd_b.jpg",
-  "credito": "Foto: jurvetson / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/44124348109@N01/51303502849",
+  "imagem": "",
+  "credito": "",
+  "credito_link": "",
   "em_alta": ""
  },
  "https://revistaquem.globo.com/noticias/noticia/2026/12/bell-rafa-e-pipo-marques-esgotam-ingressos-para-a-corrida-100percent-voce-e-e-anunciam-novidades.ghtml": {
@@ -22837,8 +22837,8 @@
   "data": "2026-12-17T00:12:53+00:00",
   "titulo_original": "Após perder 40 kg, influenciadora encara maratona no Carnaval 2027: 'Será que não é muita loucura?'",
   "post": null,
-  "imagem": "https://live.staticflickr.com/2939/14522259385_21fb9e093b_b.jpg",
-  "credito": "Foto: Peter Mooney / CC BY 2.0",
+  "imagem": "",
+  "credito": "",
   "credito_link": "",
   "em_alta": ""
  },
@@ -22849,5 +22849,17 @@
  "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/mauro-icardi-anuncia-gravidez-de-china-suarez-apontada-como-pivo-de-traicao-no-casamento.ghtml": {
   "recusado": true,
   "criado": "2026-12-16T23:24:54.557248+00:00"
+ },
+ "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/andrea-beltrao-e-fabio-assuncao-voltam-a-viver-um-casal-em-serie-enfim-sos.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-17T03:28:02.498107+00:00"
+ },
+ "https://gshow.globo.com/comportamento/beleza/noticia/calendarios-do-advento-viralizam-na-internet-e-podem-custar-ate-r-50-mil-entenda-o-que-e.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-17T03:28:02.498107+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/musica/noticia/simone-mendes-celebra-conexao-com-publico-e-revela-desejo-de-gravar-com-cantora-da-mpb-sonho.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-17T03:28:02.498107+00:00"
  }
 }
