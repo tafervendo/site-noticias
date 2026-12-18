@@ -1,30 +1,744 @@
 [
  {
+  "titulo": "Filho de Marcio Garcia é aprovado em universidade nos Estados Unidos",
+  "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/filho-de-marcio-garcia-e-aprovado-em-universidade-nos-estados-unidos.ghtml",
+  "trecho": "Filho de Marcio Garcia é aprovado em universidade nos Estados Unidos Reprodução/Instagram",
+  "credito": "",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "university graduation diploma"
+ },
+ {
+  "titulo": "Viih Tube se aventura e corta a própria franja: 'Tudo torto, arrependida'; fotos e vídeo",
+  "link": "https://revistaquem.globo.com/moda-e-beleza/noticia/2026/12/viih-tube-se-aventura-e-corta-a-propria-franja-tudo-torto-arrependida-fotos-e-video.ghtml",
+  "trecho": "Viih Tube, de 26 anos, decidiu terminar o ano com uma mudança no visual. A influenciadora resolveu se aventurar e cortar a própria franja durante o expediente, mas a experiência não saiu exatamente como planejado…",
+  "credito": "Foto: Cortes PODDELAS [OFICIAL ] / CC BY 3.0, via Wikimedia Commons",
+  "fonte": "Quem",
+  "categoria": "virais",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Viih_Tube_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "woman hair scissors cutting",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Viih_Tube_2026.png",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Viih Tube"
+ },
+ {
+  "titulo": "Influencer Thalita Souza vai parar no hospital após dieta de 55 ovos por dia",
+  "link": "https://revistaquem.globo.com/saude/noticia/2026/12/influencer-thalita-souza-vai-parar-no-hospital-apos-dieta-de-55-ovos-por-dia.ghtml",
+  "trecho": "A influenciadora Thalita Souza, em sua busca por mais definição muscular, a levou a enfrentar um susto envolvendo sua saúde. Na tentativa de ganhar massa muscular, ela decidiu apostar em uma dieta que incluía o consumo…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "hospital bed iv drip"
+ },
+ {
+  "titulo": "Giulia Costa celebra 183 dias com namorado: 'Amor da minha vida'",
+  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/giulia-costa-celebra-183-dias-com-namorado-amor-da-minha-vida.ghtml",
+  "trecho": "Giulia Costa, de 26 anos, celebrou nesta quinta-feira (17) o relacionamento com Vitor Boghossian. A atriz e cineasta compartilhou em seu Instagram um clique na cachoeira com o namorado e falou que ele é o homem da sua…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Ana Castela mostra treino pesado e exibe abdômen e braços trincados",
+  "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/ana-castela-posa-com-abdomen-trincado-e-bracos-definidos.ghtml",
+  "trecho": "Ana Castela voltou a impressionar os seguidores com a evolução de seus treinos. Nesta quinta-feira (17), a cantora compartilhou um trecho do treino de…",
+  "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "gym weight training dumbbells",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_(cropped)_2.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Ana Castela"
+ },
+ {
+  "titulo": "Rayane Figliuzzi faz procedimento no bumbum e no abdômen para o verão; confira o resultado",
+  "link": "https://revistaquem.globo.com/moda-e-beleza/estetica/noticia/2026/12/rayane-figliuzzi-faz-procedimento-no-bumbum-e-no-abdomen-para-o-verao-amo-cuidar-confira-o-resultado.ghtml",
+  "trecho": "Rayane Figliuzzi, de 29 anos, está intensificando os cuidados com o corpo para a chegada do verão. A ex-participante de A Fazenda 17, ela realizou um procedimento de bioestimulação de colágeno nos glúteos e no abdômen…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Juju Salimeni exibe supercoxas durante ensaio da Unidos da Tijuca",
+  "link": "https://gshow.globo.com/carnaval/2027/noticia/juju-salimeni-participa-de-ensaio-de-carnaval.ghtml",
+  "trecho": "É noite de ensaio da Unidos da Tijuca, no Rio de Janeiro, e Juju Salimeni marcou presença na quadra da agremiação, nesta quinta-feira (17). Para o último ensaio de rua do ano, a musa elegeu um body nas cores da escola…",
+  "credito": "Foto: Juliana_Salimeni_no_Campus_Party_Brasil_2012.jpg : Campus… / CC BY-SA 2.0, via Wikimedia Commons",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Juliana_Salimeni.jpg/1280px-Juliana_Salimeni.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "samba dancer carnival costume",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Juliana_Salimeni.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Juju Salimeni"
+ },
+ {
+  "titulo": "Juju Salimeni participa do ensaio do último ensaio de rua da Unidos da Tijuca",
+  "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/juju-salimeni-participa-do-ensaio-de-rua-da-unidos-da-tijuca.ghtml",
+  "trecho": "Juju Salimeni marcou presença no ensaio de rua da Unidos da Tijuca nesta quinta-feira (17), no Rio de Janeiro. A apresentadora, de 40 anos, está de volta ao Carnaval do Rio de Janeiro como musa da escola após oito anos…",
+  "credito": "Foto: Juliana_Salimeni_no_Campus_Party_Brasil_2012.jpg : Campus… / CC BY-SA 2.0, via Wikimedia Commons",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Juliana_Salimeni.jpg/1280px-Juliana_Salimeni.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "samba parade street carnival",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Juliana_Salimeni.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Juju Salimeni"
+ },
+ {
+  "titulo": "Por onde vai passar a nova rota do Peru à Amazônia – e qual o impacto dela na região",
+  "link": "https://revistagalileu.globo.com/ciencia/meio-ambiente/noticia/2026/12/por-onde-vai-passar-a-nova-rota-do-peru-a-amazonia-e-qual-o-impacto-dela-na-regiao.ghtml",
+  "trecho": "Uma nova ferrovia planejada para conectar o Peru ao Brasil pode atravessar algumas das regiões mais sensíveis da Amazônia. O projeto, chamado de Ferrovia Bioceânica, pretende ligar o porto de Chancay, no litoral…",
+  "credito": "",
+  "fonte": "Galileu",
+  "categoria": "curiosidades",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "amazon river boat aerial"
+ },
+ {
+  "titulo": "Vídeos do capítulo de 'Por Você' de quinta-feira, 17 de dezembro de 2026",
+  "link": "https://gshow.globo.com/novelas/por-voce/capitulo/2026/12/17/videos-do-capitulo-de-por-voce-de-quinta-feira-17-de-dezembro-de-2026.ghtml",
+  "trecho": "Assista gratuitamente aos vídeos de 'Por Você' de quinta, 17/12",
+  "credito": "",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": "television remote control couch"
+ },
+ {
+  "titulo": "Petra Mattar anuncia fim do namoro e expõe mensagens do ex com xingamentos",
+  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/petra-mattar-anuncia-fim-do-namoro-e-expoe-mensagens-do-ex-com-xingamentos.ghtml",
+  "trecho": "A influenciadora Petra Mattar, filha de Mauricio Mattar, usou seus Stories do Instagram, na noite desta quinta-feira (17), para anunciar o fim do namoro com o também influenciador Matheus Lamaga, também conhecido como…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Por Você: Vanessa demite Vitor após ele defender Lia",
+  "link": "https://gshow.globo.com/novelas/por-voce/vem-por-ai/noticia/por-voce-vanessa-demite-vitor-apos-ele-defender-lia.ghtml",
+  "trecho": "Por Você: confira cenas do próximo capítulo, dia 18/12 Vanessa (Alinne Moraes) nunca gostou de Vitor (Lucas Leto), especialmente quando ele namorava sua filha, Leandra (Giovanna Grigio). E, depois que ele a enfrentou…",
+  "credito": "",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T00:57:06.234454+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Filho de Gugu Liberato, João Augusto mostra relógio raro da coleção do pai; saiba o valor",
+  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/joao-augusto-filho-de-gugu-liberato-mostra-relogio-raro-da-colecao-do-pai-saiba-o-valor.ghtml",
+  "trecho": "João Augusto Liberato, de 24 anos, abriu uma caixa de memórias nesta quinta-feira (17) e mostrou aos seguidores um relógio raro da coleção do pai, o apresentador Gugu Liberato, que morreu em 2019, aos 60 anos. Nos…",
+  "credito": "Foto: alexkerhead / CC BY 2.0",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "https://live.staticflickr.com/2626/3967614573_d277b9395e_b.jpg",
+  "data": "2026-12-18T01:54:29+00:00",
+  "busca_imagem": "vintage luxury wristwatch collection",
+  "credito_link": "https://www.flickr.com/photos/26354629@N02/3967614573",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "'Namastreta': campanha do BBB27 convida Tadeu Schmidt a relaxar enquanto pode",
+  "link": "https://gshow.globo.com/realities/bbb/bbb-27/noticia/namastreta-campanha-do-bbb27-convida-tadeu-schmidt-a-relaxar-enquanto-pode.ghtml",
+  "trecho": "Tadeu Schmidt dá spoilers sobre o BBB 27 O BBB 27 estreia no dia 11 de janeiro e, antes de mergulhar em mais uma temporada, Tadeu Schmidt resolveu tirar uns dias para relaxar em um retiro isolado do mundo. É o que…",
+  "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/55/Tadeu_Schmidt_-_Lady_Night_2022.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-18T01:34:17+00:00",
+  "busca_imagem": "man relaxing meditation sofa",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Tadeu_Schmidt_-_Lady_Night_2022.png",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Tadeu Schmidt"
+ },
+ {
+  "titulo": "Mileide Mihaile exibe look de último ensaio de rua da Unidos da Tijuca: 'Essa produção foi pensada'",
+  "link": "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/mileide-mihaile-exibe-look-de-ultimo-ensaio-de-rua-da-unidos-da-tijuca-essa-producao-foi-pensada.ghtml",
+  "trecho": "Mileide Mihaile, de 37 anos, participa nesta quinta-feira (17) do último ensaio de rua da Unidos da Tijuca, na Via D1, no Rio. A rainha de bateria da escola no Carnaval 2027 apostou em uma produção inspirada no…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T01:30:01+00:00",
+  "busca_imagem": "samba carnival costume feathers"
+ },
+ {
+  "titulo": "Roberto Carlos adia show por motivo de saúde",
+  "link": "https://revistaquem.globo.com/entretenimento/musica/noticia/2026/12/roberto-carlos-adia-show-por-motivo-de-saude.ghtml",
+  "trecho": "Roberto Carlos, de 85 anos, adiou o show que faria nesta sexta-feira, 18 de dezembro, em São Paulo por motivo de saúde. Segundo a equipe do cantor, ele está resfriado. A apresentação, que aconteceria no Ginásio do…",
+  "credito": "Foto: Teca Lamboglia from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/1280px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-18T01:28:34+00:00",
+  "busca_imagem": "concert stage microphone empty",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Roberto_Carlos_Credicard_Hall_(42626066250).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Roberto Carlos"
+ },
+ {
+  "titulo": "Mark Zuckerberg dá boas-vindas ao quarto filho com Priscilla Chan",
+  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/mark-zuckerberg-da-boas-vindas-ao-quarto-filho-com-priscilla-chan.ghtml",
+  "trecho": "Mark Zuckerberg, de 42 anos, e a esposa, Priscilla Chan, de 41, aumentaram a família. O fundador da Meta anunciou nesta quinta-feira (17) o nascimento do quarto filho do casal, um menino chamado Leo. Nas redes sociais…",
+  "credito": "Foto: Jeff Sainlar; Social Producer and Editor, Meta / CC BY-SA 4.0, via Wikimedia Commons",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mark_Zuckerberg_%282025%29.jpg/1280px-Mark_Zuckerberg_%282025%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-18T01:11:32+00:00",
+  "busca_imagem": "newborn baby hospital hands",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Mark Zuckerberg"
+ },
+ {
+  "titulo": "Vídeos do capítulo de 'Lá na Minha Terra' de quinta-feira, 17 de dezembro de 2026",
+  "link": "https://gshow.globo.com/novelas/la-na-minha-terra/capitulo/2026/12/17/videos-do-capitulo-de-la-na-minha-terra-de-quinta-feira-17-de-dezembro-de-2026.ghtml",
+  "trecho": "Assista gratuitamente aos vídeos de 'Lá na Minha Terra' de quinta, 17/12",
+  "credito": "",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T01:10:00+00:00",
+  "busca_imagem": "television remote control couch"
+ },
+ {
+  "titulo": "Filha de Gloria Pires, Anttónia impressiona com habilidade no pole dance; vídeo",
+  "link": "https://gshow.globo.com/cultura-pop/noticia/anttonia-impressiona-ao-praticar-pole-dance-e-celebra-conquista-antecipada-para-2027.ghtml",
+  "trecho": "Filha de Gloria Pires, Anttonia impressiona com habilidade no pole dance Anttónia mostrou sua habilidade no pole dance nesta quinta-feira (17). Nas redes sociais, a cantora compartilhou um vídeo em que aparece…",
+  "credito": "Foto: NFGphoto / CC BY 2.0",
+  "fonte": "Gshow",
+  "categoria": "virais",
+  "imagem": "https://live.staticflickr.com/3941/15523318627_434e4fb92c_b.jpg",
+  "data": "2026-12-18T01:08:20+00:00",
+  "busca_imagem": "pole dance studio pole",
+  "credito_link": "https://www.flickr.com/photos/52765154@N00/15523318627",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Em Lá na Minha Terra, Ismália chega a Lavra Seca e dispara: 'Você me paga, Cesário'",
+  "link": "https://gshow.globo.com/novelas/la-na-minha-terra/vem-por-ai/noticia/em-la-na-minha-terra-ismalia-chega-a-lavra-seca-e-dispara-voce-me-paga-cesario.ghtml",
+  "trecho": "Ismália afirma a Josélia que jamais perdoará Cesário Muitas novidades estarão a caminho para Ismália (Camila Morgado), em Lá na Minha Terra. Após descobrir a dupla identidade de Cesário/Severino (Daniel de Oliveira) nos…",
+  "credito": "",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T01:03:17+00:00",
+  "busca_imagem": "dry rural village dirt road"
+ },
+ {
+  "titulo": "Musa do Salgueiro, Tati Barbieri faz laser íntimo antes do Carnaval 2027: 'Luta contra o tempo'",
+  "link": "https://revistaquem.globo.com/moda-e-beleza/estetica/noticia/2026/12/musa-do-salgueiro-tati-barbieri-faz-laser-intimo-antes-do-carnaval-2027-luta-contra-o-tempo.ghtml",
+  "trecho": "Tati Barbieri, de 39 anos, já começou os preparativos para o Carnaval 2027. Conhecida como a \"musa de milhões\" do Salgueiro, a influenciadora e empresária incluiu uma sessão de laser íntimo de CO₂ entre os cuidados para…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T01:03:13+00:00",
+  "busca_imagem": "laser skin treatment clinic"
+ },
+ {
+  "titulo": "Veja as previsões do Personare para cada signo em 2027",
+  "link": "https://gshow.globo.com/horoscopo-etc/playlist/veja-as-previsoes-para-cada-signo-em-2027.ghtml",
+  "trecho": "Os especialistas Naiara Tomayno, Yub Miranda e Carol Senna avaliam os signos em 2027",
+  "credito": "Foto: Numerology Sign / CC BY 2.0",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "https://live.staticflickr.com/4864/40043078063_330ec029aa_b.jpg",
+  "data": "2026-12-18T00:58:57+00:00",
+  "busca_imagem": "horoscope zodiac signs astrology",
+  "credito_link": "https://www.flickr.com/photos/153859308@N02/40043078063",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Repórter da Record é pego de surpresa ao vivo com pergunta de criança: ‘Tomara que não’",
+  "link": "https://contigo.com.br/noticias/tv/reporter-da-record-e-pego-de-surpresa-ao-vivo-com-pergunta-de-crianca-tomara-que-nao.phtml",
+  "trecho": "PROFECIA? Menina choca repórter da Record com pergunta ao vivo em telejornal O post Repórter da Record é pego de surpresa ao vivo com pergunta de criança: ‘Tomara que não’ apareceu primeiro em Contigo! .",
+  "credito": "",
+  "fonte": "Contigo",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T00:49:22+00:00",
+  "busca_imagem": "reporter live tv microphone"
+ },
+ {
+  "titulo": "Mari Saad exibe barrigão da reta final da gravidez: 'Pronta'; veja fotos",
+  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/mari-saad-exibe-barrigao-de-reta-final-de-gravidez.ghtml",
+  "trecho": "Mari Saad, de 31 anos, exibiu o barrigão da reta final de gravidez em um ensaio postado em seu Instagram nesta quinta-feira (17). A influenciadora espera o primeiro filho, um menino que se chamará Oscar, com o ator…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:45:48+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Fim da escala 6×1: como ficam o horário e o funcionamento dos supermercados com a jornada 5×2",
+  "link": "https://catracalivre.com.br/noticias/fim-escala-6x1-ficam-horario-funcionamento-supermercados-jornada/",
+  "trecho": "Fim da escala 6x1: a Emenda 141 exige dois dias de descanso semanal, reduz a jornada em etapas e muda a regra dos domingos nas lojas. O post Fim da escala 6×1: como ficam o horário e o funcionamento dos supermercados…",
+  "credito": "Foto: Yuya Tamai / CC BY 2.0",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "https://live.staticflickr.com/7180/6846334354_0a794c036c_b.jpg",
+  "data": "2026-12-18T00:44:00+00:00",
+  "busca_imagem": "supermarket shopping cart aisle",
+  "credito_link": "https://www.flickr.com/photos/76758469@N00/6846334354",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "O olho cósmico de 72 km visto do espaço: como a colisão de um meteorito há 214 milhões de anos criou um misterioso anel de água",
+  "link": "https://www.cnnbrasil.com.br/curiosidades/o-olho-cosmico-de-72-km-visto-do-espaco-como-a-colisao-de-um-meteorito-ha-214-milhoes-de-anos-criou-um-misterioso-anel-de-agua/",
+  "trecho": "",
+  "fonte": "CNN Brasil",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:40:00+00:00",
+  "imagem": "https://live.staticflickr.com/7915/46890103322_bd732f877f_b.jpg",
+  "em_alta": "meteorito · 100+ buscas",
+  "busca_imagem": "meteorite impact crater aerial",
+  "credito": "Foto: dsearls / CC BY 2.0",
+  "credito_link": "https://www.flickr.com/photos/52614599@N00/46890103322",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Azul recebe segundo Airbus A330neo previsto em contrato de 11 aeronaves",
+  "link": "https://www.panrotas.com.br/aviacao/empresas/2026/12/azul-recebe-segundo-airbus-a330neo-previsto-em-contrato-de-11-aeronaves_234501.html",
+  "trecho": "",
+  "fonte": "Panrotas",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:40:00+00:00",
+  "imagem": "",
+  "em_alta": "airbus a330neo · 100+ buscas",
+  "busca_imagem": "airbus airplane runway takeoff"
+ },
+ {
+  "titulo": "Ademir leva rasteira e descobre que perdeu sua maior arma em Quem Ama Cuida",
+  "link": "https://noticiasdatv.uol.com.br/noticia/novelas/ademir-leva-rasteira-e-descobre-que-perdeu-sua-maior-arma-em-quem-ama-cuida-160992",
+  "trecho": "",
+  "fonte": "Notícias da TV",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:40:00+00:00",
+  "imagem": "",
+  "em_alta": "dan stulbach · 100+ buscas",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Com participação de Leonardo, cantor Pablo agita Salvador com gravação de DVD",
+  "link": "https://revistaquem.globo.com/entretenimento/musica/noticia/2026/12/com-participacao-de-leonardo-cantor-pablo-agita-salvador-com-gravacao-de-dvd-video.ghtml",
+  "trecho": "O cantor Pablo reuniu música, sofrência e um cenário inspirado nos Estados Unidos na gravação de seu novo DVD, Pablo e as Estrelas. O projeto foi registrado na noite desta quarta-feira (16), na Quinta Portuguesa, em…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:38:42+00:00",
+  "busca_imagem": "concert stage crowd night"
+ },
+ {
+  "titulo": "De biquíni, Ivete Sangalo curte pôr do Sol em Salvador e web elogia: 'Não cansa de ser linda?'; fotos",
+  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/ivete-snaglo-posa-na-bahia-e-web-reage.ghtml",
+  "trecho": "Ivete Sangalo, de 54 anos, abriu um álbum de fotos no final da tarde desta quinta-feira (17), enquanto admirava o pôr do Sol em Salvador, na Bahia. Na ocasião, a cantora estava em um deque, de saída de praia com estampa…",
+  "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Quem",
+  "categoria": "virais",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg/1280px-Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-18T00:38:15+00:00",
+  "busca_imagem": "sunset beach salvador brazil",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Ivete_Sangalo_SAM_0058_(54481946217)_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Ivete Sangalo"
+ },
+ {
+  "titulo": "\"Você vai ficar em pânico\": Pabllo Vittar revisita trajetória, fala sobre experimentação e \"Lost In Lust\"",
+  "link": "https://www.terra.com.br/diversao/musica/meu-sonora/pop-internacional/voce-vai-ficar-em-panico-pabllo-vittar-revisita-trajetoria-fala-sobre-experimentacao-e-lost-in-lust,2ed58a937ae30180bb64d258be7fe218vwxhfwvg.html",
+  "trecho": "Pabllo Vittar está no melhor momento da carreira. A drag queen que, anteriormente, se ...",
+  "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Pabllo_Vittar_-_TVZ_2024_%281%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-18T00:33:30+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Pabllo_Vittar_-_TVZ_2024_(1).png",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Pabllo Vittar"
+ },
+ {
+  "titulo": "Zagueiro emprestado ao Inter está de saída para o Tijuana-MEX",
+  "link": "https://gauchazh.clicrbs.com.br/esportes/inter/noticia/2026/12/zagueiro-emprestado-ao-inter-esta-de-saida-para-o-tijuana-mex-cmxs1qjaw00yk01hemii72njv.html",
+  "trecho": "",
+  "fonte": "GZH",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:30:00+00:00",
+  "imagem": "",
+  "em_alta": "félix torres · 100+ buscas",
+  "busca_imagem": "soccer defender football pitch"
+ },
+ {
+  "titulo": "Jennette McCurdy, atriz de 'iCarly' e autora de 'Feliz que minha mãe morreu', se casa com diretor de Hollywood",
+  "link": "https://revistaquem.globo.com/eventos/casamentos/noticia/2026/12/jennette-mccurdy-atriz-de-icarly-e-autora-de-feliz-que-minha-mae-morreu-se-casa-com-diretor-de-cinema.ghtml",
+  "trecho": "Jennette McCurdy, de 34 anos, está casada. A atriz, conhecida por interpretar Sam Puckett na série iCarly, oficializou a união com o diretor e roteirista Ari Katcher, de 44. Segundo informações do TMZ e da revista…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:29:17+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Nova mansão de Neymar em Igaratá terá piscina com visor transparente e integração total com a natureza",
+  "link": "https://caras.com.br/casa-dos-famosos/neymar-mansao-igarata-piscina-vidro-natureza.phtml",
+  "trecho": "Residência assinada pela arquiteta Célia Beatriz Vieira valoriza o declive do terreno e oferece espaços voltados à convivência familiar O post Nova mansão de Neymar em Igaratá terá piscina com visor transparente e…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:27:05+00:00",
+  "busca_imagem": "luxury mansion swimming pool glass"
+ },
+ {
+  "titulo": "Desodorante: como evitar manchas nas axilas e nas roupas e quando trocar de produto",
+  "link": "https://catracalivre.com.br/noticias/desodorante-evitar-manchas-axilas-roupas-quando-trocar-produto/",
+  "trecho": "Desodorante ainda deixa mancha amarela na camiseta? Veja a diferença para o antitranspirante, a lavagem certa e quando trocar de produto. O post Desodorante: como evitar manchas nas axilas e nas roupas e quando trocar…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-18T00:24:00+00:00",
+  "busca_imagem": "deodorant stick bathroom product"
+ },
+ {
+  "titulo": "Fim de ano em Paris: RP dá dicas do que fazer e como curtir a cidade como um VIP",
+  "link": "https://revistaquem.globo.com/viagem/noticia/2026/12/fim-de-ano-em-paris-rp-da-dicas-do-que-fazer-e-como-curtir-a-cidade-como-um-vip.ghtml",
+  "trecho": "Apesar de ser uma das cidades mais visitas do mundo o ano inteiro, Paris ganha uma magia diferente no fim do ano. O clima de inverno combinado às decorações natalinas dá um ar especial, mas aproveitar a capital francesa…",
+  "credito": "Foto: Cristian Bortes from Cluj-Napoca, Romania / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vedettes_de_Paris_from_the_Eiffel_Tower%2C_April_2011.jpg/1280px-Vedettes_de_Paris_from_the_Eiffel_Tower%2C_April_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-18T00:23:54+00:00",
+  "busca_imagem": "paris eiffel tower street",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Vedettes_de_Paris_from_the_Eiffel_Tower,_April_2011.jpg",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Carlos Alberto de Nóbrega revela decisão após fim de A Praça É Nossa no SBT: 'Nunca mais'",
+  "link": "https://www.terra.com.br/diversao/gente/carlos-alberto-de-nobrega-revela-decisao-apos-fim-de-a-praca-e-nossa-no-sbt-nunca-mais,d450ab6cf001d3c2806349ae1abdac78uro4pzjx.html",
+  "trecho": "O encerramento de uma das fases mais importantes da carreira de Carlos Alberto de Nóbrega também ...",
+  "credito": "Foto: Palácio do Planalto / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Terra",
+  "categoria": "televisao",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Carlos_Alberto_in_2019.jpg/1280px-Carlos_Alberto_in_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-18T00:22:41+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_in_2019.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Carlos Alberto de Nóbrega"
+ },
+ {
+  "titulo": "Tatá Werneck revela cirurgia importante que fará após o fim de 'Quem Ama Cuida': 'Operar'",
+  "link": "https://www.terra.com.br/diversao/gente/tata-werneck-revela-cirurgia-importante-que-fara-apos-o-fim-de-quem-ama-cuida-operar,dbaf65061bd6b8940d4412516080f2feajf1y2ws.html",
+  "trecho": "No ar como a Brigitte de Quem Ama Cuida, novela das 21h da TV Globo escrita por Walcyr Carrasco ...",
+  "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Tat%C3%A1_Werneck_at_Lady_Night_in_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-18T00:21:46+00:00",
+  "busca_imagem": "surgery operating room hospital",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Tat%C3%A1_Werneck_at_Lady_Night_in_2023.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Tatá Werneck"
+ },
+ {
+  "titulo": "Suzano Vôlei visita Sesi para confirmar vaga na Copa Brasil 2027",
+  "link": "https://www.diariodesuzano.com.br/esportes/2026/12/16/suzano-volei-visita-sesi-para-confirmar-vaga-na-copa-brasil-2027.html",
+  "trecho": "",
+  "fonte": "Diário de Suzano",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:20:00+00:00",
+  "imagem": "",
+  "em_alta": "superliga masculina · 200+ buscas",
+  "busca_imagem": "volleyball players net indoor court"
+ },
+ {
+  "titulo": "Aos 38 anos, Maraisa surpreende com chá de lingerie antes do casamento com Fernando Mocó; veja fotos",
+  "link": "https://caras.com.br/atualidades/aos-38-anos-maraisa-surpreende-com-cha-de-lingerie-antes-do-casamento-com-fernando-moco-veja-fotos.phtml",
+  "trecho": "A cantora Maraisa celebrou uma nova fase antes do casamento com Fernando Mocó em festa surpresa organizada pela irmã, Maiara O post Aos 38 anos, Maraisa surpreende com chá de lingerie antes do casamento com Fernando…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:15:42+00:00",
+  "busca_imagem": "lingerie bridal shower gifts"
+ },
+ {
+  "titulo": "Resultado da Quina 7188: veja as dezenas e os prêmios",
+  "link": "https://istoedinheiro.com.br/resultado-quina-7188-2",
+  "trecho": "",
+  "fonte": "ISTOÉ DINHEIRO",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:10:00+00:00",
+  "imagem": "https://live.staticflickr.com/119/287956700_ec80f289c9_b.jpg",
+  "em_alta": "quina 7189 · 1000+ buscas",
+  "busca_imagem": "lottery ticket numbers",
+  "credito": "Foto: wetwebwork / CC BY-SA 2.0",
+  "credito_link": "https://www.flickr.com/photos/82832950@N00/287956700",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "VÍDEO: Policial saca arma após ‘pegadinha’ em trem de SP: ‘Pegadinha do quê, sô? Você tá louco?’",
+  "link": "https://www.estadao.com.br/sao-paulo/video-policial-saca-arma-pegadinha-trem-sp-pegadinha-do-que-so-voce-ta-louco-npr/",
+  "trecho": "",
+  "fonte": "Estadão",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:10:00+00:00",
+  "imagem": "",
+  "em_alta": "pegadinha · 500+ buscas",
+  "busca_imagem": "police officer train platform"
+ },
+ {
+  "titulo": "Empresário cobra quase R$ 2 milhões do Palmeiras por imbróglio envolvendo Piquerez",
+  "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17651470/empresario-justica-cobra-quase-r-2-milhoes-palmeiras-imbroglio-piquerez",
+  "trecho": "",
+  "fonte": "ESPN Brasil",
+  "categoria": "em-alta",
+  "data": "2026-12-18T00:10:00+00:00",
+  "imagem": "",
+  "em_alta": "joaquín piquerez · 200+ buscas",
+  "busca_imagem": "soccer contract negotiation office"
+ },
+ {
+  "titulo": "Aos 47 anos, ator restaurou fazenda da família após morte do pai que virou refúgio cercado pela natureza para animais resgatados",
+  "link": "https://caras.com.br/atualidades/aos-47-anos-ator-restaurou-fazenda-da-familia-apos-morte-do-pai-que-virou-refugio-cercado-pela-natureza-para-animais-resgatados.phtml",
+  "trecho": "Apresentador homenageia o patriarca ao recuperar sítio histórico da família: espaço que marcou a infância agora vira lar especial para bichos O post Aos 47 anos, ator restaurou fazenda da família após morte do pai que…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:09:24+00:00",
+  "busca_imagem": "farm ranch rescued animals"
+ },
+ {
+  "titulo": "Globo celebra o Natal com programação especial na TV e no streaming",
+  "link": "https://gshow.globo.com/tv/noticia/globo-celebra-o-natal-com-programacao-especial-na-tv-e-no-streaming.ghtml",
+  "trecho": "Especial Roberto Carlos Globo/ Beatriz Damy O clima natalino toma conta dos canais e plataformas Globo neste mês! Durante esta época de encontros e festividades, o público acompanhará uma seleção de filmes…",
+  "credito": "",
+  "fonte": "Gshow",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T00:07:32+00:00",
+  "busca_imagem": "christmas tv television living room"
+ },
+ {
+  "titulo": "Luiza Valdetaro celebra formatura da filha, que teve câncer na infância: 'Admiro demais a sua força'",
+  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/luiza-valdetaro-celebra-formatura-da-filha-que-teve-cancer-na-infancia-admiro-demais-a-sua-forca.ghtml",
+  "trecho": "Luiza Valdetaro, de 41 anos, está celebrando uma conquista especial na vida da filha mais velha, Maria Luiza, de 18 anos, do antigo casamento com Alberto Blanco. A atriz compartilhou registros da festa de formatura da…",
+  "credito": "",
+  "fonte": "Quem",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-18T00:03:16+00:00",
+  "busca_imagem": "graduation cap diploma ceremony"
+ },
+ {
+  "titulo": "Guia prático PIX: 2 casos em que o pagamento pode sofrer tributação",
+  "link": "https://tvfoco.uai.com.br/guia-pratico-pix-2-casos-em-que-o-pagamento-pode-sofrer-tributacao/",
+  "trecho": "O PIX é um dos meios mais utilizados para pagamentos no Brasil. É prático, rápido e na maioria das vezes livre de taxas, o que faz os cidadãos optarem cada vez mais por ele. Sendo assim, quando algum burburinho sobre…",
+  "credito": "",
+  "fonte": "OTV Foco",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-18T00:00:00+00:00",
+  "busca_imagem": "pix payment phone"
+ },
+ {
+  "titulo": "A Fazenda 18: Mayk Leão apresenta laudo psiquiátrico e Record toma decisão sobre presença dele na final Mayk Leão",
+  "link": "https://hugogloss.uol.com.br/tv/realities/a-fazenda/mayk-leao-final/",
+  "trecho": "Equipe de Mayk se pronunciou e falou como o ex-participante se sente após deixar o confinamento O post A Fazenda 18: Mayk Leão apresenta laudo psiquiátrico e Record toma decisão sobre presença dele na final apareceu…",
+  "credito": "",
+  "fonte": "Hugo Gloss",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-17T23:51:11+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Jornalista revela ligação de Walcyr Carrasco após texto elogiando trabalho de Claudia Souto em 'Quem Ama Cuida': 'Bravo'",
+  "link": "https://www.terra.com.br/diversao/tv/novelas/jornalista-revela-ligacao-de-walcyr-carrasco-apos-texto-elogiando-trabalho-de-claudia-souto-em-quem-ama-cuida-bravo,a9e569b582dd3b9a1d4242f732324b25hp96h1uc.html",
+  "trecho": "Nesta quinta-feira (17), durante o Jornal dos Famoso s, atração da LeoDias TV, Carla Bittencourt ...",
+  "credito": "Foto: Sebástian Freire / CC BY-SA 2.0, via Wikimedia Commons",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pr%C3%AAmio_Rio_Sem_Preconceito_2013_-_03.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-17T23:50:11+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Pr%C3%AAmio_Rio_Sem_Preconceito_2013_-_03.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Walcyr Carrasco"
+ },
+ {
+  "titulo": "Justin Trudeau conta pela 1ª vez como começou o romance com Katy Perry e entrega troca de mensagens: “Tudo se encaixou” Foto: Reprodução/Instagram",
+  "link": "https://hugogloss.uol.com.br/buzz/vinoinstagram/justin-trudeau-katy-perry/",
+  "trecho": "Justin contou que os dois trocaram mensagens por cerca de dez dias antes do primeiro encontro O post Justin Trudeau conta pela 1ª vez como começou o romance com Katy Perry e entrega troca de mensagens: “Tudo se…",
+  "credito": "Foto: Colleen Sturtevant / CC BY-SA 4.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "virais",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Katy_Perry_2026_Tribeca_Film_Festival_%28cropped_1%29.jpg/1280px-Katy_Perry_2026_Tribeca_Film_Festival_%28cropped_1%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T23:45:44+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Katy_Perry_2026_Tribeca_Film_Festival_(cropped_1).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Katy Perry"
+ },
+ {
+  "titulo": "Carlos Alberto de Nóbrega atribui demissões no SBT à falta de dinheiro",
+  "link": "https://www.terra.com.br/diversao/tv/carlos-alberto-de-nobrega-atribui-demissoes-no-sbt-a-falta-de-dinheiro,2c99b1ce592a88d28369bbfb325992ee47oy9v97.html",
+  "trecho": "O humorista Carlos Alberto de Nóbrega, do sucesso A Praça é Nossa, comentou as recentes ...",
+  "credito": "Foto: Palácio do Planalto / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Terra",
+  "categoria": "televisao",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Carlos_Alberto_in_2019.jpg/1280px-Carlos_Alberto_in_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T23:45:16+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_in_2019.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Carlos Alberto de Nóbrega"
+ },
+ {
+  "titulo": "Arroz soltinho: o que cozinheiros fazem na hora de lavar, refogar e medir a água",
+  "link": "https://catracalivre.com.br/noticias/arroz-soltinho-cozinheiros-fazem-hora-lavar-refogar-medir/",
+  "trecho": "Arroz soltinho: veja a ordem de lavar, refogar e medir a água no arroz branco, com a proporção e o passo a passo para a panela comum. O post Arroz soltinho: o que cozinheiros fazem na hora de lavar, refogar e medir a…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T23:44:00+00:00",
+  "busca_imagem": "cooking rice pot kitchen"
+ },
+ {
+  "titulo": "O que aconteceu com Roberto Carlos? Aos 85 anos, cantor fica doente pouco antes de show, muda agenda e assessoria divulga comunicado",
+  "link": "https://www.terra.com.br/diversao/tv/o-que-aconteceu-com-roberto-carlos-aos-85-anos-cantor-fica-doente-pouco-antes-de-show-muda-agenda-e-assessoria-divulga-comunicado,381c89ad8098fd4a8805a6315954e5fcbwig6rnb.html",
+  "trecho": "Roberto Carlos precisou alterar sua agenda de apresentações em dezembro após enfrentar um ...",
+  "credito": "Foto: Teca Lamboglia from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/1280px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T23:43:27+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Roberto_Carlos_Credicard_Hall_(42626066250).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Roberto Carlos"
+ },
+ {
   "titulo": "Austin Butler é visto aos beijos com Camila Morrone, ex-namorada de Leonardo Dicaprio, em novo filme",
   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/austin-butler-e-visto-aos-beijos-com-camila-morrone-ex-namorada-de-leonardo-dicaprio-em-novo-filme.ghtml",
-  "trecho": "Austin Butler, de 35 anos, foi visto em clima de romance com a modelo argentina Camila Morrone, de 29 anos, em iate durante as gravações de Miami Vice'85, o novo suspense policial baseado na série de televisão sucessos…",
+  "trecho": "Austin Butler, de 35 anos, foi visto em clima de romance com a modelo e atriz argentina Camila Morrone, de 29, em um iate durante as gravações de Miami Vice'85, filme policial baseado na série de televisão sucessos dos…",
   "credito": "Foto: Gabriel Hutchinson / CC BY-SA 4.0, via Wikimedia Commons",
   "fonte": "Quem",
   "categoria": "celebridades",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg/1280px-Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "couple kissing movie set",
+  "data": "2026-12-17T23:43:07+00:00",
+  "busca_imagem": "",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Austin_Butler_at_the_2025_Cannes_Film_Festival_02.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Austin Butler"
  },
  {
+  "titulo": "Combinar brócolis cozido com mostarda tem uma vantagem nutricional pouco conhecida",
+  "link": "https://catracalivre.com.br/saude-bem-estar/combinar-brocolis-cozido-com-mostarda-tem-uma-vantagem-nutricional-pouco-conhecida/",
+  "trecho": "Estudo identifica como a adição de mostarda em pó ao brócolis cozido favorece o aproveitamento do sulforafano pelo organismo. O post Combinar brócolis cozido com mostarda tem uma vantagem nutricional pouco conhecida…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T23:42:31+00:00",
+  "busca_imagem": "steamed broccoli mustard bowl"
+ },
+ {
+  "titulo": "Por Você: Peixe prepara surpresa emocionante para Bela durante formatura",
+  "link": "https://www.terra.com.br/diversao/por-voce-peixe-prepara-surpresa-emocionante-para-bela-durante-formatura,28893ecd25307250e05351f5d837c84b82lsjr6f.html",
+  "trecho": "A conclusão do ensino médio em Por Você será marcada por uma atitude de Peixe (Cauê Campos) que ...",
+  "credito": "",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "",
+  "data": "2026-12-17T23:36:41+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Rita Guedes diz que foi apontada como responsável pelo afastamento de seu 1º professor do “Dança”: “Extremamente constrangedor” Rita Guedes diz que foi apontada como responsável pelo afastamento de seu 1º professor do “Dança”: “Extremamente constrangedor”",
+  "link": "https://hugogloss.uol.com.br/tv/rita-guedes-professor/",
+  "trecho": "Rita Guedes também falou sobre a queda que sofreu durante os ensaios O post Rita Guedes diz que foi apontada como responsável pelo afastamento de seu 1º professor do “Dança”: “Extremamente constrangedor” apareceu…",
+  "credito": "Foto: 26° Prêmio da Música Brasileira / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818716813301%29.jpg/1280px-26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_%2818716813301%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T23:31:28+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:26_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira_(18716813301).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Rita Guedes"
+ },
+ {
   "titulo": "Sobrinha de Xuxa, Nikki Meneghel aparece em destino com neve após festa de despedida",
   "link": "https://revistaquem.globo.com/viagem/noticia/2026/12/sobrinha-de-xuxa-nikki-meneghel-aparece-em-destino-com-neve-apos-festa-de-despedida.ghtml",
   "trecho": "Mudança definitiva? Nikki Meneghel, de 21 anos, está aproveitando uma paisagem em meio à neve. Nos últimos dias, a modelo compartilhou registros de sua temporada em Aspen, no Colorado, nos Estados Unidos. Conhecida…",
-  "credito": "Foto: jpctalbot / CC BY 2.0",
+  "credito": "",
   "fonte": "Quem",
   "categoria": "celebridades",
-  "imagem": "https://live.staticflickr.com/2026/2322517542_8583190ef7_b.jpg",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "snowy mountain resort winter",
-  "credito_link": "https://www.flickr.com/photos/20683202@N00/2322517542",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T23:31:13+00:00",
+  "busca_imagem": "snowy mountain winter destination"
+ },
+ {
+  "titulo": "Aos 35 anos, Fiuk enfrenta custo de vida alto e amplia fontes de renda além da música",
+  "link": "https://caras.com.br/atualidades/fiuk-custo-vida-aluguel-renda.phtml",
+  "trecho": "Cantor mora em casa alugada em condomínio de luxo e relata falta de apoio financeiro familiar O post Aos 35 anos, Fiuk enfrenta custo de vida alto e amplia fontes de renda além da música apareceu primeiro em CARAS…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T23:28:20+00:00",
+  "busca_imagem": "monthly budget calculator money"
+ },
+ {
+  "titulo": "Carlos Alberto de Nóbrega chora ao comentar o fim de 'A Praça É Nossa' e manda recado: 'Em nome do Silvio'",
+  "link": "https://www.terra.com.br/diversao/gente/carlos-alberto-de-nobrega-chora-ao-comentar-o-fim-de-a-praca-e-nossa-e-manda-recado-em-nome-do-silvio,189f2a6e6c4ff813ffe6e0fa75f659d5fxlraq32.html",
+  "trecho": "Nesta quinta-feira (17), o Portal Leo Dias entrevistou Carlos Alberto de Nóbrega. O humorista ...",
+  "credito": "Foto: Palácio do Planalto / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Carlos_Alberto_in_2019.jpg/1280px-Carlos_Alberto_in_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T23:25:22+00:00",
+  "busca_imagem": "",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_in_2019.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Carlos Alberto de Nóbrega"
+ },
+ {
+  "titulo": "Geração Z é vista como a de pior comportamento no avião, aponta estudo",
+  "link": "https://catracalivre.com.br/viagem-livre/geracao-z-e-vista-como-a-de-pior-comportamento-no-aviao-aponta-estudo/",
+  "trecho": "Pesquisa da Booking.com revela que 54% dos brasileiros veem a Geração Z como a de piores modos no avião e mostra como cada geração reage a bordo. O post Geração Z é vista como a de pior comportamento no avião, aponta…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T23:22:22+00:00",
+  "busca_imagem": "airplane passengers cabin seats"
  },
  {
   "titulo": "Christiane Torloni resgata vídeo com Antonio Fagundes na juventude e relembra promessa feita há 45 anos",
@@ -34,8 +748,7 @@
   "fonte": "Gshow",
   "categoria": "virais",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2022-03-09_Audi%C3%AAncia_Ato_Pela_Terra_-_51929002159_%28Christiane_Torloni%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "vintage film reel memories",
+  "data": "2026-12-17T23:21:30+00:00",
   "credito_link": "https://commons.wikimedia.org/wiki/File:2022-03-09_Audi%C3%AAncia_Ato_Pela_Terra_-_51929002159_(Christiane_Torloni).jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Christiane Torloni"
@@ -44,14 +757,12 @@
   "titulo": "Divino Futebol Clube: onde o bairro entra em campo em Avenida Brasil 2",
   "link": "https://gshow.globo.com/novelas/avenida-brasil-2/noticia/divino-futebol-clube-onde-o-bairro-entra-em-campo-em-avenida-brasil-2.ghtml",
   "trecho": "Confira o teaser de Avenida Brasil 2 Com uma trajetória de conquistas e uma forte ligação com o bairro que lhe dá o nome, o Divino Futebol Clube mantém vivo o sonho de voltar à elite do futebol em Avenida Brasil 2. Dono…",
-  "credito": "Foto: PattayaPatrol / CC BY-SA 4.0",
+  "credito": "",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DZ6_2360_A_peaceful_evening_at_the_neighborhood_soccer_field_as_players_warm_up_under_the_floodlights.jpg",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "neighborhood soccer field community",
-  "credito_link": "https://commons.wikimedia.org/w/index.php?curid=189154561",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T23:20:37+00:00",
+  "busca_imagem": "neighborhood soccer field children"
  },
  {
   "titulo": "Neymar reúne 'parças' e famosos em campeonato luxuoso de poker",
@@ -61,46 +772,134 @@
   "fonte": "Quem",
   "categoria": "celebridades",
   "imagem": "",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "luxury poker table chips"
+  "data": "2026-12-17T23:19:44+00:00",
+  "busca_imagem": "poker chips playing cards table"
+ },
+ {
+  "titulo": "Andrew Garfield revela momento de intimidade com Jude Law nos bastidores de nova série: “Ficamos completamente nus juntos”; assista Andrew falou de forma bem humorada sobre bastidores de nova série ao lado de Jude Law. (Foto: Reprodução; YouTube)",
+  "link": "https://hugogloss.uol.com.br/famosos/andrew-garfield-jude-law-nus/",
+  "trecho": "Andrew Garfield contou detalhes da preparação para “Wild Things” e divertiu ao falar sobre a intimidade que desenvolveu com Jude Law O post Andrew Garfield revela momento de intimidade com Jude Law nos bastidores de…",
+  "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Andrew_Garfield_at_the_2026_New_York_Film_Festival-18_%28cropped%29.jpg/1280px-Andrew_Garfield_at_the_2026_New_York_Film_Festival-18_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T23:19:15+00:00",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Andrew_Garfield_at_the_2026_New_York_Film_Festival-18_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Andrew Garfield"
+ },
+ {
+  "titulo": "Aos 58 anos, ator transformou refúgio que comprou antes da fama em seu lar que agora é avaliado em R$ 12 milhões",
+  "link": "https://caras.com.br/atualidades/aos-58-anos-ator-transformou-refugio-que-comprou-antes-da-fama-em-seu-lar-que-agora-e-avaliado-em-r-12-milhoes.phtml",
+  "trecho": "Astro de Hollywood comprou imóvel na Califórnia pensando em lucrar; décadas depois, espaço foi ampliado e virou mansão histórica de R$ 12 milhões O post Aos 58 anos, ator transformou refúgio que comprou antes da fama em…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T23:16:16+00:00",
+  "busca_imagem": "cozy country house exterior"
  },
  {
   "titulo": "Maraisa fala sobre casamento ao mostrar look no mood noiva: 'Só consigo sorrir'",
   "link": "https://revistaquem.globo.com/eventos/casamentos/noticia/2026/12/maraisa-fala-sobre-casamento-ao-mostrar-look-no-mood-noiva-so-consigo-sorrir.ghtml",
-  "trecho": "Maraisa, de 38 anos, falou sobre a expectativa para o seu casamento ao compartilhar um vídeo com um look no mood noiva. A cantora, que faz par com a irmã Maiara, de 38 anos, trocará alianças com o empresário Fernando…",
+  "trecho": "Maraisa, de 38 anos, falou sobre a expectativa para o seu casamento ao compartilhar um vídeo com um look no mood noiva. A cantora, que faz par com a irmã gêmea Maiara, trocará alianças com o empresário Fernando Mocó, de…",
   "credito": "",
   "fonte": "Quem",
   "categoria": "celebridades",
   "imagem": "",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "bride wedding dress smiling"
+  "data": "2026-12-17T23:14:31+00:00",
+  "busca_imagem": "bride wedding dress veil"
  },
  {
-  "titulo": "Larissa Manoela se declara a André Luiz Frambach: 'Que nunca nos falte amor'",
+  "titulo": "Setlist do Slayer em São Paulo: veja as músicas do show no Nubank Parque",
+  "link": "https://www.terra.com.br/diversao/musica/setlist-do-slayer-em-sao-paulo-veja-as-musicas-do-show-no-nubank-parque,b25f635b1a594bb58a6e6e83f244459dya3s26i6.html",
+  "trecho": "O Slayer se apresenta nesta quinta-feira, 17, em São Paulo, em um show especial dedicado aos 40 ...",
+  "credito": "Foto: kevin dooley / CC BY 2.0",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "https://live.staticflickr.com/2303/2108795296_889955b0fe_b.jpg",
+  "data": "2026-12-17T23:10:11+00:00",
+  "busca_imagem": "rock concert stage lights",
+  "credito_link": "https://www.flickr.com/photos/12836528@N00/2108795296",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
+  "trecho": "O Réveillon da Avenida Paulista, em São Paulo, terá 14 horas de shows gratuitos e 16 minutos de queima de fogos silenciosos. A festa terá início às 7h da manhã do dia 31 de dezembro, com a apresentação da dupla de DJs…",
+  "credito": "Foto: Agência Brasil",
+  "fonte": "Agência Brasil",
+  "categoria": "ultimas",
+  "imagem": "https://imagens.ebc.com.br/VP_yVSP8SEGewOONXSFWEiycWsI=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/reveillon_avenida_paulista_brasilculturacombr.jpg?itok=kcY03urF",
+  "data": "2026-12-17T23:06:00+00:00"
+ },
+ {
+  "titulo": "Yoga depois dos 50 anos: 8 posturas simples para melhorar a flexibilidade e o equilíbrio",
+  "link": "https://catracalivre.com.br/noticias/yoga-depois-50-anos-8-posturas-simples-melhorar/",
+  "trecho": "Yoga depois dos 50 anos: veja 8 posturas simples e adaptadas para treinar flexibilidade e equilíbrio, e os cuidados antes de começar a praticar. O post Yoga depois dos 50 anos: 8 posturas simples para melhorar a…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T23:04:00+00:00",
+  "busca_imagem": "woman yoga pose outdoors"
+ },
+ {
+  "titulo": "Aos 30 anos, Tom Holland acumula fortuna milionária e conquista espaço entre os atores mais bem pagos de Hollywood",
+  "link": "https://caras.com.br/atualidades/aos-30-anos-tom-holland-acumula-fortuna-milionaria-e-conquista-espaco-entre-os-atores-mais-bem-pagos-de-hollywood.phtml",
+  "trecho": "Conhecido mundialmente como Homem-Aranha, Tom Holland construiu um patrimônio milionário com contratos no cinema, franquias de sucesso e investimentos fora das telas O post Aos 30 anos, Tom Holland acumula fortuna…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T23:03:19+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Larissa Manoela celebra três anos de casamento com André Luiz Frambach: 'Que nunca falte amor'",
   "link": "https://gshow.globo.com/cultura-pop/noticia/larissa-manoela-comemora-tres-anos-de-casada-com-andre-luiz-frambach.ghtml",
-  "trecho": "Larissa Manoela compartilha momentos de seu casamento Larissa Manoela e André Luiz Frambach estão cada dia mais apaixonados, como mostra a postagem escrita por ela e também compartilhada pelo ator nas redes sociais…",
+  "trecho": "Larissa Manoela compartilha momentos de seu casamento Larissa Manoela e André Luiz Frambach estão cada dia mais apaixonados, como mostra a postagem feita por ela e também compartilhada pelo ator nas redes sociais, para…",
   "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Larissa_Manoela_-_Te_Vejo_no_After_2023.png/1280px-Larissa_Manoela_-_Te_Vejo_no_After_2023.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "",
+  "data": "2026-12-17T23:02:57+00:00",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Larissa_Manoela_-_Te_Vejo_no_After_2023.png",
   "imagem_tipo": "pessoa",
   "pessoa": "Larissa Manoela"
  },
  {
+  "titulo": "Em Lá na Minha Terra, Ismália cobiça filho de Rosenda e tira Damaso do sério",
+  "link": "https://www.terra.com.br/diversao/tv/novelas/em-la-na-minha-terra-ismalia-cobica-filho-de-rosenda-e-tira-damaso-do-serio,60ddb70975716cce07a0997eabf4a9e7azwxz81e.html",
+  "trecho": "Ismália (Camila Morgado) encontrará um novo interesse amoroso em Lá na Minha Terra . Depois de ...",
+  "credito": "",
+  "fonte": "Terra",
+  "categoria": "ultimas",
+  "imagem": "",
+  "data": "2026-12-17T23:02:35+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Direto da Europa: 3 grandes tendências de unhas em gel para 2027",
+  "link": "https://tvfoco.uai.com.br/3-grandes-tendencias-de-unhas-em-gel-para-2027/",
+  "trecho": "Confira 3 tendências de unhas em gel para o próximo ano As tendências de beleza já começam a apontar o que promete fazer sucesso em 2027, e as unhas não ficam de fora. Para quem gosta de acompanhar as novidades do…",
+  "credito": "",
+  "fonte": "OTV Foco",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-17T23:00:00+00:00",
+  "busca_imagem": "gel nails manicure salon"
+ },
+ {
   "titulo": "Leonardo revive sucesso da dupla com Leandro na gravação ao vivo de álbum audiovisual de Pablo em Salvador",
   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/17/leonardo-revive-sucesso-da-dupla-com-leandro-na-gravacao-ao-vivo-de-album-audiovisual-de-pablo-em-salvador.ghtml",
   "trecho": "Pablo (à esquerda) canta com Leonardo na gravação do álbum audiovisual 'Pablo e as estrelas' na noite de ontem, 16 de dezembro Rudeggry / Divulgação ♫ NOTÍCIA ♬ Cantor e compositor baiano associado ao universo do…",
-  "credito": "Foto: dave.kobrehel / CC BY 2.0",
+  "credito": "",
   "fonte": "g1",
   "categoria": "ultimas",
-  "imagem": "https://live.staticflickr.com/4032/4426306615_bbf5f6ebd8_b.jpg",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "recording studio live concert",
-  "credito_link": "https://www.flickr.com/photos/14291736@N08/4426306615",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T22:55:56+00:00",
+  "busca_imagem": "acoustic guitar live recording studio"
  },
  {
   "titulo": "Estudo identifica espécies de pássaros mais vendidas ilegalmente nestes 7 países",
@@ -110,8 +909,8 @@
   "fonte": "Galileu",
   "categoria": "curiosidades",
   "imagem": "",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "wild birds illegal trade cages"
+  "data": "2026-12-17T22:52:19+00:00",
+  "busca_imagem": "colorful parrots caged birds"
  },
  {
   "titulo": "Carlos Alberto de Nóbrega entoa bordão de 'A Praça É Nossa' em churrasco de despedida com equipe; vídeo",
@@ -121,11 +920,21 @@
   "fonte": "Quem",
   "categoria": "virais",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Carlos_Alberto_in_2019.jpg/1280px-Carlos_Alberto_in_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "barbecue party farewell grill",
+  "data": "2026-12-17T22:49:20+00:00",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_in_2019.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Carlos Alberto de Nóbrega"
+ },
+ {
+  "titulo": "Zendaya revela como pretende celebrar o primeiro Natal após se casar com Tom Holland: “Vai ser muito bom”; assista Atores vivem rotina intensa de trabalho. (Foto: Getty)",
+  "link": "https://hugogloss.uol.com.br/famosos/zendaya-revela-como-pretende-celebrar-o-primeiro-natal-apos-se-casar-com-tom-holland-vai-ser-muito-bom-assista/",
+  "trecho": "Zendaya abriu o jogo sobre os planos com Tom Holland para as férias após um ano intenso de compromissos profissionais. O post Zendaya revela como pretende celebrar o primeiro Natal após se casar com Tom Holland: “Vai…",
+  "credito": "",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T22:49:15+00:00",
+  "busca_imagem": ""
  },
  {
   "titulo": "Simone Mendes no especial 'Minhas Memórias': veja vídeos",
@@ -135,35 +944,111 @@
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/50/31.01.2026_%E2%80%93_Governador_Eduardo_Leite_participa_da_segunda_noite_do_Planeta_Atl%C3%A2ntida_-_55072122491_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "music concert stage lights",
+  "data": "2026-12-17T22:48:25+00:00",
   "credito_link": "https://commons.wikimedia.org/wiki/File:31.01.2026_%E2%80%93_Governador_Eduardo_Leite_participa_da_segunda_noite_do_Planeta_Atl%C3%A2ntida_-_55072122491_(cropped).jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Simone Mendes"
  },
  {
+  "titulo": "Cientistas descobrem por que ainda sentimos vontade de comer sobremesa mesmo estando satisfeitos",
+  "link": "https://catracalivre.com.br/saude-bem-estar/cientistas-descobrem-por-que-ainda-sentimos-vontade-de-comer-sobremesa-mesmo-estando-satisfeitos/",
+  "trecho": "Cientistas identificaram mecanismos cerebrais que ajudam a explicar o desejo por alimentos doces mesmo depois de uma refeição completa. O post Cientistas descobrem por que ainda sentimos vontade de comer sobremesa mesmo…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "curiosidades",
+  "imagem": "",
+  "data": "2026-12-17T22:46:56+00:00",
+  "busca_imagem": "chocolate dessert cake slice"
+ },
+ {
   "titulo": "Thiago Martins se declara para Luiza Caldi e exalta a dedicação da musa ao Carnaval: 'Você me mata de orgulho'",
   "link": "https://gshow.globo.com/carnaval/2027/noticia/thiago-martins-se-declara-para-luiza-caldi-e-exalta-a-dedicacao-da-musa-ao-carnaval-voce-me-mata-de-orgulho.ghtml",
-  "trecho": "tins mostrou que é um dos grandes incentivadores de Luiza Caldi no Carnaval. O ator compartilhou, nas redes…",
+  "trecho": "Thiago Martins se declara para Luiza: 'Você me mata de orgulho' Apaixonado! Thiago Martins mostrou que é um dos grandes incentivadores de Luiza Caldi no Carnaval. O ator compartilhou, nas redes sociais, um vídeo da…",
   "credito": "",
   "fonte": "Gshow",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "carnival samba dancers costume"
+  "data": "2026-12-17T22:44:43+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Cortes em ossos encontrados na França desafiam percepção de que neandertais eram canibais",
+  "link": "https://super.abril.com.br/ciencia/cortes-em-ossos-encontrados-na-franca-desafiam-percepcao-de-que-neandertais-eram-canibais/",
+  "trecho": "Na caverna de Les Pradelles, marcas feitas em humanos eram diferentes das usadas para extrair carne de animais.",
+  "credito": "",
+  "fonte": "Superinteressante",
+  "categoria": "curiosidades",
+  "imagem": "",
+  "data": "2026-12-17T22:41:22+00:00",
+  "busca_imagem": "ancient human bones archaeology excavation"
+ },
+ {
+  "titulo": "Justin Timberlake e Jessica Biel: Fonte revela reação do casal após documentário sobre o cantor ser detonado Jessica Biel e Justin Timberlake se casaram em 2012. (Foto: Getty Images)",
+  "link": "https://hugogloss.uol.com.br/buzz/vinoinstagram/justin-jessica-biel/",
+  "trecho": "Justin Timberlake e Jessica Biel estariam tranquilos com a repercussão negativa da série documental do cantor O post Justin Timberlake e Jessica Biel: Fonte revela reação do casal após documentário sobre o cantor ser…",
+  "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Justin_Timberlake_Cannes_2016_-_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-17T22:39:01+00:00",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Justin_Timberlake_Cannes_2016_-_2.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Justin Timberlake"
  },
  {
   "titulo": "Tainá Militão mostra filho de dois meses 'falando' a palavra 'mãe' e se diverte com reação de Eder Militão",
   "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/taina-militao-mostra-filho-de-dois-meses-falando-mae-e-se-diverte-com-reacao-de-eder-militao.ghtml",
   "trecho": "Tainá Militão, de 29 anos, foi surpreendida enquanto gravava um vídeo do filho Gabriel, de seu casamento com Eder Militão, no qual o menino, de apenas dois meses, supostamente balbuciava a palavra \"mãe\". A…",
-  "credito": "Foto: Joe Shlabotnik / CC BY 2.0",
+  "credito": "",
   "fonte": "Quem",
   "categoria": "celebridades",
-  "imagem": "https://live.staticflickr.com/3211/2341501583_41b73f740b_b.jpg",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "toddler baby first word",
-  "credito_link": "https://www.flickr.com/photos/40646519@N00/2341501583",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T22:38:17+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Quem Ama Cuida: Ademir leva rasteira e descobre que perdeu uma de suas maiores armas Quem Ama Cuida: Ademir leva rasteira e descobre que perdeu uma de suas maiores armas",
+  "link": "https://hugogloss.uol.com.br/tv/novelas/quem-ama-cuida-ademir/",
+  "trecho": "Quem Ama Cuida: Ademir também enfrentará a rejeição da família e o abandono da mulher O post Quem Ama Cuida: Ademir leva rasteira e descobre que perdeu uma de suas maiores armas apareceu primeiro em Hugo Gloss .",
+  "credito": "",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T22:32:57+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Após declarar que não vai deixar herança, saiba quem são e oque fazem os 6 filhos de Gretchen",
+  "link": "https://caras.com.br/atualidades/apos-declarar-que-nao-vai-deixar-heranca-saiba-quem-sao-e-oque-fazem-os-6-filhos-de-gretchen.phtml",
+  "trecho": "Gretchen é mãe de seis herdeiros que seguem diferentes caminhos profissionais; saiba mais O post Após declarar que não vai deixar herança, saiba quem são e oque fazem os 6 filhos de Gretchen apareceu primeiro em CARAS…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T22:31:28+00:00",
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "Quarto de Zé Felipe em mansão de R$ 24 milhões chama atenção por duas camas king e detalhes exclusivos",
+  "link": "https://caras.com.br/casa-dos-famosos/quarto-de-ze-felipe-em-mansao-de-r-24-milhoes-chama-atencao-por-duas-camas-king-e-detalhes-exclusivos.phtml",
+  "trecho": "O cantor Zé Felipe mantém uma mansão de luxo em Goiânia, Goiás, que também funciona como refúgio. Veja como é o quarto dele O post Quarto de Zé Felipe em mansão de R$ 24 milhões chama atenção por duas camas king e…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T22:31:12+00:00",
+  "busca_imagem": "luxury mansion bedroom king bed"
+ },
+ {
+  "titulo": "Mônica Marchett defende o protagonismo feminino no agronegócio",
+  "link": "https://caras.com.br/country/monica-marchett-defende-o-protagonismo-feminino-no-agronegocio.phtml",
+  "trecho": "Pecuarista e empresária fala sobre sua trajetória na genética bovina, os desafios do setor e a importância da participação das mulheres na transformação do campo O post Mônica Marchett defende o protagonismo feminino no…",
+  "credito": "",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T22:29:38+00:00",
+  "busca_imagem": "female farmer agribusiness field"
  },
  {
   "titulo": "Marina Ruy Barbosa e André Janones: entenda relação entre os dois após negativa de romance",
@@ -173,37 +1058,101 @@
   "fonte": "g1",
   "categoria": "ultimas",
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Marina_Ruy_Barbosa_Cannes.jpg/1280px-Marina_Ruy_Barbosa_Cannes.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "",
+  "data": "2026-12-17T22:24:55+00:00",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Marina_Ruy_Barbosa_Cannes.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Marina Ruy Barbosa"
  },
  {
+  "titulo": "Unhas das mãos: formatos redondo, quadrado e amendoado, qual combina com cada tipo de dedo",
+  "link": "https://catracalivre.com.br/noticias/unhas-maos-formatos-redondo-quadrado-amendoado-qual-combina/",
+  "trecho": "Quadrada, redonda ou amendoada? Veja qual formato de unha combina com a largura da palma e o tamanho dos dedos, e o que muda na lixa. O post Unhas das mãos: formatos redondo, quadrado e amendoado, qual combina com cada…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T22:24:00+00:00",
+  "busca_imagem": "manicure nail shapes"
+ },
+ {
+  "titulo": "Seleção TV Brasil 2027 é lançado em Salvador com R$ 70 milhões do FSA",
+  "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/selecao-tv-brasil-2027-e-lancado-em-salvador-com-r-70-milhoes-do-fsa",
+  "trecho": "As crianças brasileiras estão no centro da segunda edição do Seleção TV Brasil. O edital, lançado nesta quinta-feira (17) no NordesteLAB, em Salvador (BA), vai destinar R$ 70 milhões do Fundo Setorial do Audiovisual…",
+  "credito": "Foto: Agência Brasil",
+  "fonte": "Agência Brasil",
+  "categoria": "ultimas",
+  "imagem": "https://imagens.ebc.com.br/4ws7wRGhxa2iu75jqXuMRNcJbgo=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/17/whatsapp_image_2026-12-17_at_17.01.52.jpeg?itok=awMiPLic",
+  "data": "2026-12-17T22:22:00+00:00"
+ },
+ {
   "titulo": "Solteira, Larissa Tomásia posta ensaio da reta final da gravidez ao lado do pai de seu filho",
   "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/larissa-tomassia-posta-ensaio-de-gestante.ghtml",
   "trecho": "Larissa Tomásia, de 30 anos, está oficialmente na reta final da gravidez e o pequeno Lucca pode chegar em alguns dias. Já na expectativa do parto, a ex-BBB publicou um ensaio de gestante exibindo o barrigão. Os…",
-  "credito": "Foto: mikecogh / CC BY-SA 2.0",
+  "credito": "",
   "fonte": "Quem",
   "categoria": "celebridades",
-  "imagem": "https://live.staticflickr.com/5816/21518088258_d87e90396d_b.jpg",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "pregnant woman belly photoshoot",
-  "credito_link": "https://www.flickr.com/photos/89165847@N00/21518088258",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T22:21:11+00:00",
+  "busca_imagem": ""
  },
  {
   "titulo": "Bella Longuinho mostra o bronzeado com biquíni de fita e brinca: 'Me sentindo a Virginia'",
   "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/bella-longuinho-exibe-resultado-do-bronzeado-com-biquini-de-fita-e-brinca-me-sentindo-a-virginia.ghtml",
   "trecho": "Bella Longuinho, de 24 anos, aproveitou esta quinta-feira (17) para mostrar o resultado do bronzeamento artificial nas redes sociais. A influenciadora compartilhou uma foto em frente ao espelho, usando uma calcinha de…",
-  "credito": "Foto: BrazilWomenBeach / CC BY 2.0",
+  "credito": "",
   "fonte": "Quem",
   "categoria": "celebridades",
-  "imagem": "https://live.staticflickr.com/5238/5897115421_bb5f760ce1_b.jpg",
-  "data": "2026-12-17T21:03:38.726779+00:00",
-  "busca_imagem": "woman bikini beach tan",
-  "credito_link": "https://www.flickr.com/photos/64746305@N05/5897115421",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T22:20:47+00:00",
+  "busca_imagem": "bikini sunbathing beach"
+ },
+ {
+  "titulo": "Comer enquanto assiste à televisão interfere na memória da refeição",
+  "link": "https://catracalivre.com.br/saude-bem-estar/comer-enquanto-assiste-a-televisao-interfere-na-memoria-da-refeicao/",
+  "trecho": "Estudos científicos investigam como assistir à televisão durante as refeições interfere na memória alimentar e na quantidade de calorias consumidas posteriormente. O post Comer enquanto assiste à televisão interfere na…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T22:14:28+00:00",
+  "busca_imagem": "eating meal watching television"
+ },
+ {
+  "titulo": "Aos 41 anos, Cristiano Ronaldo diversifica patrimônio bilionário e comanda fazenda com cultivo de cenouras que virou refúgio agrícola",
+  "link": "https://caras.com.br/atualidades/aos-41-anos-cristiano-ronaldo-diversifica-patrimonio-bilionario-e-comanda-fazenda-com-cultivo-de-cenouras-que-virou-refugio-agricola.phtml",
+  "trecho": "Craque investe em cultivo sustentável de alta tecnologia na Europa e transforma propriedade rural inovadora em refúgio exclusivo para a família O post Aos 41 anos, Cristiano Ronaldo diversifica patrimônio bilionário e…",
+  "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
+  "fonte": "Caras",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/1280px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T22:12:51+00:00",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Cristiano Ronaldo"
+ },
+ {
+  "titulo": "Cristiano Ronaldo: Funcionário de estádio acusa craque de debochar de sua aparência e desabafa: “Nunca esperei isso dele”; assista Getty",
+  "link": "https://hugogloss.uol.com.br/esportes/cristiano-ronaldo/",
+  "trecho": "Cristiano Ronaldo foi acusado por um jovem da Arábia Saudita de fazer comentários sobre sua aparência física O post Cristiano Ronaldo: Funcionário de estádio acusa craque de debochar de sua aparência e desabafa: “Nunca…",
+  "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/1280px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T22:12:39+00:00",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Cristiano Ronaldo"
+ },
+ {
+  "titulo": "Chapinha, babyliss ou secador: como proteger os fios do calor dos aparelhos",
+  "link": "https://catracalivre.com.br/noticias/chapinha-babyliss-secador-proteger-fios-calor-aparelhos/",
+  "trecho": "Chapinha, babyliss ou secador: veja a temperatura mais baixa possível, o protetor térmico e a ordem certa de uso para proteger os fios do calor. O post Chapinha, babyliss ou secador: como proteger os fios do calor dos…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T22:04:00+00:00",
+  "busca_imagem": "hair straightener heat styling"
  },
  {
   "titulo": "Vincent Cassel e Narah Baptista fazem passeio em família em Ipanema",
@@ -218,6 +1167,32 @@
   "credito_link": "https://commons.wikimedia.org/wiki/File:Vincent_Cassel_Cannes_2018.jpg",
   "imagem_tipo": "pessoa",
   "pessoa": "Vincent Cassel"
+ },
+ {
+  "titulo": "Atlético-MG: Campeão pela Argentina entra na mira de Domínguez",
+  "link": "https://tvfoco.uai.com.br/atletico-mg-campeao-pela-argentina-entra-na-mira-de-dominguez/",
+  "trecho": "Com uma nova temporada se aproximando, o Atlético-MG já se prepara para novas contratações. Um lateral do Lyon que custa R$ 18,39 milhões foi colocado no radar do time, segundo o jornal argentino Olé. Se trata de…",
+  "credito": "Foto: Wv funnyman / CC BY-SA 4.0, via Wikimedia Commons",
+  "fonte": "OTV Foco",
+  "categoria": "televisao",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Veterans_Memorial_Soccer_Stadium_2019.jpg/1280px-Veterans_Memorial_Soccer_Stadium_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T22:00:00+00:00",
+  "busca_imagem": "soccer stadium football match",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Veterans_Memorial_Soccer_Stadium_2019.jpg",
+  "imagem_tipo": "banco"
+ },
+ {
+  "titulo": "Carlos Alberto de Nóbrega fala pela 1ª vez sobre fim de “A Praça é Nossa”: “Meu desejo é nunca mais aparecer na televisão”; assista Carlos Alberto de Nóbrega (Foto: Lourival Ribeiro)",
+  "link": "https://hugogloss.uol.com.br/famosos/carlos-alberto-praca/",
+  "trecho": "Carlos Alberto ainda relembrou as reduções salariais no SBT e como reagiu à decisão da emissora O post Carlos Alberto de Nóbrega fala pela 1ª vez sobre fim de “A Praça é Nossa”: “Meu desejo é nunca mais aparecer na…",
+  "credito": "Foto: Palácio do Planalto / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Carlos_Alberto_in_2019.jpg/1280px-Carlos_Alberto_in_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T21:56:19+00:00",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_in_2019.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Carlos Alberto de Nóbrega"
  },
  {
   "titulo": "Amanda Kimberlly mostra sua filha com Neymar em momento de diversão com tinta; foto",
@@ -239,7 +1214,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-17T21:51:01+00:00",
-  "busca_imagem": "prisoner hostage kidnapping thriller"
+  "busca_imagem": ""
  },
  {
   "titulo": "Representante de Axl Rose se pronucia após cantor empurrar fã: 'Um limite físico foi ultrapassado'",
@@ -251,6 +1226,17 @@
   "imagem": "",
   "data": "2026-12-17T21:48:26+00:00",
   "busca_imagem": "rock singer microphone stage crowd"
+ },
+ {
+  "titulo": "Azeite gaúcho Signature é eleito o melhor do mundo na categoria blend frutado intenso em guia italiano",
+  "link": "https://catracalivre.com.br/noticias/azeite-gaucho-signature-eleito-melhor-mundo-categoria-blend/",
+  "trecho": "Azeite Signature, da Estância das Oliveiras de Viamão (RS), recebeu 95 pontos no Flos Olei 2027 e foi destacado na categoria blend frutado intenso. O post Azeite gaúcho Signature é eleito o melhor do mundo na categoria…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T21:44:00+00:00",
+  "busca_imagem": "olive oil bottle"
  },
  {
   "titulo": "'Vermelho, Branco e Casamento Real' tem pôster e data de estreia divulgados",
@@ -277,6 +1263,41 @@
   "imagem_tipo": "banco"
  },
  {
+  "titulo": "Marca de Khloé Kardashian é condenada a pagar valor milionário após demitir funcionária durante tratamento contra câncer Marca de Khloé Kardashian é condenada a pagar valor milionário após demitir funcionária durante tratamento contra câncer",
+  "link": "https://hugogloss.uol.com.br/famosos/kardashians/marca-khloe-kardashian/",
+  "trecho": "Khloé Kardashian: \"Good American\" foi considerada responsável pela demissão de Brooke Sassa O post Marca de Khloé Kardashian é condenada a pagar valor milionário após demitir funcionária durante tratamento contra câncer…",
+  "credito": "",
+  "fonte": "Hugo Gloss",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T21:35:39+00:00",
+  "busca_imagem": "businesswoman court gavel"
+ },
+ {
+  "titulo": "Comer alimentos que exigem mais mastigação influencia a quantidade de calorias consumidas",
+  "link": "https://catracalivre.com.br/saude-bem-estar/comer-alimentos-que-exigem-mais-mastigacao-influencia-a-quantidade-de-calorias-consumidas/",
+  "trecho": "Pesquisas investigam como a textura dos alimentos e a velocidade de mastigação influenciam a quantidade de alimentos e calorias consumidas. O post Comer alimentos que exigem mais mastigação influencia a quantidade de…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T21:31:57+00:00",
+  "busca_imagem": "chewing food healthy meal"
+ },
+ {
+  "titulo": "Quem Ama Cuida: Tatá Werneck revela por que Brigitte deixou de ser stalker; assista Atriz foi às suas redes falar sobre sua personagem. (Foto: Globo; Manoella Mello / Reprodução; Instagram)",
+  "link": "https://hugogloss.uol.com.br/tv/novelas/tata-werneck-brigitte-stalker/",
+  "trecho": "Tatá Werneck defendeu a mudança no roteiro de “Quem Ama Cuida” e revelou seu incômodo com as comparações entre ela e Brigitte. O post Quem Ama Cuida: Tatá Werneck revela por que Brigitte deixou de ser stalker; assista…",
+  "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "virais",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Tat%C3%A1_Werneck_at_Lady_Night_in_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "data": "2026-12-17T21:31:18+00:00",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Tat%C3%A1_Werneck_at_Lady_Night_in_2023.jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Tatá Werneck"
+ },
+ {
   "titulo": "Estrelas do terror são reunidas em trailer de 'River: Morte Sem Rosto'",
   "link": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/estrelas-do-terror-sao-reunidas-em-trailer-de-river-morte-sem-rosto.ghtml",
   "trecho": "River: Morte Sem Rosto reuniu estrelas do terror em um trailer, divulgado pela Diamond Films. Para dar vida às irmãs que protagonizam a história, duas atrizes experientes no terror foram convocadas ao elenco: Jane Levy…",
@@ -286,6 +1307,17 @@
   "imagem": "",
   "data": "2026-12-17T21:30:11+00:00",
   "busca_imagem": "horror movie cinema scary"
+ },
+ {
+  "titulo": "O que vestir no Ano Novo? 3 looks elegantes e confortáveis",
+  "link": "https://tvfoco.uai.com.br/o-que-vestir-no-ano-novo-3-looks-elegantes-e-confortaveis/",
+  "trecho": "Confira 3 looks para usar no Ano Novo A chegada do Ano Novo pede uma produção especial para celebrar a virada com estilo. No entanto, isso não significa abrir mão do conforto ao montar os looks. A boa notícia é que você…",
+  "credito": "",
+  "fonte": "OTV Foco",
+  "categoria": "televisao",
+  "imagem": "",
+  "data": "2026-12-17T21:30:00+00:00",
+  "busca_imagem": "elegant new year outfit"
  },
  {
   "titulo": "'A Praça é Nossa': atração de humor recebeu Pelé, Hebe, Silvio Santos e mais ícones; relembre",
@@ -301,6 +1333,17 @@
   "imagem_tipo": "banco"
  },
  {
+  "titulo": "Herdeiro bilionário: Nasce quarto filho de Zuckerberg, empresário com fortuna de R$ 223 bilhões",
+  "link": "https://contigo.com.br/noticias/famosos/herdeiro-bilionario-nasce-quarto-filho-de-zuckerberg-empresario-com-fortuna-de-r-223-bilhoes.phtml",
+  "trecho": "Empresário anuncia o nascimento de Léo, mais um herdeiro de sua fortuna bilionária O post Herdeiro bilionário: Nasce quarto filho de Zuckerberg, empresário com fortuna de R$ 223 bilhões apareceu primeiro em Contigo! .",
+  "credito": "",
+  "fonte": "Contigo",
+  "categoria": "celebridades",
+  "imagem": "",
+  "data": "2026-12-17T21:24:59+00:00",
+  "busca_imagem": "newborn baby hospital"
+ },
+ {
   "titulo": "Ana Clara volta ao comando do Bate-Papo no BBB 27",
   "link": "https://gshow.globo.com/realities/bbb/bbb-27/noticia/ana-clara-volta-ao-comando-do-bate-papo-bbb.ghtml",
   "trecho": "Ana Clara retorna ao Bate-Papo BBB com o eliminado gshow O BBB 27 ainda nem estreou, mas as novidades não param! Depois do resultado da promoção Você no BBB e de spoilers sobre a nova temporada, chegou a hora do…",
@@ -309,7 +1352,31 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-17T21:21:52+00:00",
-  "busca_imagem": "television talk show set"
+  "busca_imagem": ""
+ },
+ {
+  "titulo": "A variedade de alimentos disponíveis à mesa influencia a quantidade que comemos",
+  "link": "https://catracalivre.com.br/saude-bem-estar/a-variedade-de-alimentos-disponiveis-a-mesa-influencia-a-quantidade-que-comemos/",
+  "trecho": "Estudos investigam como a variedade de sabores e texturas interfere na saciedade e na quantidade de alimentos consumidos. O post A variedade de alimentos disponíveis à mesa influencia a quantidade que comemos apareceu…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T21:11:06+00:00",
+  "busca_imagem": "buffet food table variety"
+ },
+ {
+  "titulo": "Axl Rose se envolve em discussão com fã na Austrália, vídeo viraliza e representante explica reação do cantor; assista Axl Rose se envolve em discussão com fã na Austrália, vídeo viraliza e representante explica reação do cantor; assista",
+  "link": "https://hugogloss.uol.com.br/famosos/axl-rose-fa/",
+  "trecho": "Axl Rose foi filmado em uma discussão com admirador em Sydney, na Austrália O post Axl Rose se envolve em discussão com fã na Austrália, vídeo viraliza e representante explica reação do cantor; assista apareceu primeiro…",
+  "credito": "Foto: Raph_PH / CC BY 2.0, via Wikimedia Commons",
+  "fonte": "Hugo Gloss",
+  "categoria": "virais",
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Glasto2023_%28239_of_468%29_%2853009325175%29_%28cropped%29.jpg/1280px-Glasto2023_%28239_of_468%29_%2853009325175%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "data": "2026-12-17T21:10:03+00:00",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Glasto2023_(239_of_468)_(53009325175)_(cropped).jpg",
+  "imagem_tipo": "pessoa",
+  "pessoa": "Axl Rose"
  },
  {
   "titulo": "Campeã do BBB 23, Amanda Meirelles revela susto em voo: 'Desesperada'",
@@ -320,7 +1387,29 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-17T21:09:37+00:00",
-  "busca_imagem": "airplane window turbulence passenger"
+  "busca_imagem": "airplane passenger window turbulence"
+ },
+ {
+  "titulo": "O envelhecimento modifica a maneira como o organismo responde às proteínas das refeições",
+  "link": "https://catracalivre.com.br/saude-bem-estar/o-envelhecimento-modifica-a-maneira-como-o-organismo-responde-as-proteinas-das-refeicoes/",
+  "trecho": "Revisão científica de 2026 investiga como o envelhecimento interfere na síntese de proteínas musculares e na resposta aos estímulos nutricionais. O post O envelhecimento modifica a maneira como o organismo responde às…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T21:07:55+00:00",
+  "busca_imagem": "elderly person eating meal"
+ },
+ {
+  "titulo": "Belíssima! Roberta Close faz aparição rara aos 62 anos e encanta internautas",
+  "link": "https://contigo.com.br/noticias/famosos/belissima-roberta-close-faz-aparicao-rara-aos-62-anos-e-encanta-internautas.phtml",
+  "trecho": "A musa surgiu em um registro raro e recebeu elogios por sua beleza na web O post Belíssima! Roberta Close faz aparição rara aos 62 anos e encanta internautas apareceu primeiro em Contigo! .",
+  "credito": "",
+  "fonte": "Contigo",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T21:06:14+00:00",
+  "busca_imagem": ""
  },
  {
   "titulo": "'Spartacus: House of Ashur' ganha nova temporada",
@@ -332,6 +1421,17 @@
   "imagem": "",
   "data": "2026-12-17T21:05:00+00:00",
   "busca_imagem": "gladiator arena sword"
+ },
+ {
+  "titulo": "Jericoacoara, no Ceará: como é a vila de ruas de areia, o pôr do sol na duna e o que fazer em 2 dias",
+  "link": "https://catracalivre.com.br/noticias/jericoacoara-ceara-vila-ruas-areia-sol-duna-fazer/",
+  "trecho": "Como é Jericoacoara, no Ceará: vila de ruas de areia, pôr do sol na duna e roteiro prático para dois dias de viagem no litoral. O post Jericoacoara, no Ceará: como é a vila de ruas de areia, o pôr do sol na duna e o que…",
+  "credito": "",
+  "fonte": "Catraca Livre",
+  "categoria": "virais",
+  "imagem": "",
+  "data": "2026-12-17T21:04:00+00:00",
+  "busca_imagem": "sand dunes sunset desert coast"
  },
  {
   "titulo": "Acrescentar limão ao chá-verde tem um efeito interessante sobre seus compostos naturais",
@@ -378,7 +1478,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-17T20:50:37+00:00",
-  "busca_imagem": "tanning salon uv bed"
+  "busca_imagem": "tanning bed clinic"
  },
  {
   "titulo": "Aos 24 anos, cantor tem dois terrenos em condomínio com lotes de R$ 505 mil e ainda investe em fazendas no Nordeste",
@@ -445,14 +1545,12 @@
   "titulo": "10 trepadeiras fáceis de conduzir em um arco no jardim, com flores e folhagem",
   "link": "https://catracalivre.com.br/noticias/10-trepadeiras-faceis-conduzir-arco-jardim-flores-folhagem/",
   "trecho": "Dez trepadeiras para arco no jardim: quanto sol cada uma pede, como prender a muda e quais exigem cuidado com os pets em casa. O post 10 trepadeiras fáceis de conduzir em um arco no jardim, com flores e folhagem…",
-  "credito": "Foto: Acabashi / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito": "",
   "fonte": "Catraca Livre",
   "categoria": "virais",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Arch_trellis_in_Victorian_walled_garden_at_Quex_House_Birchington_Kent_England.jpg/1280px-Arch_trellis_in_Victorian_walled_garden_at_Quex_House_Birchington_Kent_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imagem": "",
   "data": "2026-12-17T20:44:00+00:00",
-  "busca_imagem": "climbing vine trellis garden arch",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Arch_trellis_in_Victorian_walled_garden_at_Quex_House_Birchington_Kent_England.jpg",
-  "imagem_tipo": "banco"
+  "busca_imagem": "climbing vine garden arch"
  },
  {
   "titulo": "Nada de Janones: conheça os ex-namorados de Marina Ruy Barbosa",
@@ -598,7 +1696,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-17T20:31:13+00:00",
-  "busca_imagem": "turmeric black pepper spices"
+  "busca_imagem": "turmeric black pepper spice"
  },
  {
   "titulo": "Serginho chega à final de ‘A Fazenda 18’ como favorito após acusações de assédio, racismo e homofobia",
@@ -686,7 +1784,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-17T20:30:00+00:00",
-  "busca_imagem": "gray hair beard closeup"
+  "busca_imagem": "gray hair beard"
  },
  {
   "titulo": "Aos 43 anos, Tata Werneck revela planos de ter 2º filho com Rafa Vitti",
@@ -711,7 +1809,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-17T20:26:02+00:00",
-  "busca_imagem": "fresh cilantro leaves bunch"
+  "busca_imagem": "fresh coriander leaves"
  },
  {
   "titulo": "Moto para trabalhar com entregas: o que a lei exige do motofretista, do curso especializado à habilitação",
@@ -747,7 +1845,7 @@
   "categoria": "ultimas",
   "imagem": "",
   "data": "2026-12-17T20:06:21+00:00",
-  "busca_imagem": "movie premiere red carpet"
+  "busca_imagem": "television soap opera set"
  },
  {
   "titulo": "Relacionamento de anos: Saiba quem é a ex-namorada e mãe do filho do Serginho, de ‘A Fazenda 18’",
@@ -826,7 +1924,7 @@
   "categoria": "virais",
   "imagem": "",
   "data": "2026-12-17T19:44:00+00:00",
-  "busca_imagem": "cleaning glass fireplace"
+  "busca_imagem": "fireplace glass cleaning"
  },
  {
   "titulo": "O que estes vermes-pênis de 500 milhões de anos revelam sobre a evolução",
@@ -837,7 +1935,7 @@
   "categoria": "curiosidades",
   "imagem": "",
   "data": "2026-12-17T19:42:41+00:00",
-  "busca_imagem": "ancient worm fossil"
+  "busca_imagem": "marine worm fossil"
  },
  {
   "titulo": "Maiara mostra detalhes do chá de lingerie de Maraisa: 'Minha irmã vai se casar'",
@@ -848,7 +1946,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-17T19:39:49+00:00",
-  "busca_imagem": "lingerie bridal shower gifts"
+  "busca_imagem": ""
  },
  {
   "titulo": "Aos 82 anos, diretor de cinema comanda fazenda de 1.900 hectares com produção de queijo, horta e criação de gado",
@@ -870,7 +1968,7 @@
   "categoria": "televisao",
   "imagem": "",
   "data": "2026-12-17T19:30:00+00:00",
-  "busca_imagem": "blush makeup brush cheek"
+  "busca_imagem": "makeup blush brush cheek"
  },
  {
   "titulo": "‘Quem Ama Cuida’ terá chegada misteriosa que promete virar a vida de Pilar e Adriana do avesso",
@@ -955,13 +2053,13 @@
   "titulo": "Maíra Cardi faz tour pela decoração de Natal de casa e impressiona: 'Cenário de filme'",
   "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/maira-cardi-faz-tour-pela-decoracao-de-natal-de-casa-e-impressiona-cenario-de-filme.ghtml",
   "trecho": "Maíra Cardi faz tour por decoração de Natal em casa Maíra Cardi já está em clima natalino! A ex-BBB fez um tour pela decoração de Natal de sua fazenda em Porto Feliz, no interior de São Paulo, nesta quinta-feira (17)…",
-  "credito": "Foto: Mini D / CC BY-SA 2.0",
+  "credito": "Foto: tsayrate / CC BY 2.0",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/5290/5239193416_3d1a0d31f6_b.jpg",
+  "imagem": "https://live.staticflickr.com/7028/6438510747_c0be123a30_b.jpg",
   "data": "2026-12-17T19:15:00+00:00",
-  "busca_imagem": "christmas tree decorated living room",
-  "credito_link": "https://www.flickr.com/photos/24963327@N00/5239193416",
+  "busca_imagem": "christmas decorated living room",
+  "credito_link": "https://www.flickr.com/photos/35535885@N03/6438510747",
   "imagem_tipo": "banco"
  },
  {
@@ -972,8 +2070,7 @@
   "fonte": "Catraca Livre",
   "categoria": "virais",
   "imagem": "",
-  "data": "2026-12-17T19:13:36+00:00",
-  "busca_imagem": "christmas show theater stage"
+  "data": "2026-12-17T19:13:36+00:00"
  },
  {
   "titulo": "Documentário sobre Raoni com DiCaprio e Jolie terá homenagem inédita após morte do cacique",
@@ -990,14 +2087,11 @@
   "titulo": "Larissa Santos ganha buquê gigante e levanta suspeita de romance: 'Quem foi o boy?'",
   "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/larissa-santos-ganha-buque-gigante-e-levanta-suspeita-de-romance-quem-e-o-boy.ghtml",
   "trecho": "uem não gosta de receber flores, não é mesmo? A ex-BBB 23 Larissa Santos que o diga! A influenciadora compartilhou em seu perfil no…",
-  "credito": "Foto: jimoliverphotography / CC BY 2.0",
+  "credito": "",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/1285/4702438868_278b9cf41c_b.jpg",
-  "data": "2026-12-17T19:07:22+00:00",
-  "busca_imagem": "large bouquet of roses",
-  "credito_link": "https://www.flickr.com/photos/24414404@N05/4702438868",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T19:07:22+00:00"
  },
  {
   "titulo": "Qual a sua relação com a Super? Responda à pesquisa e ganhe três meses de assinatura digital",
@@ -1007,8 +2101,7 @@
   "fonte": "Superinteressante",
   "categoria": "curiosidades",
   "imagem": "",
-  "data": "2026-12-17T19:04:19+00:00",
-  "busca_imagem": ""
+  "data": "2026-12-17T19:04:19+00:00"
  },
  {
   "titulo": "Musculação ou aeróbico primeiro? O que profissionais de educação física explicam sobre a ordem do treino",
@@ -1066,14 +2159,11 @@
   "titulo": "Juliette mostra bastidores da viagem de lua de mel às Maldivas; veja",
   "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/juliette-mostra-bastidores-da-viagem-de-lua-de-mel-as-maldivas.ghtml",
   "trecho": "r está no ar! Juliette segue em sua lua de mel com Kaique Cerveny nesta quinta-feira (12), e o casal tem um novo destino: as Maldivas, um dos lugares…",
-  "credito": "Foto: rp72 / CC BY 2.0",
+  "credito": "",
   "fonte": "Gshow",
   "categoria": "televisao",
-  "imagem": "https://live.staticflickr.com/1229/5135268479_041db12d27_b.jpg",
-  "data": "2026-12-17T18:47:28+00:00",
-  "busca_imagem": "maldives overwater bungalow",
-  "credito_link": "https://www.flickr.com/photos/23981060@N00/5135268479",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T18:47:28+00:00"
  },
  {
   "titulo": "Neandertais removiam a carne dos mortos – mas não para comer",
@@ -1083,8 +2173,7 @@
   "fonte": "Galileu",
   "categoria": "curiosidades",
   "imagem": "",
-  "data": "2026-12-17T18:46:57+00:00",
-  "busca_imagem": "ancient stone tools archaeology"
+  "data": "2026-12-17T18:46:57+00:00"
  },
  {
   "titulo": "Aos 25 anos, cantor viveu infância humilde e agora comanda mansão vertical com 5 andares que virou refúgio dos palcos em SP",
@@ -1129,8 +2218,7 @@
   "fonte": "OTV Foco",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T18:30:00+00:00",
-  "busca_imagem": "facial cleansing products skincare"
+  "data": "2026-12-17T18:30:00+00:00"
  },
  {
   "titulo": "Unhas fortes: 6 cuidados diários que ajudam a evitar quebra e descamação",
@@ -1223,8 +2311,7 @@
   "fonte": "OTV Foco",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T18:00:00+00:00",
-  "busca_imagem": ""
+  "data": "2026-12-17T18:00:00+00:00"
  },
  {
   "titulo": "BBB 27: Dinâmica nas Casas de Vidro dará vantagem na primeira semana do reality",
@@ -1241,14 +2328,11 @@
   "titulo": "Banda que surfou na onda da década de 1980, Zero recicla músicas de 20 anos atrás no álbum 'Labirinto XXI'",
   "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/17/banda-da-onda-dos-anos-1980-zero-lanca-o-primeiro-album-de-musicas-ineditas-em-19-anos-labirinto-xxi.ghtml",
   "trecho": "Com Guilherme Isnard (ao centro) à frente, banda Zero lança o álbum 'Labirinto XXI', reaproveitando o repertório do obscuro álbum anterior 'Quinto elemento' Peu Barbosa / Divulgação ♫ NOTÍCIA ♬ Para quem viveu os anos…",
-  "credito": "Foto: autor desconhecido / domínio público",
+  "credito": "",
   "fonte": "g1",
   "categoria": "ultimas",
-  "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL25zMzI2Mi1pbWFnZS1rd3Z3cDR0aS5qcGc.jpg",
-  "data": "2026-12-17T17:50:03+00:00",
-  "busca_imagem": "vinyl record turntable",
-  "credito_link": "https://www.rawpixel.com/image/5916255/image-background-public-domain-vintage",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T17:50:03+00:00"
  },
  {
   "titulo": "Maíra Cardi mostra decoração de Natal de mansão de R$ 45 milhões; veja o tour",
@@ -1315,8 +2399,7 @@
   "fonte": "OTV Foco",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T17:30:00+00:00",
-  "busca_imagem": "hair shampoo bottle beach"
+  "data": "2026-12-17T17:30:00+00:00"
  },
  {
   "titulo": "Subiu no telhado? Médica e Léo Pereira deixam de se seguir após affair",
@@ -1385,8 +2468,7 @@
   "fonte": "Superinteressante",
   "categoria": "curiosidades",
   "imagem": "",
-  "data": "2026-12-17T17:00:12+00:00",
-  "busca_imagem": "melanoma vaccine laboratory research"
+  "data": "2026-12-17T17:00:12+00:00"
  },
  {
   "titulo": "Vídeos do episódio de 'Mais Você' de quinta-feira, 17 de dezembro de 2026",
@@ -1407,8 +2489,7 @@
   "fonte": "OTV Foco",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T17:00:00+00:00",
-  "busca_imagem": "crochet knitting yarn summer"
+  "data": "2026-12-17T17:00:00+00:00"
  },
  {
   "titulo": "Final de 'A Fazenda': Relembre os campeões de todas as temporadas",
@@ -1524,14 +2605,11 @@
   "titulo": "Esta água-viva \"imortal\" consegue atrasar o próprio envelhecimento",
   "link": "https://revistagalileu.globo.com/ciencia/noticia/2026/12/esta-agua-viva-imortal-consegue-atrasar-o-proprio-envelhecimento.ghtml",
   "trecho": "Uma pequena criatura marinha pode ajudar a ciência a compreender melhor o envelhecimento. A Turritopsis dohrnii, conhecida como água-viva \"imortal\", tem uma habilidade incomum: quando submetida a condições adversas…",
-  "credito": "Foto: Clicksy / CC BY 2.0",
+  "credito": "",
   "fonte": "Galileu",
   "categoria": "curiosidades",
-  "imagem": "https://live.staticflickr.com/3073/2773960416_cd9a540096_b.jpg",
-  "data": "2026-12-17T16:33:27+00:00",
-  "busca_imagem": "jellyfish underwater ocean",
-  "credito_link": "https://www.flickr.com/photos/29412527@N04/2773960416",
-  "imagem_tipo": "banco"
+  "imagem": "",
+  "data": "2026-12-17T16:33:27+00:00"
  },
  {
   "titulo": "Grávida do 7º filho, Leticia Cazarré celebra compra luxuosa: 'Depois de 3 anos, com meu próprio negócio'",
@@ -1574,8 +2652,7 @@
   "fonte": "OTV Foco",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T16:30:00+00:00",
-  "busca_imagem": "manicure nail polish bottles color"
+  "data": "2026-12-17T16:30:00+00:00"
  },
  {
   "titulo": "Meghan Markle e Harry: a influência da música e das tradições familiares na nova vida longe do palácio",
@@ -1769,8 +2846,7 @@
   "fonte": "Superinteressante",
   "categoria": "curiosidades",
   "imagem": "",
-  "data": "2026-12-17T16:00:52+00:00",
-  "busca_imagem": ""
+  "data": "2026-12-17T16:00:52+00:00"
  },
  {
   "titulo": "Seleção - Curso de Pós-graduação: Gestão Pública em Proteção e Defesa Civil",
@@ -1844,8 +2920,7 @@
   "fonte": "OTV Foco",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T16:00:00+00:00",
-  "busca_imagem": ""
+  "data": "2026-12-17T16:00:00+00:00"
  },
  {
   "titulo": "Veja as duas previsões sombrias de famosa sensitiva para o Brasil em 2027",
@@ -2020,8 +3095,7 @@
   "fonte": "OTV Foco",
   "categoria": "televisao",
   "imagem": "",
-  "data": "2026-12-17T15:30:00+00:00",
-  "busca_imagem": "christmas red nail polish manicure"
+  "data": "2026-12-17T15:30:00+00:00"
  },
  {
   "titulo": "Erika Hilton causa com comentário em premiação, e internautas apontam indireta para Ana Castela; assista erika hilton ana castela (foto_ reprodução_instagram; Van Campos_ Agnews)",
@@ -13492,884 +14566,5 @@
   "categoria": "celebridades",
   "imagem": "",
   "data": "2026-12-14T01:26:54+00:00"
- },
- {
-  "titulo": "Ideais para as festas de fim de ano: 4 cortes de cabelo versáteis e cheios de personalidade",
-  "link": "https://tvfoco.uai.com.br/4-cortes-de-cabelo-versateis-e-cheios-de-personalidade/",
-  "trecho": "Nessa matéria, separamos 4 cortes de cabelo versáteis e cheios de personalidade. Ou seja, a chance de você brilhar. As festas de fim de ano costumam ser um convite para renovar o visual e experimentar mudanças que…",
-  "credito": "",
-  "fonte": "OTV Foco",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-14T00:43:51+00:00"
- },
- {
-  "titulo": "Lucas Guedez se desculpa com Xuxa antes de elogiar Junno Andrade: 'Ele tem um negócio'",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/lucas-guedez-se-desculpa-com-xuxa-antes-de-elogiar-junno-andrade-ele-tem-um-negocio.ghtml",
-  "trecho": "Lucas Guedez brinca sobre crush em Junno Andrade: 'Com todo respeito, Xu' A final do Dança dos Famosos encerra um período de quatro meses de convivência intensa entre os participantes, com direito não só a ensaios…",
-  "credito": "",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-14T00:29:15+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Renata Saldanha e Maike Allan revelam nome escolhido para o primeiro filho durante casamento",
-  "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/renata-saldanha-e-maike-allan-revelam-nome-escolhido-para-o-primeiro-filho.ghtml",
-  "trecho": "s Renata Saldanha e Maike Allan aproveitou a cerimônia de casamento, neste domingo (13), para revelar o nome escolhido para o…",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "data": "2026-12-14T00:23:48+00:00",
-  "busca_imagem": "wedding rings couple ceremony",
-  "vetadas": [
-   "https://live.staticflickr.com/3923/14832787609_cb06ea2f23_b.jpg",
-   "https://live.staticflickr.com/3857/15019117412_d6b10b90ae_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/5563/14832927247_dddb0cf400_b.jpg",
-  "credito": "Foto: flashbacktunisie / CC BY-SA 2.0",
-  "credito_link": "https://www.flickr.com/photos/127029576@N03/14832927247",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Paolla Oliveira e Iza marcam presença no ensaio de rua da Imperatriz",
-  "link": "https://gshow.globo.com/carnaval/2027/noticia/iza-marca-presenca-no-ensaio-de-rua-da-imperatriz.ghtml",
-  "trecho": "Paolla Oliveira e Iza brilham em ensaio de rua da Imperatriz Paolla Oliveira Agnews Falou em Carnaval, é com elas mesmas. Paolla Oliveira e Iza marcaram presença na tarde deste domingo (13) no ensaio de rua da…",
-  "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-14T00:13:46+00:00",
-  "busca_imagem": "samba parade street carnival",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Paolla_Oliveira.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Paolla Oliveira"
- },
- {
-  "titulo": "Filhos de Luciano Huck vão à final do Dança dos Famosos acompanhados das namoradas; veja",
-  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/filhos-de-luciano-huck-vao-a-final-do-danca-dos-famosos-acompanhados-das-namoradas-veja.ghtml",
-  "trecho": "Luciano Huck apresenta a final do Dança dos Famosos 2026 neste domingo (13) com a presença dos filhos, Joaquim e Benício, na plateia do programa. Os dois estão nos Estúdios Globo acompanhados das respectivas namoradas…",
-  "credito": "",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-14T00:13:20+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Vídeos do episódio de 'Domingão com Huck' de domingo, 13 de dezembro de 2026",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/episodio/2026/12/13/videos-do-episodio-de-domingao-com-huck-de-domingo-13-de-dezembro-de-2026.ghtml",
-  "trecho": "Assista gratuitamente aos vídeos de 'Domingão com Huck' de domingo, 13/12",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "data": "2026-12-14T00:10:00+00:00",
-  "busca_imagem": "television studio sunday show",
-  "vetadas": [
-   "https://live.staticflickr.com/4059/4239384946_6f72f1b7a6_b.jpg",
-   "https://live.staticflickr.com/8245/8649137432_3b789d8b4c_b.jpg"
-  ],
-  "imagem": ""
- },
- {
-  "titulo": "Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos feats do EP 'Terradeninguem.com'",
-  "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/grupo-racionais-mcs-reune-seu-jorge-max-de-castro-rashid-e-luccas-carlos-nos-feats-do-ep-terradeninguemcom.ghtml",
-  "trecho": "O grupo Racionais MC's lança o EP 'Terradeninguem.com' na terça-feira, 15 de dezembro, com cinco músicas inéditas Divulgação ♫ NOTÍCIA ♬ O time de convidados do grupo Racionais MC's no EP “Terradeninguem.com” é formado…",
-  "credito": "Foto: Renan Katayama / CC BY-SA 2.0, via Wikimedia Commons",
-  "fonte": "g1",
-  "categoria": "ultimas",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/53/26_-_Seu_Jorge-002_%2817133102915%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-14T00:08:25+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:26_-_Seu_Jorge-002_(17133102915).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Seu Jorge"
- },
- {
-  "titulo": "Esposa de guitarrista do The Killers pula de janela com bebê após ter casa invadida nos EUA Esposa de guitarrista do The Killers pula de janela com bebê após ter casa invadida nos EUA (Reprodução/Instagram)",
-  "link": "https://hugogloss.uol.com.br/famosos/esposa-guitarrista-the-killers/",
-  "trecho": "Emilie Keuning, esposa do guitarrista Dave Keuning, ainda atualizou o seu estado de saúde e o da filha de apenas 3 meses O post Esposa de guitarrista do The Killers pula de janela com bebê após ter casa invadida nos EUA…",
-  "credito": "",
-  "fonte": "Hugo Gloss",
-  "categoria": "virais",
-  "imagem": "",
-  "data": "2026-12-14T00:08:13+00:00"
- },
- {
-  "titulo": "Ticiane Pinheiro exalta elasticidade da mãe e recorda tentativa de fazer aula com ela: 'Fiquei com labirintite'",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/ticiane-pinheiro-exalta-elasticidade-da-mae-e-recorda-tentativa-de-fazer-aula-com-ela-fiquei-com-labirintite.ghtml",
-  "trecho": "Ticiane Pinheiro revela para quem está torcendo na final e entrega bastidores da família Ticiane Pinheiro não chegou à final do Dança dos Famosos, mas pode se considerar vitoriosa, afinal, para quem afirma não ter tanta…",
-  "credito": "Foto: Gerardo Lazzari from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/51/2013_Ticiane_Pinheiro_%28cropped%2902.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-14T00:04:15+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:2013_Ticiane_Pinheiro_(cropped)02.JPG",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Ticiane Pinheiro"
- },
- {
-  "titulo": "Dança dos Famosos 2026: relembre os vencedores de todas as temporadas",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/noticia/danca-dos-famosos-2026-relembre-os-vencedores-de-todas-as-temporadas.ghtml",
-  "trecho": "Mell vence o Dança dos Famosos 2026 por 1 décimo Mell Muzzillo e Dani Norton são os grandes vencedores do Dança dos Famosos 2026! 🏆 Após uma noite de apresentações de tango e samba, a dupla conquistou o título da…",
-  "credito": "",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "dance competition trophy stage"
- },
- {
-  "titulo": "Mell Muzzillo vence Dança dos Famosos 12 anos depois do noivo, Marcello Melo Jr. ganhar competição",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/noticia/mell-muzzillo-vence-danca-dos-famosos-12-anos-depois-do-noivo-marcelo-mello-jr.ghtml",
-  "trecho": "Mell Muzzillo vence o Dança dos Famosos 2026 por 1 décimo Grande campeã da edição de 2026 do Dança dos Famossos, Mell Muzzillo contou com a torcida fervorosa do noivo, o ator Marcello Melo Jr.. A presença e apoio dele…",
-  "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mell_Muzzillo_-_Big_Show_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Mell_Muzzillo_-_Big_Show_2026.png",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Mell Muzzillo"
- },
- {
-  "titulo": "Mell Muzzillo e Dani Norton vencem o Dança dos Famosos 2026: veja tudo o que rolou!",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/mell-muzzillo-e-dani-norton-e-vencem-o-danca-dos-famosos-2026-veja-tudo-o-que-rolou.ghtml",
-  "trecho": "Mell vence o Dança dos Famosos 2026 por 1 décimo Mell Muzzillo e Dani Norton são os grandes vencedores do Dança dos Famosos 2026! 🏆 Após uma noite de apresentações de tango e samba, a dupla conquistou o título da…",
-  "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mell_Muzzillo_-_Big_Show_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "dance competition winners confetti",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Mell_Muzzillo_-_Big_Show_2026.png",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Mell Muzzillo"
- },
- {
-  "titulo": "Italo Ferreira leva filho de um ano para surfar no Havaí: 'Primeira onda'",
-  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/italo-ferreira-leva-filho-de-um-ano-para-surfar-no-havai-primeira-onda.ghtml",
-  "trecho": "Italo Ferreira, de 32 anos, e a esposa, Sofia Larocca, de 29 anos, resolveram celebrar o primeiro aniversário do filho, Martin, de uma forma especial no Havaí. Em uma prancha guiada pelo surfista, o menino encarou sua…",
-  "credito": "",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "surfer child waves Hawaii"
- },
- {
-  "titulo": "Margareth Serrão ganha parabéns de ex-sogra de Virginia Fonseca: 'Pode contar comigo sempre'",
-  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/margareth-serrao-ganha-parabens-de-ex-sogra-de-virginia-fonseca-pode-contar-comigo-sempre.ghtml",
-  "trecho": "Margareth Serrão ganhou uma homenagem especial pelo seu aniversário de 61 anos. A mãe de Virginia Fonseca, de 27 anos, foi elogiada pela ex-sogra da influenciadora, a mãe do cantor Zé Felipe, de 28 anos, Poliana Rocha…",
-  "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS_02_(cropped).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Virginia Fonseca"
- },
- {
-  "titulo": "Leonardo rouba talher de restaurante e coloca na bolsa de Poliana Rocha: 'Que vergonha'",
-  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/leonardo-rouba-faca-e-restaurante-e-coloca-em-bolsa-de-poliana-rocha-que-vergonha.ghtml",
-  "trecho": "Poliana Rocha contou que o marido, Leonardo, estava incontrolável neste domingo (13). Após mostrar o cantor, de 63 anos, girando o volante de um lado para o outro rapidamente enquanto dirigia, a influenciadora, de 50…",
-  "credito": "",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "stolen restaurant cutlery handbag"
- },
- {
-  "titulo": "Dança dos Famosos 2026: veja tudo que rolou na final!",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/playlist/danca-dos-famosos-2026-veja-tudo-que-rolou-na-final.ghtml",
-  "trecho": "",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "dance show final stage lights",
-  "vetadas": [
-   "https://live.staticflickr.com/6149/5988410683_7cb63a735e_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/32/54614865_6a42ccc81e_b.jpg",
-  "credito": "Foto: jurvetson / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/44124348109@N01/54614865",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Dança dos Famosos 2026: Marcello Melo Jr. se emociona com apresentação de Mell Muzzillo na Final",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/danca-dos-famosos-2026-marcello-melo-jr-se-emociona-com-apresentacao-de-mell-muzzillo-na-final.ghtml",
-  "trecho": "Marcelo Mello Jr. se emociona com apresentação de Mel Muzillo na final do Dança dos Famosos Durante a temporada do Dança dos Famosos 2026, Marcello Melo Jr. marcou presença no palco do Domingão com Huck para prestigiar…",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "dance performance stage spotlight",
-  "vetadas": [
-   "https://live.staticflickr.com/3302/5721570854_338ac38679_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/1354/605984800_7b917dec07_b.jpg",
-  "credito": "Foto: Lisa Padilla / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/43885961@N00/605984800",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Deborah Secco diz que maternidade influenciou na decisão de evitar cenas picantes: 'Dói mais'",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/deborah-secco-diz-que-maternidade-influenciou-na-decisao-de-evitar-cenas-picantes-doi-mais.ghtml",
-  "trecho": "Deborah Secco fala sobre Bruna Surfistinha 2 O ano de 2027 promete ser de realizações para Deborah Secco: além de o casamento com o produtor musical, Dudu Borges, ela está na contagem regressiva para a estreia de \"Bruna…",
-  "credito": "Foto: Arezzo Brasil - YouTube / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/24/Arezzo_Inverno_2020_por_Deborah_Secco_-_28.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-14T00:02:53.878541+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Arezzo_Inverno_2020_por_Deborah_Secco_-_28.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Deborah Secco"
- },
- {
-  "titulo": "Virginia Fonseca se derrete por Cesar Ramos: 'A cada entrevista gosto mais'",
-  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/virginia-fonseca-se-declara-para-cesar-ramos-apos-declaracao-do-piloto-a-cada-entrevista-parece-que-gosto-mais.ghtml",
-  "trecho": "Virginia Fonseca se declarou para Cesar Ramos após entrevista do piloto ao Portal Leo Dias neste domingo (13). A influenciadora, de 27 anos, e o piloto, de 37 anos, estão se conhecendo melhor. Ela comentou que, a cada…",
-  "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-13T23:57:54+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS_02_(cropped).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Virginia Fonseca"
- },
- {
-  "titulo": "Mell Muzzillo vence a Dança dos Famosos 2026: 'Qualquer vitória nunca é só minha. É um coletivo'",
-  "link": "https://www.terra.com.br/diversao/tv/mell-muzzillo-vence-a-danca-dos-famosos-2026-qualquer-vitoria-nunca-e-so-minha-e-um-coletivo,c14a6b55596a59a1e82512eda9263720sp0f3a23.html",
-  "trecho": "A atriz Mell Muzzillo, junto ao professor Dani Norton, venceu a edição da Dança dos Famosos ...",
-  "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mell_Muzzillo_-_Big_Show_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T23:51:39+00:00",
-  "busca_imagem": "dance competition trophy stage",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Mell_Muzzillo_-_Big_Show_2026.png",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Mell Muzzillo"
- },
- {
-  "titulo": "Dança dos Famosos: Luciano Huck faz balanço do quadro, revela eliminação que mais o surpreendeu e fala sobre talento da filha",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/noticia/danca-dos-famosos-luciano-huck-faz-balanco-do-quadro-revela-eliminacao-que-mais-o-surpreendeu-e-fala-sobre-talento-da-filha.ghtml",
-  "trecho": "Huck elege a eliminação mais surpreendente e revela qual famoso sonha em ver no Dança O Dança dos Famosos 2026 chega ao fim neste domingo (13), no Domingão com Huck, após uma temporada marcada disputas acirradas. ✅…",
-  "credito": "Foto: Romério Cunha / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luciano_Huck_in_April_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T23:50:24+00:00",
-  "busca_imagem": "television show host studio",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Luciano_Huck_in_April_2019.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Luciano Huck"
- },
- {
-  "titulo": "Luto: Reinaldo Gottino coloca Brasil para chorar com morte de cantora brasileira",
-  "link": "https://tvfoco.uai.com.br/luto-gottino-coloca-brasil-para-chorar-com-morte-de-cantora/",
-  "trecho": "Cantora do interior paulista foi encontrada inconsciente em Lupércio (SP), e a Polícia Civil investiga o caso como morte suspeita O domingo (13) começou com uma notícia triste para quem acompanha a música sertaneja no…",
-  "credito": "Foto: Luciana Liviero / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "OTV Foco",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/10/Reinaldo_Gottino.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T23:50:23+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Reinaldo_Gottino.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Reinaldo Gottino"
- },
- {
-  "titulo": "Lucas Guedez fala sobre romance de Virginia Fonseca com piloto",
-  "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/lucas-guedez-fala-sobre-romance-de-virginia-fonseca-com-piloto.ghtml",
-  "trecho": "Lucas Guedez, de 31 anos, conversou com a Quem neste domingo (13), nos bastidores do Dança dos Famosos, onde participa de uma apresentação dos eliminados na grande final da competição do Domingão com Huck. O…",
-  "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-13T23:47:15+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS_02_(cropped).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Virginia Fonseca"
- },
- {
-  "titulo": "Lucas Guedez abre o jogo sobre affair de Virginia com piloto e torcida por volta com Zé Felipe",
-  "link": "https://gshow.globo.com/tv/domingao-com-huck/danca-dos-famosos/2026/noticia/lucas-guedez-revela-se-aprova-affair-de-virginia-com-piloto-e-fala-sobre-ze-felipe.ghtml",
-  "trecho": "ez abriu o jogo sobre a vida amorosa de Virginia Fonseca nos bastidores da final do Dança dos Famosos, neste domingo (13). Em…",
-  "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T23:46:53+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_(Z%C3%A9_Felipe).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Zé Felipe"
- },
- {
-  "titulo": "Menino com 2% da visão registra oito recordes mundiais de corrida aos 8 anos, ainda sem ratificação: o que são as provas e como a história começou",
-  "link": "https://catracalivre.com.br/noticias/menino-2-visao-registra-oito-recordes-mundiais-corrida/",
-  "trecho": "Menino britânico de 8 anos com 2% da visão corre 400 m a 2 km com guia e diz ter oito recordes mundiais. Entenda as provas e a ratificação. O post Menino com 2% da visão registra oito recordes mundiais de corrida aos 8…",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "data": "2026-12-13T23:44:00+00:00",
-  "busca_imagem": "child running track medal",
-  "vetadas": [
-   "https://live.staticflickr.com/3899/14999981512_c22784d51e_b.jpg"
-  ],
-  "imagem": ""
- },
- {
-  "titulo": "Saiba quem venceu a edição de 2026 do 'Dança dos Famosos'",
-  "link": "https://www.terra.com.br/diversao/tv/saiba-quem-venceu-a-edicao-de-2026-do-danca-dos-famosos,80107876889f04f544f371be1151adc538qnjwjs.html",
-  "trecho": "A temporada 2026 do Dança dos Famosos terminou com uma disputa decidida por uma diferença mínima ...",
-  "credito": "",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "",
-  "data": "2026-12-13T23:43:55+00:00",
-  "busca_imagem": "dance trophy stage"
- },
- {
-  "titulo": "Beleza Real em dose dupla! Paolla Oliveira de microvestido com transparência e Iza com look ousado agitam ensaio de rua para o Carnaval 2027",
-  "link": "https://www.terra.com.br/diversao/carnaval/beleza-real-em-dose-dupla-paolla-oliveira-de-microvestido-com-transparencia-e-iza-com-look-ousado-agitam-ensaio-de-rua-para-o-carnaval-2027,e0d72272b24e6fb3091f50e6f2837948kgtmka7p.html",
-  "trecho": "A Imperatriz Leopoldinense está bem servida de Rainhas! Paolla Oliveira, Rainha de Bateria para ...",
-  "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-13T23:43:55+00:00",
-  "busca_imagem": "street carnival costume",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Paolla_Oliveira.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Paolla Oliveira"
- },
- {
-  "titulo": "Artur, Calleri, Ferreirinha, Lucas Ramon, Pedro Lima, Lucca, Luciano, Marcos Antônio, Iago, Bobadilla, Enzo Díaz, Lucas Moura, Pablo Maia e Tetê: os 14 jogadores do São Paulo com mais dribles errados em 2026",
-  "link": "https://www.terra.com.br/esportes/sao-paulo/artur-calleri-ferreirinha-lucas-ramon-pedro-lima-lucca-luciano-marcos-antonio-iago-bobadilla-enzo-diaz-lucas-moura-pablo-maia-e-tete-os-14-jogadores-do-sao-paulo-com-mais-dribles-errados-em-2026,2f65d76595a9cfa0ce60b9e866ce146creglbw85.html",
-  "trecho": "",
-  "fonte": "Terra",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:40:00+00:00",
-  "em_alta": "são paulo futebol clube · 2000+ buscas",
-  "busca_imagem": "soccer players dribbling field",
-  "vetadas": [
-   "https://live.staticflickr.com/6164/6205185243_6ce3a82eb2_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/4067/4586580044_114837d459_b.jpg",
-  "credito": "Foto: terren in Virginia / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/8136496@N05/4586580044",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Roger Machado é internado e passa por cateterismo após mal-estar",
-  "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/13/roger-machado-passa-por-cateterismo-e-deve-ter-alta-na-terca.ghtm",
-  "trecho": "",
-  "fonte": "UOL",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:40:00+00:00",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Roger_Machado.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "em_alta": "roger machado · 200+ buscas",
-  "busca_imagem": "hospital cardiology room",
-  "credito": "Foto: Copa do Nordeste / CC BY 3.0, via Wikimedia Commons",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Roger_Machado.png",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Roger Machado"
- },
- {
-  "titulo": "KSCERATO supera desempenho de coldzera em Columbus 2016",
-  "link": "https://www.dust2.com.br/noticias/80995/kscerato-supera-desempenho-de-coldzera-em-columbus-2016",
-  "trecho": "",
-  "fonte": "Dust2",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:40:00+00:00",
-  "em_alta": "coldzera · 100+ buscas",
-  "busca_imagem": "esports tournament arena",
-  "vetadas": [
-   "https://live.staticflickr.com/4014/4712854723_ec3315f8a4_b.jpg"
-  ],
-  "imagem": ""
- },
- {
-  "titulo": "Clara Moneke lamenta morte do pai e faz promessa comovente nas redes sociais",
-  "link": "https://www.terra.com.br/diversao/gente/clara-moneke-lamenta-morte-do-pai-e-faz-promessa-comovente-nas-redes-sociais,65f7e94d77dad69452b4005d0d5c84ff0e75ct1j.html",
-  "trecho": "A atriz Clara Moneke compartilhou com seus seguidores uma notícia dolorosa neste domingo (13 de ...",
-  "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Clara_Moneke_2024.jpg/1280px-Clara_Moneke_2024.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-13T23:33:26+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Clara_Moneke_2024.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Clara Moneke"
- },
- {
-  "titulo": "Vinicius Drumond se mudou e dispensou escolta semanas antes de ser morto",
-  "link": "https://vejario.abril.com.br/cidade/vinicius-drumond-se-mudou/",
-  "trecho": "",
-  "fonte": "VEJA RIO",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:30:00+00:00",
-  "imagem": "",
-  "em_alta": "bicheiro · 200+ buscas",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Paulinho recebe convite para trocar Cruzeiro por seleção e ganha prazo para decidir futuro",
-  "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17637335/paulinho-cruzeiro-selecao-convite-prazo-decidir-futuro",
-  "trecho": "",
-  "fonte": "ESPN Brasil",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:30:00+00:00",
-  "em_alta": "paulinho · 200+ buscas",
-  "busca_imagem": "soccer player national team jersey",
-  "vetadas": [
-   "https://live.staticflickr.com/2944/15156835830_13ce933ee6_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/2943/15320505526_06b78ce8b3_b.jpg",
-  "credito": "Foto: US Embassy Canada / domínio público",
-  "credito_link": "https://www.flickr.com/photos/38144472@N04/15320505526",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Giullia Buscacio aposta em look cravejado de pedrarias para ensaio da Vila Isabel",
-  "link": "https://gshow.globo.com/carnaval/2027/noticia/giullia-buscacio-aposta-em-look-cravejado-de-pedrarias-para-ensaio-da-vila-isabel.ghtml",
-  "trecho": "Giullia Buscacio posa com look repleto de flores para minidesfile da Vila Isabel Giullia Buscacio já está no clima do Carnaval 2027! Neste domingo (13), a atriz marcou presença no Morro dos Macacos, na Zona Norte do Rio…",
-  "credito": "Foto: Portal ArteBlitz - YouTube / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Entrevista_-_Giullia_Buscacio_03.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T23:29:35+00:00",
-  "busca_imagem": "carnival samba costume rhinestones",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Entrevista_-_Giullia_Buscacio_03.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Giullia Buscacio"
- },
- {
-  "titulo": "Aprovado no ITA e no IME aos 17 anos: como funcionam os dois vestibulares e como estudar para eles",
-  "link": "https://catracalivre.com.br/noticias/aprovado-ita-ime-17-anos-funcionam-dois-vestibulares/",
-  "trecho": "ITA e IME têm provas longas, notas mínimas e segunda fase discursiva. Veja como funcionam os vestibulares e como organizar os estudos para eles. O post Aprovado no ITA e no IME aos 17 anos: como funcionam os dois…",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "data": "2026-12-13T23:24:00+00:00",
-  "busca_imagem": "university entrance exam students",
-  "vetadas": [
-   "https://live.staticflickr.com/3129/2558034679_94fa1061d1_b.jpg"
-  ],
-  "imagem": ""
- },
- {
-  "titulo": "VÍDEO: Acidente entre carro e ambulância deixa três feridos no Centro de Uberlândia",
-  "link": "https://diariodeuberlandia.com.br/noticia/42093/video-acidente-entre-carro-e-ambulancia-deixa-tres-feridos-no-centro-de-uberlandia",
-  "trecho": "",
-  "fonte": "Diário de Uberlândia",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:20:00+00:00",
-  "em_alta": "ambulância · 500+ buscas",
-  "busca_imagem": "ambulance car collision street",
-  "vetadas": [
-   "https://live.staticflickr.com/2551/4122478251_a918e274d0_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/5310/5564327946_2effcfb185_b.jpg",
-  "credito": "Foto: Highway Patrol Images / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/34236324@N05/5564327946",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Pista de acesso aos estacionamentos do Shopping Barra é interditada após piso ceder",
-  "link": "https://www.correio24horas.com.br/salvador/pista-de-acesso-aos-estacionamentos-do-shopping-barra-e-interditada-apos-piso-ceder-1226",
-  "trecho": "",
-  "fonte": "Jornal Correio",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:20:00+00:00",
-  "em_alta": "shopping barra · 200+ buscas",
-  "busca_imagem": "shopping mall parking lot",
-  "vetadas": [
-   "https://live.staticflickr.com/2097/2533894890_5d59a3f4c7_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/2339/2473665924_c973a057dd_b.jpg",
-  "credito": "Foto: kevin dooley / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/12836528@N00/2473665924",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Amor do público vira provocação no jogo: Bošković reage à postura do fã de vôlei no Brasil",
-  "link": "https://noataque.com.br/volei/mundial-de-clubes-de-volei/noticia/2026/12/11/amor-do-publico-vira-provocacao-no-jogo-boskovic-reage-a-postura-do-fa-de-volei-no-brasil/",
-  "trecho": "",
-  "fonte": "No Ataque",
-  "categoria": "em-alta",
-  "data": "2026-12-13T23:20:00+00:00",
-  "em_alta": "boskovic · 200+ buscas",
-  "busca_imagem": "volleyball stadium crowd",
-  "vetadas": [
-   "https://live.staticflickr.com/2506/3761993417_63cddaf6fa_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/4017/4690328652_872f92daf8_b.jpg",
-  "credito": "Foto: US Army Africa / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/36281822@N08/4690328652",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Carlinhos de Jesus rebate Ana Botafogo após avaliação na 'Dança dos Famosos': 'Discordar'",
-  "link": "https://www.terra.com.br/diversao/tv/carlinhos-de-jesus-rebate-ana-botafogo-apos-avaliacao-na-danca-dos-famosos-discordar,8c241c01c6512b685170c9d8a2189e92rfj3qhyh.html",
-  "trecho": "Na noite deste domingo (13), durante a final da Dança dos Famosos, quadro do Domingão com Huck, ...",
-  "credito": "Foto: Raphael David/Agência Brasil / CC BY 3.0 br, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Desfile_de_carnaval_na_Sapuca%C3%AD_08.jpg/1280px-Desfile_de_carnaval_na_Sapuca%C3%AD_08.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-13T23:16:55+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Desfile_de_carnaval_na_Sapuca%C3%AD_08.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Carlinhos de Jesus"
- },
- {
-  "titulo": "Ex-BBBs Renata Saldanha e Maike Allan se casam; vestido tem referências à cultura cearense",
-  "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/ex-bbbs-renata-saldanha-e-maike-allan-se-casam-vestido-tem-referencias-a-cultura-cearense.ghtml",
-  "trecho": "Renata Saldanha aposta em vestido com referências cearenses para casamento com Maike Allan Renata Saldanha e Maike Allan se casaram, neste domingo (13), em uma cerimônia em Fortaleza, no Ceará. O casal, que se conheceu…",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "data": "2026-12-13T23:09:02+00:00",
-  "busca_imagem": "wedding dress embroidery",
-  "vetadas": [
-   "https://live.staticflickr.com/7351/16233513400_c6bf044cc6_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/4123/4909326921_e409612d3e_b.jpg",
-  "credito": "Foto: RubyGoes / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/61997808@N00/4909326921",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Esposa de guitarrista revela fuga desesperada com bebê de dois meses após invasão",
-  "link": "https://www.terra.com.br/diversao/gente/esposa-de-guitarrista-revela-fuga-desesperada-com-bebe-de-dois-meses-apos-invasao,23ccfab91281286ea2a26464f45763a2zsvh3r1t.html",
-  "trecho": "Uma situação de extremo perigo dentro de casa levou Emilie Keuning, esposa de Dave Keuning, ...",
-  "credito": "",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "",
-  "data": "2026-12-13T23:06:46+00:00",
-  "busca_imagem": "baby stroller escape"
- },
- {
-  "titulo": "Cachorra cria novo recorde para o Guinness: o animal que consegue colocar mais prendedores no varal",
-  "link": "https://super.abril.com.br/mundo-estranho/cachorra-cria-novo-recorde-para-o-guinness-o-animal-que-consegue-colocar-mais-prendedores-no-varal/",
-  "trecho": "A labradora Java mora nos EUA e é especialista em truques: sabe realizar mais de 200 comandos. Confira.",
-  "credito": "",
-  "fonte": "Superinteressante",
-  "categoria": "curiosidades",
-  "imagem": "",
-  "data": "2026-12-13T23:05:43+00:00"
- },
- {
-  "titulo": "Supermercados fechados aos domingos e com novo horário nos dias de semana: o que muda para quem compra e para quem trabalha",
-  "link": "https://catracalivre.com.br/noticias/supermercados-fechados-domingos-novo-horario-dias-semana-muda/",
-  "trecho": "Supermercados do Espírito Santo fecham aos domingos de 1º/11/2026 a 31/10/2027, com exceções. Veja a regra, os domingos liberados e a escala 5x2. O post Supermercados fechados aos domingos e com novo horário nos dias de…",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "data": "2026-12-13T23:04:00+00:00",
-  "busca_imagem": "supermarket store shelves",
-  "vetadas": [
-   "https://live.staticflickr.com/65535/49505410793_796d846fe4_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/7273/6987483282_b845873132_b.jpg",
-  "credito": "Foto: waitscm / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/78341140@N00/6987483282",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Virginia Fonseca faz declaração sobre Cesar Ramos após entrevista do piloto",
-  "link": "https://www.terra.com.br/diversao/gente/virginia-fonseca-faz-declaracao-sobre-cesar-ramos-apos-entrevista-do-piloto,3a08091c53747e426f10e167a624931dr5dxthdn.html",
-  "trecho": "O romance em fase de aproximação entre Virginia Fonseca e Cesar Ramos ganhou mais um capítulo ...",
-  "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-13T23:00:07+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Virginia_Fonseca_na_CPI_das_BETS_02_(cropped).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Virginia Fonseca"
- },
- {
-  "titulo": "O verão está chegando: 5 looks com biquíni para usar dentro e fora da praia",
-  "link": "https://tvfoco.uai.com.br/verao-chegando-5-looks-com-biquini-para-usar-na-praia/",
-  "trecho": "Com só duas peças, o look com biquíni resolve o pós-praia com conforto e elegância e ainda funciona longe do mar Todo verão, a cena se repete. O dia de praia termina, alguém sugere um almoço ou um passeio pela orla, e…",
-  "credito": "",
-  "fonte": "OTV Foco",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-13T22:47:25+00:00"
- },
- {
-  "titulo": "Thássia Naves anuncia gravidez de segundo filho",
-  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/thassia-naves-anuncia-gravidez-de-segundo-filho.ghtml",
-  "trecho": "Thássia Naves, de 37 anos, está grávida do segundo filho. A influenciadora anunciou a novidade neste domingo (13) em um post conjunto com o marido, Artur Attie, com quem tem Joaquim. Em um vídeo, ela aparece mostrando o…",
-  "credito": "",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-13T22:46:22+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Mick Jagger se veste de mulher e interpreta avó de Jesus em esquete de Natal",
-  "link": "https://www.terra.com.br/diversao/gente/mick-jagger-se-veste-de-mulher-e-interpreta-avo-de-jesus-em-esquete-de-natal,de4855b38f7184ba6c26b4ee22b2571euwt1v3lt.html",
-  "trecho": "Mick Jagger, vocalista dos Rolling Stones, surpreendeu o público ao aparecer vestido de mulher ...",
-  "credito": "Foto: Raph_PH / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "ultimas",
-  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg/1280px-RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "data": "2026-12-13T22:46:00+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Mick Jagger"
- },
- {
-  "titulo": "Grávida, campeã do 'BBB 25' Renata Saldanha usa vestido de noiva artesanal em casamento com Maike Allan: 'O Ceará costurado em mim'",
-  "link": "https://www.terra.com.br/diversao/tv/reality-shows/gravida-campea-do-bbb-25-renata-saldanha-usa-vestido-de-noiva-artesanal-em-casamento-com-maike-allan-o-ceara-costurado-em-mim,25ca14acf139a72e7127f1280423cba3zxqtilqb.html",
-  "trecho": "Ex-participantes do \"BBB 25\", Renata Saldanha e Maike Allan se conheceram no confinamento do ...",
-  "fonte": "Terra",
-  "categoria": "televisao",
-  "data": "2026-12-13T22:43:26+00:00",
-  "busca_imagem": "wedding dress lace",
-  "vetadas": [
-   "https://live.staticflickr.com/3279/2568105249_15720d081f_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/4018/4703922075_671b5e06e2_b.jpg",
-  "credito": "Foto: Beverly & Pack / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/10101046@N06/4703922075",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Xuxa faz revelação sobre Junno Andrade e Luciano Huck entrega presente ao vivo no 'Domingão'",
-  "link": "https://www.terra.com.br/diversao/tv/xuxa-faz-revelacao-sobre-junno-andrade-e-luciano-huck-entrega-presente-ao-vivo-no-domingao,1347d018818ffb316fcad395f8592765aopu9m1y.html",
-  "trecho": "Neste domingo (13), Junno Andrade, um dos participantes da atual temporada da Dança dos Famosos, ...",
-  "credito": "Foto: Romério Cunha / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Terra",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luciano_Huck_in_April_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T22:41:43+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Luciano_Huck_in_April_2019.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Luciano Huck"
- },
- {
-  "titulo": "Como Maju Coutinho conheceu o marido? Eles estão juntos desde o ano 2000",
-  "link": "https://caras.com.br/atualidades/como-maju-coutinho-conheceu-o-marido-eles-estao-juntos-desde-o-ano-2000.phtml",
-  "trecho": "Grávida pela primeira vez, Maju Coutinho conta a história de como conheceu o marido em uma fila. Saiba os detalhes O post Como Maju Coutinho conheceu o marido? Eles estão juntos desde o ano 2000 apareceu primeiro em…",
-  "credito": "",
-  "fonte": "Caras",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-13T22:38:27+00:00"
- },
- {
-  "titulo": "Ticiane Pinheiro fala sobre aprovação de Rafaella Justus em faculdade no exterior e revela data de mudança",
-  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/ticiane-pinheiro-celebra-ao-saber-que-rafaella-justus-foi-aprovada-em-faculdade-no-exterior.ghtml",
-  "trecho": "Ticiane Pinheiro comemorou em entrevista à Quem, neste domingo (13), nos bastidores do Dança dos Famosos, a aprovação da filha Rafaella Justus em uma faculdade no exterior no curso de Comunicação e Marketing. A…",
-  "credito": "Foto: Gerardo Lazzari from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/51/2013_Ticiane_Pinheiro_%28cropped%2902.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T22:34:12+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:2013_Ticiane_Pinheiro_(cropped)02.JPG",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Ticiane Pinheiro"
- },
- {
-  "titulo": "Rafaella Justus explica motivo de não ter contado sobre aprovação em faculdade no exterior nem para amigas",
-  "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/rafaella-justus-explica-motivo-de-nao-ter-contado-sobre-aprovacao-em-faculdade-no-exterior-nem-para-amigas.ghtml",
-  "trecho": "Rafaella Justus, de 17 anos, contou em seu Instagram que guardou segredo sobre a sua aprovação em uma faculdade no exterior de Comunicação e Marketing. A filha de Ticiane Pinheiro e Roberto Justus, que teve a novidade…",
-  "credito": "",
-  "fonte": "Quem",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-13T22:34:08+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Alongamento ao acordar: 5 movimentos de 5 minutos para soltar as costas antes de sair da cama",
-  "link": "https://catracalivre.com.br/saude-bem-estar/alongamento-acordar-5-movimentos-5-minutos-soltar-costas/",
-  "trecho": "Alongamento ao acordar em 5 minutos: gato-vaca, joelhos ao peito, rotação de tronco e mais. Veja como fazer e quando procurar um profissional. O post Alongamento ao acordar: 5 movimentos de 5 minutos para soltar as…",
-  "credito": "",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "imagem": "",
-  "data": "2026-12-13T22:24:00+00:00",
-  "busca_imagem": "stretching exercise bedroom morning"
- },
- {
-  "titulo": "‘Dança dos Famosos’: Saiba qual é o valor do prêmio dado para o vencedor",
-  "link": "https://contigo.com.br/noticias/tv/danca-dos-famosos-saiba-qual-e-o-valor-do-premio-dado-para-o-vencedor.phtml",
-  "trecho": "VALE A PENA? Saiba o que o vencedor da DANÇA DOS FAMOSOS leva para casa O post ‘Dança dos Famosos’: Saiba qual é o valor do prêmio dado para o vencedor apareceu primeiro em Contigo! .",
-  "fonte": "Contigo",
-  "categoria": "celebridades",
-  "data": "2026-12-13T22:11:32+00:00",
-  "busca_imagem": "dance trophy award",
-  "vetadas": [
-   "https://live.staticflickr.com/1362/540558437_0f10f4782c_b.jpg"
-  ],
-  "imagem": ""
- },
- {
-  "titulo": "De Bruna Biancardi a Sasha Meneghel: veja as famosas que anunciaram gravidez em 2026",
-  "link": "https://caras.com.br/atualidades/de-bruna-biancardi-a-sasha-meneghel-veja-as-famosas-que-anunciaram-gravidez-em-2026.phtml",
-  "trecho": "De futuras mamães de primeira viagem a famosas que aumentaram a família, relembre as celebridades que anunciaram a chegada de um bebê neste ano O post De Bruna Biancardi a Sasha Meneghel: veja as famosas que anunciaram…",
-  "credito": "Foto: Arezzo Brasil - YouTube / CC BY 3.0, via Wikimedia Commons",
-  "fonte": "Caras",
-  "categoria": "celebridades",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Arezzo_Inverno_2019_com_Sasha_Meneghel_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T22:09:24+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Arezzo_Inverno_2019_com_Sasha_Meneghel_02.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Sasha Meneghel"
- },
- {
-  "titulo": "Aos 33 anos, atriz cultiva uvas, café e cúrcuma em fazenda no interior de SP que foi cenário de seu casamento",
-  "link": "https://caras.com.br/casa-dos-famosos/aos-33-anos-atriz-cultiva-uvas-cafe-e-curcuma-em-fazenda-no-interior-de-sp-que-foi-cenario-de-seu-casamento.phtml",
-  "trecho": "Em São João da Boa Vista, Giovanna Lancellotti concilia a carreira de atriz com o acompanhamento da vinícola que leva o sobrenome da família O post Aos 33 anos, atriz cultiva uvas, café e cúrcuma em fazenda no interior…",
-  "credito": "Foto: tribp / CC BY 2.0",
-  "fonte": "Caras",
-  "categoria": "celebridades",
-  "imagem": "https://live.staticflickr.com/8440/8011959622_00580844ba_b.jpg",
-  "data": "2026-12-13T22:04:01+00:00",
-  "busca_imagem": "grape vineyard farm",
-  "credito_link": "https://www.flickr.com/photos/82088316@N05/8011959622",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Praia a cerca de 2 horas de São Paulo conquista prêmio internacional pelo 17º ano seguido: o que o selo exige e como é a praia",
-  "link": "https://catracalivre.com.br/noticias/praia-cerca-2-horas-sao-paulo-conquista-premio/",
-  "trecho": "A Praia do Tombo, no Guarujá, chega ao 17º ano seguido com a Bandeira Azul. Veja os 34 critérios do selo, como é a praia e como chegar. O post Praia a cerca de 2 horas de São Paulo conquista prêmio internacional pelo…",
-  "credito": "Foto: JackPeasePhotography / CC BY 2.0",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/3754/33343058566_e7d5f18755_b.jpg",
-  "data": "2026-12-13T22:04:00+00:00",
-  "busca_imagem": "beach aerial view coast",
-  "credito_link": "https://www.flickr.com/photos/76253421@N04/33343058566",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Professora grávida da ‘Dança dos Famosos’ que causou climão reaparece na final e Luciano Huck se manifesta",
-  "link": "https://contigo.com.br/noticias/tv/professora-gravida-da-danca-dos-famosos-que-causou-climao-reaparece-na-final-e-luciano-huck-se-manifesta.phtml",
-  "trecho": "FOI TENSO? Professora da Dança dos Famosos que está grávida reaparece depois de textão que foi postado em rede social O post Professora grávida da ‘Dança dos Famosos’ que causou climão reaparece na final e Luciano Huck…",
-  "credito": "Foto: Romério Cunha / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Contigo",
-  "categoria": "celebridades",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luciano_Huck_in_April_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T21:53:55+00:00",
-  "busca_imagem": "",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Luciano_Huck_in_April_2019.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Luciano Huck"
- },
- {
-  "titulo": "‘A Fazenda 18’: Enquete aponta resultado histórico e mostra disputa acirrada na Roça B",
-  "link": "https://contigo.com.br/noticias/a-fazenda/a-fazenda-18-enquete-aponta-resultado-historico-e-mostra-disputa-acirrada.phtml",
-  "trecho": "Uma peoa dispara com mais de 70% e quatro brigam por décimos para não sair na reta final da 'A Fazenda 18' O post ‘A Fazenda 18’: Enquete aponta resultado histórico e mostra disputa acirrada na Roça B apareceu primeiro…",
-  "credito": "",
-  "fonte": "Contigo",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-13T21:44:25+00:00",
-  "busca_imagem": "reality show voting phone"
- },
- {
-  "titulo": "Polo norte magnético avança rumo à Sibéria: o que isso muda para bússolas, GPS e a navegação",
-  "link": "https://catracalivre.com.br/noticias/polo-norte-magnetico-avanca-rumo-siberia-isso-muda/",
-  "trecho": "O polo norte magnético segue em deriva pelo Ártico. Veja o que muda para bússolas, sistemas de navegação e para quem anda com mapa. O post Polo norte magnético avança rumo à Sibéria: o que isso muda para bússolas, GPS e…",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "data": "2026-12-13T21:44:00+00:00",
-  "busca_imagem": "compass magnetic north navigation",
-  "vetadas": [
-   "https://live.staticflickr.com/65535/47956397063_76d0bbc172_b.jpg"
-  ],
-  "imagem": "https://live.staticflickr.com/6155/6170496511_0a3b07b582_b.jpg",
-  "credito": "Foto: Walt Stoneburner / CC BY 2.0",
-  "credito_link": "https://www.flickr.com/photos/8404611@N06/6170496511",
-  "imagem_tipo": "banco"
- },
- {
-  "titulo": "Roupa de Deborah Secco na final da ‘Dança dos Famosos’ dá o que falar e vira assunto",
-  "link": "https://contigo.com.br/noticias/tv/roupa-de-deborah-secco-na-final-da-danca-dos-famosos-da-o-que-falar-e-vira-assunto.phtml",
-  "trecho": "Atriz Deborah Secco rouba a cena com look poderoso ao ser anunciada como jurada artística na final da 'Dança dos Famosos' O post Roupa de Deborah Secco na final da ‘Dança dos Famosos’ dá o que falar e vira assunto…",
-  "credito": "",
-  "fonte": "Contigo",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-13T21:42:40+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Grisalhos e irreconhecíveis: Fotos revelam como estão os irmãos Cravinhos hoje",
-  "link": "https://tvfoco.uai.com.br/grisalhos-fotos-revelam-como-estao-os-irmaos-cravinhos-hoje/",
-  "trecho": "Os irmãos Cravinhos, que condenados juntos com Suzane Von Richthofen por um crime bárbaro, voltaram aos holofotes por conta da aparência. A repercussão do documentário Suzane von Richthofen: O que o Tempo Não Apaga…",
-  "credito": "",
-  "fonte": "OTV Foco",
-  "categoria": "televisao",
-  "imagem": "",
-  "data": "2026-12-13T21:32:08+00:00"
- },
- {
-  "titulo": "Em Família com Eliana tem choro de cantora, clone de Pablo, filha de Maria Beltrão fã de Eliana e três famílias na semifinal",
-  "link": "https://gshow.globo.com/tv/em-familia-com-eliana/noticia/em-familia-com-eliana-tem-choro-de-cantora-clone-de-pablo-filha-de-maria-beltrao-fa-de-eliana-e-tres-familias-na-semifinal.ghtml",
-  "trecho": "Pablo e Priscila Senna cantam ‘Não Me Faça Chorar’ Com Maria Beltrão, Luana Martau, Pablo e Priscila Senna no júri, o Em Família com Eliana chegou a uma etapa decisiva do “Show em Família” neste domingo (13). As quatro…",
-  "credito": "Foto: Superior Tribunal de Justiça STJ / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Gshow",
-  "categoria": "televisao",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f2/2023-06-22_Maria_Beltr%C3%A3o.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T21:31:21+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:2023-06-22_Maria_Beltr%C3%A3o.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Maria Beltrão"
- },
- {
-  "titulo": "Constrangeu? Luciano Huck provoca Ticiane Pinheiro por causa de Léo Foguete na final da ‘Dança dos Famosos’",
-  "link": "https://contigo.com.br/noticias/tv/constrangeu-luciano-huck-provoca-ticiane-pinheiro-por-causa-de-leo-foguete-na-final-da-danca-dos-famosos.phtml",
-  "trecho": "Apresentador Luciano Huck faz comentário ousado sobre o cantor Léo Foguete para a apresentadora Ticiane Pinheiro na final da 'Dança dos Famosos' O post Constrangeu? Luciano Huck provoca Ticiane Pinheiro por causa de Léo…",
-  "credito": "Foto: Romério Cunha / CC BY 2.0, via Wikimedia Commons",
-  "fonte": "Contigo",
-  "categoria": "celebridades",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/15/Luciano_Huck_in_April_2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "data": "2026-12-13T21:26:17+00:00",
-  "credito_link": "https://commons.wikimedia.org/wiki/File:Luciano_Huck_in_April_2019.jpg",
-  "imagem_tipo": "pessoa",
-  "pessoa": "Luciano Huck"
- },
- {
-  "titulo": "Professora faz revelação sobre Livinho e entrega segredo das notas 10 na ‘Dança dos Famosos’",
-  "link": "https://contigo.com.br/noticias/exclusivas/professora-faz-revelacao-sobre-livinho-e-entrega-segredo-das-notas-10-na-danca-dos-famosos.phtml",
-  "trecho": "Na contagem regressiva para final da Dança dos Famosos, Beatriz Feitosa revelou à Contigo! detalhes da parceria com Livinho O post Professora faz revelação sobre Livinho e entrega segredo das notas 10 na ‘Dança dos…",
-  "credito": "",
-  "fonte": "Contigo",
-  "categoria": "celebridades",
-  "imagem": "",
-  "data": "2026-12-13T21:15:20+00:00",
-  "busca_imagem": ""
- },
- {
-  "titulo": "Cabelo com química: como cuidar entre uma progressiva e outra para manter o brilho sem ressecar",
-  "link": "https://catracalivre.com.br/saude-bem-estar/cabelo-quimica-cuidar-entre-progressiva-outra-manter-brilho/",
-  "trecho": "Cabelo com química pede rotina simples entre uma progressiva e outra: intervalo entre retoques, lavagem do couro cabeludo, condicionador e menos calor. O post Cabelo com química: como cuidar entre uma progressiva e…",
-  "credito": "Foto: Jkrizni / CC BY 2.0",
-  "fonte": "Catraca Livre",
-  "categoria": "virais",
-  "imagem": "https://live.staticflickr.com/6157/6230821887_1b94b371cd_b.jpg",
-  "data": "2026-12-13T21:04:00+00:00",
-  "busca_imagem": "hair salon treatment brush",
-  "credito_link": "https://www.flickr.com/photos/42882844@N06/6230821887",
-  "imagem_tipo": "banco"
  }
 ]
