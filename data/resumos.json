@@ -23306,5 +23306,71 @@
  "https://gshow.globo.com/novelas/quem-ama-cuida/vem-por-ai/noticia/quem-ama-cuida-brigitte-bate-de-frente-com-pilar-e-sofre-nova-traicao-veja-de-quem.ghtml": {
   "recusado": true,
   "criado": "2026-12-18T18:19:46.055709+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/noticia/filho-de-erick-marmo-e-aprovado-na-faculdade-mit-nos-estados-unidos.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
+ },
+ "https://revistaquem.globo.com/entrevistas/noticia/2026/12/katy-perry-acena-para-fotografos-ao-chegar-para-ensaiar-na-marina-da-gloria.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
+ },
+ "https://revistagalileu.globo.com/saude/noticia/2026/12/a-historia-da-mulher-cujo-cerebro-hibernava-regularmente-durante-30-anos.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
+ },
+ "https://catracalivre.com.br/noticias/dick-van-dyke-chegou-101-anos-diz-treina/": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
+ },
+ "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/ex-bbb-tatiele-polyana-revela-procedimento-nos-gluteos-redondinho-pro-verao.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
+ },
+ "https://revistaquem.globo.com/viagem/noticia/2026/12/virginia-fonseca-abre-album-em-super-iate-de-280-milhoes.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/noticia/2026/12/incendio-atinge-cela-de-deolane-bezerra-e-influenciadora-e-levada-ao-hospital-diz-irma.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
+ },
+ "https://revistagalileu.globo.com/ciencia/noticia/2026/12/por-que-os-canions-submarinos-da-terra-estao-ameacados-segundo-relatorio.ghtml": {
+  "publicar": true,
+  "titulo": "Cânions submarinos da Terra estão ameaçados, aponta relatório da ONU",
+  "linha_fina": "Avaliação com mais de 600 cientistas vê pressão inédita sobre os oceanos e cobra que governos transformem decisões em ação concreta",
+  "paragrafos": [
+   "Em outubro deste ano, a Organização das Nações Unidas divulgou a Terceira Avaliação Mundial dos Oceanos, conhecida pela sigla WOA III. Segundo o documento, considerado o levantamento científico mais amplo sobre a condição ambiental dos mares, as alterações do clima e a ação humana colocam em risco áreas essenciais para a preservação da vida marinha, entre elas os cânions submarinos e as encostas dos continentes.",
+   "Para quem não acompanha o tema, os cânions são vales profundos esculpidos no fundo do mar, enquanto os taludes continentais são a parte inclinada que liga a plataforma continental ao leito oceânico profundo. São regiões de águas fundas que abrigam espécies variadas e que, por estarem distantes da superfície, costumam receber menos atenção do que os ambientes litorâneos.",
+   "De acordo com os mais de 600 cientistas que participaram da avaliação, os oceanos enfrentam uma pressão sem precedentes, e parte dos ecossistemas se aproxima de limites a partir dos quais as mudanças podem se tornar difíceis de reverter. Os pesquisadores apontaram como principais ameaças a atividade pesqueira, o descarte de dejetos humanos, o acúmulo de lixo e de plástico no mar e a visitação turística.",
+   "Um dos pontos destacados é que a recuperação dessas áreas profundas costuma ser bem mais lenta do que a de regiões rasas. Miquel Canals, pesquisador da Universidade de Barcelona, na Espanha, afirmou em comunicado que os impactos humanos alcançam esses locais mesmo estando longe da costa, e que a regeneração desses ambientes demora mais tempo.",
+   "O relatório também lembra que problemas identificados na edição anterior da avaliação, a WOA II, ainda não foram resolvidos até hoje. Para a equipe, o desafio agora é transformar em prática as medidas que os líderes de governos estabelecerem para amenizar a situação, já que a simples definição de metas não basta para reverter o quadro.",
+   "Outra dificuldade é a escassez de informações. Como grande parte dos cânions e dos taludes ainda permanece inexplorada, há poucos registros que acompanhem as transformações ao longo de anos, o que torna complicado avaliar com precisão o que mudou recentemente nesses lugares.",
+   "Por fim, os pesquisadores defendem que os estudos avancem com a combinação de tecnologias novas, mais fontes de financiamento e marcos regulatórios atualizados. A matéria não detalha cronograma nem medidas específicas, mas deixa claro que a falta de dados e de regras atualizadas segue como um entrave para a proteção dessas áreas."
+  ],
+  "tags": [
+   "cânions submarinos",
+   "oceanos",
+   "meio ambiente",
+   "ONU"
+  ],
+  "pessoa": "",
+  "busca_imagem": "underwater ocean canyon",
+  "categoria": "curiosidades",
+  "criado": "2026-12-18T22:21:31.461596+00:00",
+  "slug": "canions-submarinos-da-terra-estao-ameacados-aponta-relatorio-da-onu-2359f4",
+  "fonte": "Galileu",
+  "link": "https://revistagalileu.globo.com/ciencia/noticia/2026/12/por-que-os-canions-submarinos-da-terra-estao-ameacados-segundo-relatorio.ghtml",
+  "data": "2026-12-18T21:46:44+00:00",
+  "titulo_original": "Por que os cânions submarinos da Terra estão ameaçados, segundo relatório",
+  "post": null,
+  "imagem": "",
+  "credito": "",
+  "credito_link": "",
+  "em_alta": ""
+ },
+ "https://gshow.globo.com/novelas/la-na-minha-terra/capitulo/2026/12/18/videos-do-capitulo-de-la-na-minha-terra-de-sexta-feira-18-de-dezembro-de-2026.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-18T22:21:31.461596+00:00"
  }
 }

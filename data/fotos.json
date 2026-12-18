@@ -154069,5 +154069,125 @@
  "b:stack of us dollar bills": null,
  "b:cactus fruit food preservative": null,
  "b:gold hair serum bottle": null,
- "b:earth from space ocean": null
+ "b:earth from space ocean": null,
+ "b:university graduation cap diploma": null,
+ "b:crocodile leather wristwatch": [
+  {
+   "imagem": "https://live.staticflickr.com/8508/8509601477_35a04c9586_b.jpg",
+   "credito": "Foto: GuySie / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/76491533@N00/8509601477"
+  }
+ ],
+ "v:Monica Bellucci": {
+  "descricao": "atriz italiana",
+  "nasc": 1964,
+  "morte": null
+ },
+ "p:Monica Bellucci": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Monica_Bellucci-63654.jpg/1280px-Monica_Bellucci-63654.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Harald Krichel / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Monica_Bellucci-63654.jpg"
+ },
+ "b:human brain illustration": [
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTAzL2pvYjk1Ny0xNDEteC5qcGc.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/9777362/image-people-pattern-illustrations"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7233/7322263058_da0f11f92a_b.jpg",
+   "credito": "Foto: Ryan Somma / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/14405058@N08/7322263058"
+  }
+ ],
+ "b:reality show living room": null,
+ "b:farewell party cake celebration": [
+  {
+   "imagem": "https://live.staticflickr.com/1370/532657310_2805285e88_b.jpg",
+   "credito": "Foto: greatlettuce / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/17979522@N00/532657310"
+  }
+ ],
+ "b:wooden chair dining table": [
+  {
+   "imagem": "https://live.staticflickr.com/3440/3294841707_b740089256_b.jpg",
+   "credito": "Foto: Crinklecrankle.com / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/35589815@N02/3294841707"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4110/4847893891_6006fc3cf2_b.jpg",
+   "credito": "Foto: Wonderlane / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/71401718@N00/4847893891"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4103/4846669719_43031a9ebc_b.jpg",
+   "credito": "Foto: HALDANE MARTIN / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/52634191@N08/4846669719"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/7712/16688039974_88eda8845f_b.jpg",
+   "credito": "Foto: IndoGemstone / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47544036@N03/16688039974"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/5227/5735613455_f468c9dc69_b.jpg",
+   "credito": "Foto: danxoneil / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/36521980095@N01/5735613455"
+  }
+ ],
+ "v:Dick Van Dyke": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:elderly man exercising gym": null,
+ "b:raccoon pet cage": [
+  {
+   "imagem": "https://live.staticflickr.com/2878/11920224236_3933122871_b.jpg",
+   "credito": "Foto: istolethetv / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44124401641@N01/11920224236"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4067/4427158668_772cc84a72_b.jpg",
+   "credito": "Foto: jronaldlee / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/37176760@N06/4427158668"
+  }
+ ],
+ "b:smartphone mobile games app": [
+  {
+   "imagem": "https://live.staticflickr.com/4049/4369336197_23929f9a7e_b.jpg",
+   "credito": "Foto: Johan Larsson / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/38305415@N00/4369336197"
+  }
+ ],
+ "b:football championship trophy stadium": [
+  {
+   "imagem": "https://live.staticflickr.com/3213/3152613537_7d5dd647a0_b.jpg",
+   "credito": "Foto: USAG-Humphreys / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/31687107@N07/3152613537"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/2594/5831844884_28e046673b_b.jpg",
+   "credito": "Foto: wonker / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/94056408@N00/5831844884"
+  }
+ ],
+ "b:fire prison cell": null,
+ "b:basketball three pointer shot": null,
+ "v:Banco Bmg": {
+  "descricao": "Instituição Financeira",
+  "nasc": null,
+  "morte": null
+ },
+ "b:soccer stadium sponsorship banner": null,
+ "b:underwater submarine canyon": null,
+ "b:potato mayonnaise salad bowl": null,
+ "b:hailstorm dark clouds sky": null,
+ "b:luxury mansion resort pool": null,
+ "b:avocado farm plantation hills": null,
+ "b:decorated nails manicure polish": null,
+ "b:telescope view earth space": null,
+ "b:bare feet grass": null,
+ "b:swollen legs ankles": null,
+ "b:underwater ocean canyon": null
 }
