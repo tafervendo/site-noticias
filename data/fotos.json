@@ -153924,5 +153924,150 @@
  "b:rio de janeiro favela view": null,
  "b:floating wall bedside table": null,
  "b:tarot cards spread table": null,
- "b:happy people nature": null
+ "b:happy people nature": null,
+ "b:earth seen from space": null,
+ "b:elephant sanctuary thailand": null,
+ "v:Rosanne Mulholland": {
+  "descricao": "atriz brasileira",
+  "nasc": 1980,
+  "morte": null
+ },
+ "p:Rosanne Mulholland": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Rosanne_Mulholland.jpg/1280px-Rosanne_Mulholland.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Uruguaxo 92 / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Rosanne_Mulholland.jpg"
+ },
+ "b:singer recording music video": null,
+ "v:Renato Albani": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:vintage answering machine cassette": null,
+ "b:medieval town ruins": null,
+ "v:Estrela de Belém": {
+  "descricao": "estrela",
+  "nasc": null,
+  "morte": null
+ },
+ "b:star over night sky": null,
+ "v:Alabama Shakes": {
+  "descricao": "banda norte-americana de rock",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Caroline Polachek": {
+  "descricao": "cantora americana",
+  "nasc": 1985,
+  "morte": null
+ },
+ "p:Caroline Polachek": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Caroline_Polachek_of_Chairlift%2C_2016.jpg/1280px-Caroline_Polachek_of_Chairlift%2C_2016.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: https://www.flickr.com/people/94031922@N06 Treefort Music… / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Caroline_Polachek_of_Chairlift,_2016.jpg"
+ },
+ "b:red roses bouquet gift card": null,
+ "b:person exercising outdoors morning": null,
+ "v:Zé das Medalhas": {
+  "descricao": "telenovela brasileira de 1985 produzida e exibida pela Rede Globo",
+  "nasc": null,
+  "morte": null
+ },
+ "b:priest church bell tower": null,
+ "v:Plácido Domingo": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:opera theater stage curtain": null,
+ "v:Justin Trudeau": {
+  "descricao": "educador e político canadense, 23° primeiro-ministro do Canadá de 2015 a 2025",
+  "nasc": 1971,
+  "morte": null
+ },
+ "p:Justin Trudeau": null,
+ "v:Tigre de Papel": {
+  "descricao": "filme de 2026 dirigido por James Gray",
+  "nasc": null,
+  "morte": null
+ },
+ "b:soccer ball stadium lights": null,
+ "b:smartphone chat app screen": null,
+ "b:farm chickens honey beehive": null,
+ "v:Caio Vegatti": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Big Freedia": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:underwater restaurant maldives": null,
+ "b:antarctica research expedition ship": null,
+ "v:Victor Hugo": {
+  "descricao": "poeta, romancista e dramaturgo francês (1802–1885)",
+  "nasc": 1802,
+  "morte": 1885
+ },
+ "v:Chapeuzinho Vermelho": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:little red riding hood birthday party": null,
+ "v:Pedro Guimarães": {
+  "descricao": "economista e executivo brasileiro, ex-presidente da Caixa Econômica Federal",
+  "nasc": 1971,
+  "morte": null
+ },
+ "b:street robbery crime scene": null,
+ "v:Maria Ribeiro": {
+  "descricao": "atriz, escritora e diretora de cinema brasileira",
+  "nasc": 1975,
+  "morte": null
+ },
+ "p:Maria Ribeiro": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Maria_Ribeiro_2016.JPG/1280px-Maria_Ribeiro_2016.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Mídia NINJA / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Maria_Ribeiro_2016.JPG"
+ },
+ "b:sunscreen hands skin spots": null,
+ "v:Haysam Ali": {
+  "descricao": "Ator Brasileiro-Americano e Empresário",
+  "nasc": 1988,
+  "morte": null
+ },
+ "p:Haysam Ali": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Haysam_Ali.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: HaysamAli1 / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Haysam_Ali.jpg"
+ },
+ "b:robot solving rubik's cube": null,
+ "b:cozy home office decor": null,
+ "v:Ariadna Arantes": {
+  "descricao": "maquiadora e YouTuber brasileira",
+  "nasc": 1984,
+  "morte": null
+ },
+ "p:Ariadna Arantes": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ariadna_Arantes_no_Show_do_cantor_WD.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Felipe Veiga / CC0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Ariadna_Arantes_no_Show_do_cantor_WD.jpg"
+ },
+ "v:Pedro Raul": {
+  "descricao": "futebolista brasileiro",
+  "nasc": 1996,
+  "morte": null
+ },
+ "p:Pedro Raul": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Pedro_Raul_2026.jpg/1280px-Pedro_Raul_2026.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: TV Central do Timão / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Pedro_Raul_2026.jpg"
+ },
+ "b:stack of us dollar bills": null,
+ "b:cactus fruit food preservative": null,
+ "b:gold hair serum bottle": null,
+ "b:earth from space ocean": null
 }
