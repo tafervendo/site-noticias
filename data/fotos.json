@@ -154189,5 +154189,42 @@
  "b:telescope view earth space": null,
  "b:bare feet grass": null,
  "b:swollen legs ankles": null,
- "b:underwater ocean canyon": null
+ "b:underwater ocean canyon": null,
+ "b:luxury modern house exterior": null,
+ "b:kidnapping car night street": null,
+ "b:wedding ceremony rings flowers": null,
+ "b:anime manga book collection": null,
+ "b:potted mango tree small garden": null,
+ "b:plastic surgery recovery": null,
+ "b:reggae guitar band": null,
+ "b:television newsroom desk": null,
+ "b:baby hospital incubator": [
+  {
+   "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d1/World%27s_Largest_Baby_Incubator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Foto: Aliens256 / CC BY-SA 4.0, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:World%27s_Largest_Baby_Incubator.jpg"
+  }
+ ],
+ "b:anti dandruff shampoo bottle": null,
+ "b:live music recording studio": null,
+ "v:Casas Bahia": {
+  "descricao": "rede varejista brasileira de móveis, eletrodomésticos e eletrônicos de consumo",
+  "nasc": null,
+  "morte": null
+ },
+ "b:corporate boardroom meeting": null,
+ "b:crocodile leather luxury watch": null,
+ "b:waterfall atlantic forest cabin": null,
+ "b:two cats litter box": null,
+ "b:concert stadium stage lights": null,
+ "b:human brain scan mri": null,
+ "v:Hipátia de Alexandria": {
+  "descricao": "Astrônoma, filósofa e primeira matemática conhecida greco-egípcia",
+  "nasc": 360,
+  "morte": 415
+ },
+ "b:ancient library scrolls alexandria": null,
+ "b:vehicle tax payment document": null,
+ "b:farm cattle green pasture": null,
+ "b:ankle exercise home workout": null
 }
