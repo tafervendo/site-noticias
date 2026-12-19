@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-18",
+  "dia": "2026-12-19",
   "n": 100
  },
  "v:Demi Moore": {
@@ -154226,5 +154226,110 @@
  "b:ancient library scrolls alexandria": null,
  "b:vehicle tax payment document": null,
  "b:farm cattle green pasture": null,
- "b:ankle exercise home workout": null
+ "b:ankle exercise home workout": null,
+ "b:cream blush makeup product": null,
+ "b:roast pork oven aluminum foil": null,
+ "b:spraying plant leaves water": [
+  {
+   "imagem": "https://live.staticflickr.com/7286/8736866275_d14e8d03f4_b.jpg",
+   "credito": "Foto: Fraser Mummery / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/73014677@N05/8736866275"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3952/15563682912_c0b439e679_b.jpg",
+   "credito": "Foto: Macleay Grass Man / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/73840284@N04/15563682912"
+  }
+ ],
+ "b:olive oil bowl fingers": [
+  {
+   "imagem": "https://live.staticflickr.com/372/18484882016_673dfdfe1d_b.jpg",
+   "credito": "Foto: T.Tseng / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/68147320@N02/18484882016"
+  }
+ ],
+ "b:half-timbered houses germany village": [
+  {
+   "imagem": "https://live.staticflickr.com/5029/5582604594_7907dc6349_b.jpg",
+   "credito": "Foto: onnola / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/30845644@N04/5582604594"
+  }
+ ],
+ "b:plank exercise abs workout": [
+  {
+   "imagem": "https://live.staticflickr.com/65535/48441874352_13b6640fe5_b.jpg",
+   "credito": "Foto: PTPioneer / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/182613284@N02/48441874352"
+  }
+ ],
+ "b:medieval castle witch": [
+  {
+   "imagem": "https://live.staticflickr.com/2509/3942216018_90696519f8_b.jpg",
+   "credito": "Foto: zaphad1 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/25797459@N06/3942216018"
+  }
+ ],
+ "b:football stadium empty courtroom gavel": null,
+ "b:sunscreen applied shoulder beach": null,
+ "b:police handcuffs arrest couple": null,
+ "b:acoustic guitar stage microphone": null,
+ "b:mma octagon fight gloves": null,
+ "b:gunshot damage house wall": null,
+ "b:luxury watch money stack": null,
+ "b:baby bird fallen ground": null,
+ "b:luxury mansion heiress estate": null,
+ "b:vegetable omelette baking dish": null,
+ "v:Adriana Prado": {
+  "descricao": "Atriz brasileira",
+  "nasc": 1969,
+  "morte": null
+ },
+ "p:Adriana Prado": null,
+ "b:luxury real estate house": null,
+ "b:prison fire emergency ambulance": null,
+ "b:frizzy hair summer humidity": null,
+ "b:wedding rings wedding decoration": null,
+ "c:b6e783e1417fb1936e22": true,
+ "c:3727501913a7adae27a0": false,
+ "c:beba5d9e78a8bcccb57d": false,
+ "c:4b21ae3653f49507628c": true,
+ "c:8e25e6e123e3a3265967": true,
+ "c:50344ecd62a2ee048cbe": false,
+ "c:1077cdcadbedcc2e0710": true,
+ "c:4d2461af1ca3d6ecde29": true,
+ "c:62997caf68945a2546aa": true,
+ "c:ff381a540eadcb73162b": false,
+ "c:663e15df61251b08bbb6": true,
+ "c:7ddb12e8f01f4494061d": false,
+ "c:c6ffc52596ae7d862470": true,
+ "c:f93638533145ceb0f8b6": false,
+ "c:2b1fe95158f6aa24d055": false,
+ "c:50539748873c414e98e5": true,
+ "c:70f30fa6ace82c25e5d7": false,
+ "c:e1bb9f4daabd95705f51": true,
+ "c:0c40055c848be2a3f20b": true,
+ "c:e8002e8a3adda7eedbb5": false,
+ "c:f7d112a3f44187134f1e": false,
+ "c:5f6b591662e4c913141f": true,
+ "c:d13b3129fb002754df0a": true,
+ "c:bf257f86d97d48816473": true,
+ "c:f358f0da1c2dc9f607f4": true,
+ "c:9bd0e1ac1b31fd0ebe88": false,
+ "c:bb3dc995cc8730e865dc": true,
+ "c:627c0782803bbbde19a1": true,
+ "c:f31f6ff4840b8d9cf551": false,
+ "c:2f17a5e82fc647b7edcc": false,
+ "c:6993e0ad8b0a3536f339": false,
+ "c:d0394cabbfa244f18df3": false,
+ "c:ace8cb8eb849147e2062": false,
+ "c:371a6c155f05be5c4b71": true,
+ "c:c4886e9830a0cf148343": false,
+ "c:98c1a8d46c5876584d5b": false,
+ "c:64df3cffb7f138bb09c3": true,
+ "c:06cfe4a259cd9c62d7c5": true,
+ "b:MIT university campus graduation": null,
+ "b:reggae guitar vinyl record": null,
+ "b:television studio news desk": null,
+ "b:live concert stage microphone": null,
+ "b:cats litter box home": null
 }
