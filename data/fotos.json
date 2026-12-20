@@ -155391,5 +155391,179 @@
  "b:miniature horse small pony": null,
  "b:perfume bottle wrist spray": null,
  "b:microphone singer spotlight stage": null,
- "b:diamond crystal macro": null
+ "b:diamond crystal macro": null,
+ "b:samba parade rain lightning": null,
+ "b:mosquito dengue close up": null,
+ "b:stadium crowd night lights": [
+  {
+   "imagem": "https://live.staticflickr.com/77/201079617_60f55b7839_b.jpg",
+   "credito": "Foto: michale / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/95286689@N00/201079617"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3321/3286021531_7403b16dae_b.jpg",
+   "credito": "Foto: Canon in 2D / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/16462767@N00/3286021531"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/88/258064673_475338cd4f_b.jpg",
+   "credito": "Foto: beatboxbadhabit / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/57004849@N00/258064673"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3117/2637837059_790a4a2654_b.jpg",
+   "credito": "Foto: i eated a cookie / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/41057838@N00/2637837059"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3656/3450634043_d08be8ea6e_b.jpg",
+   "credito": "Foto: thisisbossi / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/25622716@N02/3450634043"
+  }
+ ],
+ "b:samba school drums quadra": null,
+ "b:jaguar wildlife forest": [
+  {
+   "imagem": "https://live.staticflickr.com/5131/5549035548_18bf1e156c_b.jpg",
+   "credito": "Foto: qmnonic / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/58575431@N00/5549035548"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/8370/8455639548_99a7ff3014_b.jpg",
+   "credito": "Foto: shankar s. / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/77742560@N06/8455639548"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6181/6138815875_9b370976ab_b.jpg",
+   "credito": "Foto: OakleyOriginals / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/47264866@N00/6138815875"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4353/35904582183_3719268a36_b.jpg",
+   "credito": "Foto: Wallboat / domínio público",
+   "credito_link": "https://www.flickr.com/photos/151415985@N06/35904582183"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4038/4339276652_6f60f3b8ec_b.jpg",
+   "credito": "Foto: Jonas de Carvalho / CC BY-SA 2.0",
+   "credito_link": "https://www.flickr.com/photos/23539097@N03/4339276652"
+  }
+ ],
+ "b:sea river meeting ocean": [
+  {
+   "imagem": "https://live.staticflickr.com/2672/3907266136_34e7c498d9_b.jpg",
+   "credito": "Foto: cogdogblog / domínio público",
+   "credito_link": "https://www.flickr.com/photos/37996646802@N01/3907266136"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4053/4603292133_03e352686e_b.jpg",
+   "credito": "Foto: VinothChandar / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/44345361@N06/4603292133"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/54/152672327_ced470e4b2_b.jpg",
+   "credito": "Foto: extranoise / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/10508943@N00/152672327"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/6111/6232447506_4373f521c8_b.jpg",
+   "credito": "Foto: summonedbyfells / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/8521690@N02/6232447506"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4025/4457351518_64273853d4_b.jpg",
+   "credito": "Foto: Montréal 1976 / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/43296678@N04/4457351518"
+  }
+ ],
+ "b:measles vaccine vial": null,
+ "b:women soccer ball pitch": [
+  {
+   "imagem": "https://live.staticflickr.com/7026/6709436453_e33b974dc1_b.jpg",
+   "credito": "Foto: Richard_of_England / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/57827564@N03/6709436453"
+  }
+ ],
+ "b:brazilian football stadium crowd": [
+  {
+   "imagem": "https://live.staticflickr.com/3583/3761985569_284fe75d8a_b.jpg",
+   "credito": "Foto: George M. Groutas / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/22083482@N03/3761985569"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/4132/4970678150_226a37bb9c_b.jpg",
+   "credito": "Foto: Jeff Attaway / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/33398364@N08/4970678150"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/3058/2920264224_d50891b7f9_b.jpg",
+   "credito": "Foto: markhillary / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/56087830@N00/2920264224"
+  },
+  {
+   "imagem": "https://live.staticflickr.com/1733/28860812788_672781761f_b.jpg",
+   "credito": "Foto: Homedust / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/159630537@N08/28860812788"
+  }
+ ],
+ "v:José Múcio": {
+  "descricao": "político brasileiro, Ministro da defesa do Brasil",
+  "nasc": 1948,
+  "morte": null
+ },
+ "p:José Múcio": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Foto_Oficial_do_Senhor_Ministro_da_Defesa_Jos%C3%A9_M%C3%BAcio_Monteiro_Filho_%2852624967260%29.jpg/1280px-Foto_Oficial_do_Senhor_Ministro_da_Defesa_Jos%C3%A9_M%C3%BAcio_Monteiro_Filho_%2852624967260%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Ministério da Defesa / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Foto_Oficial_do_Senhor_Ministro_da_Defesa_Jos%C3%A9_M%C3%BAcio_Monteiro_Filho_(52624967260).jpg"
+ },
+ "b:fresh carrots cutting board": [
+  {
+   "imagem": "https://live.staticflickr.com/847/29166608828_8a3101bc42_b.jpg",
+   "credito": "Foto: Homedust / CC BY 2.0",
+   "credito_link": "https://www.flickr.com/photos/159630537@N08/29166608828"
+  },
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxMTc1NTg3LWltYWdlLWt3dnk2aDFzLmpwZw.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/5925347/photo-image-public-domain-baby-free"
+  },
+  {
+   "imagem": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTMzMTM5Mi1pbWFnZS1rd3Z3MnQ3OS5qcGc.jpg",
+   "credito": "Foto: autor desconhecido / domínio público",
+   "credito_link": "https://www.rawpixel.com/image/5912009/image-public-domain-plant-black"
+  }
+ ],
+ "b:romanian deadlift gym barbell": null,
+ "b:eyebrow henna treatment salon": null,
+ "b:superhero movie cinema popcorn": null,
+ "b:wine cork plant pot": null,
+ "b:carnival dancer bikini beach": null,
+ "v:Andréa Sorvetão": {
+  "descricao": "empresária e atriz brasileira",
+  "nasc": 1973,
+  "morte": null
+ },
+ "p:Andréa Sorvetão": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7f/2026_ANDREA_SORVET%C3%83O_CANDIDATO_DEPUTADO_FEDERAL_RJ_190002543890.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Desconhecido Unknown author / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:2026_ANDREA_SORVET%C3%83O_CANDIDATO_DEPUTADO_FEDERAL_RJ_190002543890.jpg"
+ },
+ "b:children bedroom decorated framed pictures": null,
+ "b:soccer players training stadium": null,
+ "b:verona airport italy": null,
+ "b:samba school funeral wake": null,
+ "b:police interrogation room": null,
+ "b:soccer striker stadium goal": null,
+ "b:widow beach christmas holiday": null,
+ "b:government ministers meeting palace": null,
+ "v:Lagoa de Araruama": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "b:sandbar lagoon beach brazil": null,
+ "b:maracana stadium night concert": null,
+ "b:neck and chest skincare": null,
+ "b:organic farm vegetables harvest": null,
+ "b:ocean salt water": null
 }

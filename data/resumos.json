@@ -23969,5 +23969,72 @@
  "https://gshow.globo.com/cultura-pop/musica/noticia/leticia-spiller-mostra-preparacao-para-show-da-xuxa-no-maracana-comecando-os-trabalhos.ghtml": {
   "recusado": true,
   "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://gshow.globo.com/carnaval/2027/noticia/rainha-da-mocidade-ensaia-sob-chuva-e-raios-no-rio.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
+ },
+ "https://revistaquem.globo.com/eventos/carnaval/noticia/2026/12/iza-exalta-samba-enredo-da-imperatriz-leopoldinense-essa-loa-traz-misterios.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
+ },
+ "https://revistagalileu.globo.com/saude/noticia/2026/12/dengue-diminui-nas-americas-mas-el-nino-exige-atencao-redobrada.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
+ },
+ "https://catracalivre.com.br/noticias/mar-salgado-rios-chegam-ate-ele-sao-agua/": {
+  "publicar": true,
+  "titulo": "Por que o mar é salgado se os rios são de água doce?",
+  "linha_fina": "A resposta envolve chuva, rochas, fontes no fundo do oceano e o ciclo que devolve água doce aos continentes enquanto o sal permanece",
+  "paragrafos": [
+   "O sal que deixa o oceano salgado não apareceu de repente. A origem está em terra firme, onde o desgaste das rochas vai liberando partículas eletricamente carregadas, chamadas íons. Os rios, apesar de terem água doce, transportam essas partículas até o mar, e grande parte delas permanece por lá.",
+   "Antes disso, a chuva faz o primeiro trabalho. Ao cair, ela captura gás carbônico da atmosfera e se torna um pouco ácida. Essa acidez corrói minerais das pedras e solta sódio, cloreto e outros íons, que a correnteza leva para córregos e rios.",
+   "Quando chegam ao oceano, esses íons têm destinos diferentes. Uma fração é assimilada por seres marinhos, que a retiram da água para o próprio organismo. Todo o resto segue dissolvido e se acumula ao longo de um período muito longo.",
+   "Existe ainda uma fonte que vem de baixo. No fundo do mar há rachaduras na crosta, pelas quais a água salgada se infiltra, aquece ao encostar no magma e retorna à superfície trazendo minerais e metais. Esses escapes, conhecidos como fontes hidrotermais, também despejam sais diretamente na água.",
+   "Em resumo, o sal entra no oceano por três caminhos principais: a erosão das rochas, a chegada dos rios e as fontes do assoalho marinho. Mas o que faz o mar ficar salgado de fato é o que sai dele. O sol aquece a superfície e a água se transforma em vapor, deixando os sais dissolvidos para trás. Esse vapor forma nuvens, que depois voltam como chuva, e parte desse volume cai sobre o continente, abastecendo os rios.",
+   "O resultado é que o oceano recebe água doce e perde água para a atmosfera, enquanto o sal fica onde está. Por isso, a entrada de água doce dos rios não reduz de forma perceptível a salinidade do mar.",
+   "Esse mesmo princípio pode ser observado em escala humana nas salinas do litoral. Ali, a água do mar é conduzida por canais até tanques rasos, e o sol faz a água evaporar até que o sal se concentre em cristais brancos, que são recolhidos depois. A lógica é a mesma do oceano aberto, só que sob controle humano.",
+   "A média global costuma ser citada em cerca de 35 partes de sal por mil, algo em torno de 3,5% do peso da água. Esse número serve apenas como referência, pois temperatura, evaporação e chuva alteram a salinidade em cada região. O dado é importante para estudar o clima e as correntes marinhas, já que água mais salgada tende a afundar com mais facilidade."
+  ],
+  "tags": [
+   "salinidade do mar",
+   "água do mar",
+   "ciclo da água",
+   "curiosidades"
+  ],
+  "pessoa": "",
+  "busca_imagem": "ocean salt water",
+  "categoria": "curiosidades",
+  "criado": "2026-12-20T21:23:12.171344+00:00",
+  "slug": "por-que-o-mar-e-salgado-se-os-rios-sao-de-agua-doce-30d3cc",
+  "fonte": "Catraca Livre",
+  "link": "https://catracalivre.com.br/noticias/mar-salgado-rios-chegam-ate-ele-sao-agua/",
+  "data": "2026-12-20T21:04:00+00:00",
+  "titulo_original": "Por que o mar é salgado se os rios que chegam até ele são de água doce?",
+  "post": null,
+  "imagem": "https://live.staticflickr.com/4025/4457351518_64273853d4_b.jpg",
+  "credito": "Foto: Montréal 1976 / CC BY 2.0",
+  "credito_link": "",
+  "em_alta": ""
+ },
+ "https://gshow.globo.com/tv/domingao-com-huck/noticia/mell-muzzillo-e-convidada-para-participar-de-carnaval-da-beija-flor-em-2027.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
+ },
+ "https://revistaquem.globo.com/entretenimento/musica/noticia/2026/12/xuxa-apresenta-ultimo-voo-da-nave-no-maracana-famosos-prestigiam.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
+ },
+ "https://revistagalileu.globo.com/ciencia/meio-ambiente/noticia/2026/12/icmbio-lanca-programa-inedito-para-conservacao-da-onca-pintada-no-brasil.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
+ },
+ "https://catracalivre.com.br/saude-bem-estar/cozinhar-a-cenoura-favorece-o-aproveitamento-de-um-importante-nutriente/": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
+ },
+ "https://gshow.globo.com/tv/domingao-com-huck/episodio/2026/12/20/videos-do-episodio-de-domingao-com-huck-de-domingo-20-de-dezembro-de-2026.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T21:23:12.171344+00:00"
  }
 }
