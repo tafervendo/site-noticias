@@ -23896,5 +23896,78 @@
   "credito": "",
   "credito_link": "",
   "em_alta": ""
+ },
+ "https://gshow.globo.com/cultura-pop/famosos/noticia/juliana-paes-curte-praia-no-rio-de-janeiro.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/noticia/2026/12/eterna-musa-do-carnaval-luma-de-oliveira-posta-foto-de-biquini.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://revistagalileu.globo.com/sociedade/comportamento/noticia/2026/12/atividade-fisica-na-adolescencia-estudo-global-traz-dados-que-merecem-atencao.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://catracalivre.com.br/noticias/vaso-sanitario-entupido-metodo-filme-plastico-cria-pressao/": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://gshow.globo.com/cultura-pop/famosos/noticia/manu-bahtidao-sofre-acidente-com-fogos-de-artificio-durante-show-queimadura-horrivel.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/juliana-paes-curte-praia.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://catracalivre.com.br/gastronomia/torta-gelada-limao-biscoito-chocolate-versao-sem-forno/": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
+ },
+ "https://revistagalileu.globo.com/ciencia/noticia/2026/12/cientistas-espatifam-diamante-apos-acerta-lo-com-velocidade-8-vezes-maior-que-a-do-som.ghtml": {
+  "publicar": true,
+  "titulo": "Cientistas veem diamante virar grafite após impacto hipersônico em experimento",
+  "linha_fina": "Em testes com projéteis de alumínio a Mach 8, pesquisadores das universidades Texas A&M e Rice registraram a mudança de fase do material em microssegundos",
+  "paragrafos": [
+   "Cientistas das universidades Texas A&M e Rice registraram algo que não esperavam: um diamante se transforma em grafite quando sofre o impacto de projéteis de alumínio lançados a oito vezes a velocidade do som. O estudo foi publicado em outubro na revista científica Materials Today.",
+   "Para quem não lembra das aulas de Química, vale a lembrança: diamante e grafite são feitos apenas de átomos de carbono. A diferença está no arranjo desses átomos, ou seja, na forma como eles se ligam entre si.",
+   "Os pesquisadores quiseram testar até onde vão os limites desse material. Segundo Aniket Mote, da Texas A&M, o objetivo era reproduzir e estudar, em ambiente controlado, o comportamento de materiais submetidos a condições extremas.",
+   "Para isso, o grupo desenvolveu um composto sólido à base de diamante e o submeteu a colisões hipersônicas. O resultado foi uma mudança de fase, processo em que um material passa de um estado estrutural para outro. Thomas Lacy, também da Texas A&M, afirmou que a equipe conseguiu capturar e registrar essa transição.",
+   "A reorganização dos átomos em partes do diamante não levou horas nem minutos. Segundo a reportagem, as ondas de choque provocadas pelos projéteis reorganizaram a estrutura em microssegundos.",
+   "Fabricar peças maiores a partir de pequenos grãos de diamante não é simples, porque os métodos tradicionais usam altas temperaturas e pressões que podem comprometer a estrutura cristalina. Para contornar o problema, os cientistas misturaram os grãos com nitreto cúbico de boro e cobalto, e depois aplicaram a sinterização por plasma de faísca, técnica que usa calor e pressão para consolidar o material. Segundo Mote, esses dois componentes ajudaram a unir e estabilizar os grãos.",
+   "Nos testes, foram usados um canhão de gás leve de dois estágios e dois experimentos: um com projéteis de 1 milímetro, a cerca de Mach 7,5, e outro com um projétil de 4 milímetros, a Mach 8,45, o equivalente a cerca de 10.460 km/h. Câmeras de alta velocidade e sensores registraram o aumento repentino de pressão e temperatura provocado pelas colisões.",
+   "Segundo os pesquisadores, a mudança na estrutura atômica não foi apenas um efeito curioso. Quando algumas regiões do composto viraram grafite, a parte afetada ficou mais macia e ajudou a absorver, dissipar e redistribuir a energia dos impactos. Na prática, a transformação interna funcionou como uma forma de lidar com a força recebida, em vez de depender apenas da dureza.",
+   "A expectativa é que o estudo ajude a desenvolver materiais de proteção para aeronaves, espaçonaves e tecnologias de defesa. Lacy disse que o resultado pode orientar o projeto de materiais mais resistentes a ambientes extremos, mas ressaltou que nem todo material que vira grafite será mais resistente.",
+   "Ainda há perguntas em aberto. Os cientistas precisam entender melhor em quais condições essa transformação acontece e como ela afeta o comportamento do composto em outras situações. Por enquanto, a descoberta abre caminho para pesquisas sobre estruturas capazes de controlar como a energia se propaga dentro do material."
+  ],
+  "tags": [
+   "diamante",
+   "grafite",
+   "ciência",
+   "materiais"
+  ],
+  "pessoa": "",
+  "busca_imagem": "diamond crystal macro",
+  "categoria": "curiosidades",
+  "criado": "2026-12-20T17:40:02.903013+00:00",
+  "slug": "cientistas-veem-diamante-virar-grafite-apos-impacto-hipersonico-em-exp-66d947",
+  "fonte": "Galileu",
+  "link": "https://revistagalileu.globo.com/ciencia/noticia/2026/12/cientistas-espatifam-diamante-apos-acerta-lo-com-velocidade-8-vezes-maior-que-a-do-som.ghtml",
+  "data": "2026-12-20T16:15:02+00:00",
+  "titulo_original": "Cientistas espatifam diamante após acertá-lo com velocidade 8 vezes maior que a do som",
+  "post": {
+   "tipo": "youtube",
+   "id": "5EQzu9Wz250",
+   "url": "https://www.youtube.com/watch?v=5EQzu9Wz250"
+  },
+  "imagem": "",
+  "credito": "",
+  "credito_link": "",
+  "em_alta": ""
+ },
+ "https://gshow.globo.com/cultura-pop/musica/noticia/leticia-spiller-mostra-preparacao-para-show-da-xuxa-no-maracana-comecando-os-trabalhos.ghtml": {
+  "recusado": true,
+  "criado": "2026-12-20T17:40:02.903013+00:00"
  }
 }

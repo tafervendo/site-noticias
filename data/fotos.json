@@ -155310,5 +155310,86 @@
  "b:giant anteater eating ants": null,
  "b:garden snails on leaves": null,
  "b:cat kneading blanket": null,
- "b:atomic force microscope laboratory": null
+ "b:atomic force microscope laboratory": null,
+ "v:Manu Bahtidão": {
+  "descricao": "cantora e compositora brasileira",
+  "nasc": 1986,
+  "morte": null
+ },
+ "p:Manu Bahtidão": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Manu_Bahtid%C3%A3o_4.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Eduardo Siq / CC0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Manu_Bahtid%C3%A3o_4.jpg"
+ },
+ "b:carnival bikini beach woman": null,
+ "v:Milton Perácio": {
+  "descricao": "escola de samba brasileira",
+  "nasc": null,
+  "morte": null
+ },
+ "b:funeral wreath flowers church": null,
+ "b:empty chair Christmas table": null,
+ "b:cloudy beach Rio de Janeiro": null,
+ "b:samba school parade costume feathers": null,
+ "b:jewelry box gift ring": null,
+ "b:teenagers playing sports outdoors": null,
+ "b:family walk nature winter": null,
+ "b:lymphatic drainage massage legs": null,
+ "b:prison visitor gate waiting": null,
+ "b:copyright lawsuit court gavel": null,
+ "b:supermarket protest police": null,
+ "b:plunger clogged toilet": null,
+ "b:funk party crowd night": null,
+ "b:football stadium argentina": null,
+ "b:oil platform offshore": null,
+ "b:bouquet of roses flowers": null,
+ "b:lemon pie chocolate cookies dessert": null,
+ "b:sunscreen applying lotion shoulders": null,
+ "v:Capela Sistina": {
+  "descricao": "Notória capela nos Museus do Vaticano mais conhecida pelo teto pintado por Michelangelo no século XVI",
+  "nasc": null,
+  "morte": null
+ },
+ "b:sistine chapel ceiling fresco": [
+  {
+   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/%27Adam%27s_Creation_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU33cut.jpg/1280px-%27Adam%27s_Creation_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU33cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Foto: Michelangelo / Public domain, via Wikimedia Commons",
+   "credito_link": "https://commons.wikimedia.org/wiki/File:%27Adam%27s_Creation_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU33cut.jpg"
+  }
+ ],
+ "b:welsh castle countryside": null,
+ "b:sertanejo country music stage": null,
+ "b:face makeup highlighter brush": null,
+ "b:diamond shattering laser lab": null,
+ "b:human brain illustration neurons": null,
+ "v:Mariana Godoy": {
+  "descricao": "jornalista brasileira",
+  "nasc": 1969,
+  "morte": null
+ },
+ "p:Mariana Godoy": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ef/10-07-2015_-_Mariana_Godoy_Entrevista_%2820075612078%29_-_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Antonio Anastasia from Brasília, Brasil. Cropped by Sturm / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:10-07-2015_-_Mariana_Godoy_Entrevista_(20075612078)_-_cropped.jpg"
+ },
+ "v:Planeta Xuxa": {
+  "descricao": "Programa de auditório produzido e exibido pela Rede Globo",
+  "nasc": null,
+  "morte": null
+ },
+ "b:concert stage fans lights": null,
+ "v:Sandra Sá": {
+  "descricao": "cantora, compositora e instrumentista brasileira",
+  "nasc": 1955,
+  "morte": null
+ },
+ "p:Sandra Sá": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sandra_de_S%C3%A1_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Alex Carvalho from Rio de Janeiro, Brasil / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Sandra_de_S%C3%A1_2012.jpg"
+ },
+ "b:miniature horse small pony": null,
+ "b:perfume bottle wrist spray": null,
+ "b:microphone singer spotlight stage": null,
+ "b:diamond crystal macro": null
 }
