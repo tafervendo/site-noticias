@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-20",
+  "dia": "2026-12-21",
   "n": 100
  },
  "v:Demi Moore": {
@@ -155769,5 +155769,40 @@
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Luiza_Possi_e_Afonso_Nigro_162_anos_CPV-3_%2834211375510%29_%28cropped%29.jpg/1280px-Luiza_Possi_e_Afonso_Nigro_162_anos_CPV-3_%2834211375510%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "credito": "Foto: Relicário / CC BY 2.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Luiza_Possi_e_Afonso_Nigro_162_anos_CPV-3_(34211375510)_(cropped).jpg"
+ },
+ "v:Exterminador do Futuro": {
+  "descricao": "frarquia de cinema",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Frankie Valli": {
+  "descricao": "Cantor norte-americano",
+  "nasc": 1934,
+  "morte": 2026
+ },
+ "p:Frankie Valli": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Frankie_Valli_Liverpool_03.jpg/1280px-Frankie_Valli_Liverpool_03.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: NewShirtAgency / CC0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_Liverpool_03.jpg"
+ },
+ "v:Marcos Paulo": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Lua de Cristal": {
+  "descricao": "filme de 1990 dirigido por Tizuka Yamasaki",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Nova Petrópolis": {
+  "descricao": "município brasileiro no estado do Rio Grande do Sul",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Programa Silvio Santos": {
+  "descricao": "programa de variedades brasileiro",
+  "nasc": null,
+  "morte": null
  }
 }
