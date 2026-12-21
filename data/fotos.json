@@ -155804,5 +155804,77 @@
   "descricao": "programa de variedades brasileiro",
   "nasc": null,
   "morte": null
+ },
+ "v:Vintage Culture": {
+  "descricao": "DJ e produtor discográfico brasileiro",
+  "nasc": 1993,
+  "morte": null
+ },
+ "p:Vintage Culture": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Vintage_Culture_in_2026.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Deezrt / CC BY-SA 2.5, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Vintage_Culture_in_2026.jpg"
+ },
+ "v:Doutor Cria": {
+  "descricao": "físico brasileiro",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Mariliz Pereira Jorge": {
+  "descricao": "jornalista brasileira",
+  "nasc": 1972,
+  "morte": null
+ },
+ "p:Mariliz Pereira Jorge": null,
+ "v:Alex Atala": {
+  "descricao": "chefe de cozinha brasileiro",
+  "nasc": 1968,
+  "morte": null
+ },
+ "v:Mel Gibson": {
+  "descricao": "ator e cineasta estadunidense",
+  "nasc": 1956,
+  "morte": null
+ },
+ "p:Mel Gibson": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/95/Mel_Gibson_Cannes_2016_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Mel_Gibson_Cannes_2016_2.jpg"
+ },
+ "v:Thiago Galhardo": {
+  "descricao": "futebolista brasileiro",
+  "nasc": 1989,
+  "morte": null
+ },
+ "p:Thiago Galhardo": null,
+ "p:Anelis Assumpção": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Anelis.jpg/1280px-Anelis.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Cássio Abreu / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Anelis.jpg"
+ },
+ "v:Masashi Kishimoto": {
+  "descricao": "artista e mangaká japonês",
+  "nasc": 1974,
+  "morte": null
+ },
+ "v:Divina Valéria": {
+  "descricao": "atriz brasileira",
+  "nasc": 1944,
+  "morte": null
+ },
+ "p:Divina Valéria": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/50/2024-07-02_Pr%C3%AAmio_APCA_2024%2C_016_%28Divina_Val%C3%A9ria%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: amigosdaarte / Public domain, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:2024-07-02_Pr%C3%AAmio_APCA_2024,_016_(Divina_Val%C3%A9ria).jpg"
+ },
+ "v:Grupo Especial": {
+  "descricao": "festival anual no Brasil",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Hospital Albert Einstein": {
+  "descricao": "hospital em São Paulo, Brasil",
+  "nasc": null,
+  "morte": null
  }
 }
