@@ -155876,5 +155876,55 @@
   "descricao": "hospital em São Paulo, Brasil",
   "nasc": null,
   "morte": null
+ },
+ "v:Thiago Bertoldo": {
+  "descricao": "cantor brasileiro",
+  "nasc": 1989,
+  "morte": null
+ },
+ "v:Nova Glória": {
+  "descricao": "município brasileiro do estado de Goiás",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Michael Bolton": {
+  "descricao": "Cantor e compositor americano (nascido em 1953)",
+  "nasc": 1953,
+  "morte": null
+ },
+ "p:Michael Bolton": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Michael_Bolton-01.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Alterna2 http://www.alterna2.com / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Michael_Bolton-01.jpg"
+ },
+ "v:Nívea Maria": {
+  "descricao": "atriz brasileira",
+  "nasc": 1947,
+  "morte": null
+ },
+ "v:Cleveland Cavaliers": {
+  "descricao": "time de basquetebol norte-americano",
+  "nasc": null,
+  "morte": null
+ },
+ "v:New York Knicks": {
+  "descricao": "time de basquetebol norte-americano",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Hugo Motta": {
+  "descricao": "113.º presidente da Câmara dos Deputados do Brasil desde 2025",
+  "nasc": 1989,
+  "morte": null
+ },
+ "p:Thiago Bertoldo": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Thaeme_%26_Thiago_%281%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: SBT Interior / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Thaeme_%26_Thiago_(1).jpg"
+ },
+ "p:Nívea Maria": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nivea_maria2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: autor desconhecido / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Nivea_maria2.jpg"
  }
 }
