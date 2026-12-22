@@ -156012,5 +156012,62 @@
   "descricao": "série de TV norte-americana",
   "nasc": null,
   "morte": null
+ },
+ "v:Globoplay Novelas": {
+  "descricao": "canal de televisão por assinatura brasileiro",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Liam Hemsworth": {
+  "descricao": "ator australiano",
+  "nasc": 1990,
+  "morte": null
+ },
+ "p:Liam Hemsworth": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Liam_Hemsworth_June_2016.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Dick Thomas Johnson from Tokyo, Japan / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Liam_Hemsworth_June_2016.jpg"
+ },
+ "v:Laura Pausini": {
+  "descricao": "cantora italiana",
+  "nasc": 1974,
+  "morte": null
+ },
+ "p:Laura Pausini": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Laura_Pausini_a_Sanremo_2026_%28headshot%29.jpg/1280px-Laura_Pausini_a_Sanremo_2026_%28headshot%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Ferdinando Traversa / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Laura_Pausini_a_Sanremo_2026_(headshot).jpg"
+ },
+ "v:Smashing Pumpkins": {
+  "descricao": "Banda estadunidense de rock alternativo",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Kamilla Salgado": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Luis Rubiales": {
+  "descricao": "futebolista espanhol",
+  "nasc": 1977,
+  "morte": null
+ },
+ "p:Luis Rubiales": null,
+ "v:Rosa Montero": {
+  "descricao": "escritora espanhola",
+  "nasc": 1951,
+  "morte": null
+ },
+ "v:Francisco Rocha": {
+  "descricao": "político português",
+  "nasc": 1967,
+  "morte": null
+ },
+ "p:Francisco Rocha": null,
+ "v:Kimi Antonelli": {
+  "descricao": "automobilsta italiano campeão de F1",
+  "nasc": 2006,
+  "morte": null
  }
 }
