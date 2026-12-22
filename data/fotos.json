@@ -155942,5 +155942,75 @@
   "nasc": 1992,
   "morte": null
  },
- "p:Dylan Sprouse": null
+ "p:Dylan Sprouse": null,
+ "v:Gabriel Godoy": {
+  "descricao": "ator e produtor brasileiro",
+  "nasc": 1984,
+  "morte": null
+ },
+ "p:Gabriel Godoy": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Gabriel_Frias_Godoy.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Annajuju007004 / CC0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Gabriel_Frias_Godoy.png"
+ },
+ "v:Fernando Rocha": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Thaís Ferreira": {
+  "descricao": "ativista comunitária, política brasileira negra e eleita vereadora",
+  "nasc": 1988,
+  "morte": null
+ },
+ "p:Thaís Ferreira": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Thais_Ferreira_FotoOficial.jpg/1280px-Thais_Ferreira_FotoOficial.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Xhugogamax / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Thais_Ferreira_FotoOficial.jpg"
+ },
+ "v:Irmãos Russo": {
+  "descricao": "diretores de cinema e televisão norte-americanos",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Madame Teia": {
+  "descricao": "personagem fictícia do Universo Marvel",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Sérgio Dias": {
+  "descricao": "Musicista brasileiro",
+  "nasc": 1951,
+  "morte": null
+ },
+ "v:Lago Superior": {
+  "descricao": "O maior lago de água doce do mundo",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Arquidiocese de São Paulo": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Prison Break": {
+  "descricao": "série de televisão norte-americana",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Black Creek": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Ouro Preto": {
+  "descricao": "município brasileiro no estado de Minas Gerais",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Os Sopranos": {
+  "descricao": "série de TV norte-americana",
+  "nasc": null,
+  "morte": null
+ }
 }
