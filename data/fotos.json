@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-21",
+  "dia": "2026-12-22",
   "n": 100
  },
  "v:Demi Moore": {
@@ -155926,5 +155926,21 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Nivea_maria2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: autor desconhecido / CC BY 2.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Nivea_maria2.jpg"
- }
+ },
+ "v:Los Angeles Clippers": {
+  "descricao": "time de basquetebol norte-americano",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Richard Portnow": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Dylan Sprouse": {
+  "descricao": "ator italiano",
+  "nasc": 1992,
+  "morte": null
+ },
+ "p:Dylan Sprouse": null
 }
