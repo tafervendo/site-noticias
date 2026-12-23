@@ -156069,5 +156069,50 @@
   "descricao": "automobilsta italiano campeão de F1",
   "nasc": 2006,
   "morte": null
+ },
+ "v:Rodrigo De Paul": {
+  "descricao": "futebolista argentino",
+  "nasc": 1994,
+  "morte": null
+ },
+ "p:Rodrigo De Paul": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Rodrigo_De_Paul_Argentina_v_Spain_19_July_2026-159.jpg/1280px-Rodrigo_De_Paul_Argentina_v_Spain_19_July_2026-159.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Rodrigo_De_Paul_Argentina_v_Spain_19_July_2026-159.jpg"
+ },
+ "v:Nathalia Timberg": {
+  "descricao": "atriz, dama do teatro e da teledramaturgia brasileira",
+  "nasc": 1929,
+  "morte": null
+ },
+ "v:Ricardo Pereira": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Oklahoma City Thunder": {
+  "descricao": "time de basquetebol norte-americano",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Ashley Park": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Amanda Bynes": {
+  "descricao": "Atriz e estilista americana",
+  "nasc": 1986,
+  "morte": null
+ },
+ "p:Amanda Bynes": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Amanda_Bynes_2009.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: The Heart Truth / Public domain, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Amanda_Bynes_2009.jpg"
+ },
+ "v:Detroit Pistons": {
+  "descricao": "time de basquetebol norte-americano",
+  "nasc": null,
+  "morte": null
  }
 }
