@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-22",
+  "dia": "2026-12-23",
   "n": 100
  },
  "v:Demi Moore": {
@@ -156114,5 +156114,65 @@
   "descricao": "time de basquetebol norte-americano",
   "nasc": null,
   "morte": null
+ },
+ "v:Benito Di Paula": {
+  "descricao": "cantor, compositor e pianista brasileiro (1941–2026)",
+  "nasc": 1941,
+  "morte": 2026
+ },
+ "v:Sônia Braga": {
+  "descricao": "atriz brasili-americana",
+  "nasc": 1950,
+  "morte": null
+ },
+ "p:Sônia Braga": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/71/S%C3%B4nia_Braga_-_F%C3%AAnix_2016.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Tiitanium / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:S%C3%B4nia_Braga_-_F%C3%AAnix_2016.png"
+ },
+ "v:Heather Locklear": {
+  "descricao": "atriz norte-americana",
+  "nasc": 1961,
+  "morte": null
+ },
+ "p:Heather Locklear": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Heather_Locklear_%282078349596%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Alan Light / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Heather_Locklear_(2078349596)_(cropped).jpg"
+ },
+ "v:Jessica Biel": {
+  "descricao": "Atriz americana",
+  "nasc": 1982,
+  "morte": null
+ },
+ "p:Jessica Biel": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/21/Jessica_Biel_2013.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Jessica_Biel_2013.jpg"
+ },
+ "v:Dirty Harry": {
+  "descricao": "filme estadunidense de ação de 1971 dirigido por Don Siegel",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Barbara Palvin": {
+  "descricao": "modelo e atriz húngara",
+  "nasc": 1993,
+  "morte": null
+ },
+ "v:Erasmo de Roterdã": {
+  "descricao": "Teólogo e filósofo humanista",
+  "nasc": 1466,
+  "morte": 1536
+ },
+ "v:Costa Brava": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "p:Barbara Palvin": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MKr382323_Barbara_Palvin_%28Cannes_2025%29.jpg/1280px-MKr382323_Barbara_Palvin_%28Cannes_2025%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Martin Kraft / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:MKr382323_Barbara_Palvin_(Cannes_2025).jpg"
  }
 }
