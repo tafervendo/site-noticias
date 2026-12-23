@@ -156174,5 +156174,55 @@
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MKr382323_Barbara_Palvin_%28Cannes_2025%29.jpg/1280px-MKr382323_Barbara_Palvin_%28Cannes_2025%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "credito": "Foto: Martin Kraft / CC BY-SA 4.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:MKr382323_Barbara_Palvin_(Cannes_2025).jpg"
+ },
+ "v:Suzana Pires": {
+  "descricao": "Atriz e roteirista brasileira",
+  "nasc": 1976,
+  "morte": null
+ },
+ "p:Suzana Pires": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Suzana_Pires.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Giselle de Prattes / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Suzana_Pires.png"
+ },
+ "v:Dudu Nobre": {
+  "descricao": "cantor e compositor brasileiro",
+  "nasc": 1973,
+  "morte": null
+ },
+ "p:Dudu Nobre": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2023-06-23_Escolas_de_samba_mostram_for%C3%A7a_e_beleza_na_passarela_04_%28cropped%29.jpg/1280px-2023-06-23_Escolas_de_samba_mostram_for%C3%A7a_e_beleza_na_passarela_04_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Agência Brasília / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:2023-06-23_Escolas_de_samba_mostram_for%C3%A7a_e_beleza_na_passarela_04_(cropped).jpg"
+ },
+ "v:Renato Russo": {
+  "descricao": "cantor, compositor, produtor e multi-instrumentista brasileiro (1960–1996)",
+  "nasc": 1960,
+  "morte": 1996
+ },
+ "v:Paul Thomas Anderson": {
+  "descricao": "cineasta norte-americano",
+  "nasc": 1970,
+  "morte": null
+ },
+ "v:Baixada Fluminense": {
+  "descricao": "região geográfica do Rio de Janeiro",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Império Romano": {
+  "descricao": "período pós-republicano da antiga civilização romana",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Sonia Braga": {
+  "descricao": "atriz brasili-americana",
+  "nasc": 1950,
+  "morte": null
+ },
+ "p:Sonia Braga": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/71/S%C3%B4nia_Braga_-_F%C3%AAnix_2016.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Tiitanium / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:S%C3%B4nia_Braga_-_F%C3%AAnix_2016.png"
  }
 }
