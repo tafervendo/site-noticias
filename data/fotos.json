@@ -156319,5 +156319,51 @@
   "descricao": "CEO da OpenAI",
   "nasc": 1985,
   "morte": null
+ },
+ "v:Lana Rhodes": {
+  "descricao": "actriz brasileira",
+  "nasc": 1986,
+  "morte": null
+ },
+ "v:Enzo Díaz": {
+  "descricao": "futebolista argentino",
+  "nasc": 1995,
+  "morte": null
+ },
+ "p:Enzo Díaz": null,
+ "v:Olivia Colman": {
+  "descricao": "Atriz britânica",
+  "nasc": 1974,
+  "morte": null
+ },
+ "p:Olivia Colman": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Olivia_Colman_2022_%28cropped_3%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Raph_PH / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Olivia_Colman_2022_(cropped_3).jpg"
+ },
+ "v:Felipe Neto": {
+  "descricao": "youtuber e empresário brasileiro",
+  "nasc": 1988,
+  "morte": null
+ },
+ "p:Felipe Neto": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/43/Felipe_Neto_at_the_Lady_Night_in_2022_%2801%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Felipe_Neto_at_the_Lady_Night_in_2022_(01).png"
+ },
+ "v:Lucy Liu": {
+  "descricao": "atriz norte-americana",
+  "nasc": 1968,
+  "morte": null
+ },
+ "p:Lucy Liu": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lucy_Liu_MFF_2025.jpg/1280px-Lucy_Liu_MFF_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Montclair Film / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Lucy_Liu_MFF_2025.jpg"
+ },
+ "v:Alisha Boe": {
+  "descricao": "actriz norueguesa",
+  "nasc": 1997,
+  "morte": null
  }
 }
