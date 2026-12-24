@@ -156365,5 +156365,31 @@
   "descricao": "actriz norueguesa",
   "nasc": 1997,
   "morte": null
+ },
+ "v:Valéria Valenssa": {
+  "descricao": "modelo brasileira, ex-Globeleza",
+  "nasc": 1971,
+  "morte": null
+ },
+ "p:Valéria Valenssa": null,
+ "v:Serra Negra": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "p:Rosi Campos": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/74/2022-06-01_Rosi_Campos.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Agência Senado / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:2022-06-01_Rosi_Campos.jpg"
+ },
+ "v:Heloisa Jorge": {
+  "descricao": "actriz angolana",
+  "nasc": 1984,
+  "morte": null
+ },
+ "v:Zorra Total": {
+  "descricao": "programa de televisão humorístico brasileiro produzido e exibido pela Rede Globo",
+  "nasc": null,
+  "morte": null
  }
 }
