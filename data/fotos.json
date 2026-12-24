@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-23",
+  "dia": "2026-12-24",
   "n": 100
  },
  "v:Demi Moore": {
@@ -156289,5 +156289,35 @@
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/DSCF6643_%2854195868890%29_%28cropped%29.jpg/1280px-DSCF6643_%2854195868890%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "credito": "Foto: amigosdaarte / Public domain, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:DSCF6643_(54195868890)_(cropped).jpg"
+ },
+ "v:Celina Leão": {
+  "descricao": "política brasileira, governadora do Distrito Federal desde 2026",
+  "nasc": 1977,
+  "morte": null
+ },
+ "p:Celina Leão": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/F%C3%A1brica_Social_forma_170_alunos%2C_e_nova_turma_far%C3%A1_material_para_hospitais_%28cropped%29.jpg/1280px-F%C3%A1brica_Social_forma_170_alunos%2C_e_nova_turma_far%C3%A1_material_para_hospitais_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Agência Brasília / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:F%C3%A1brica_Social_forma_170_alunos,_e_nova_turma_far%C3%A1_material_para_hospitais_(cropped).jpg"
+ },
+ "v:Mariene de Castro": {
+  "descricao": "cantora brasileira",
+  "nasc": 1978,
+  "morte": null
+ },
+ "p:Mariene de Castro": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Mariene_de_Castro_-_26%C2%B0_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira%2C_2015.jpg/1280px-Mariene_de_Castro_-_26%C2%B0_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira%2C_2015.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: 26° Prêmio da Música Brasileira / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Mariene_de_Castro_-_26%C2%B0_Pr%C3%AAmio_da_M%C3%BAsica_Brasileira,_2015.jpg"
+ },
+ "v:Daniela Camargo": {
+  "descricao": "actriz brasileira",
+  "nasc": 1973,
+  "morte": null
+ },
+ "v:Sam Altman": {
+  "descricao": "CEO da OpenAI",
+  "nasc": 1985,
+  "morte": null
  }
 }
