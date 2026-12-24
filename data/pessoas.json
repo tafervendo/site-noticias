@@ -3028,6 +3028,15 @@
   "nome": "Paolla Oliveira",
   "itens": [
    {
+    "titulo": "Paolla Oliveira abre álbum de dezembro com dias de samba e praia: 'Tá liberado'",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/paolla-abre-album-de-dezembro.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-24T00:18:00+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Falta pouquinho! À espera de Rio, Sabrina Sato ganha homenagem de Anitta, Paolla Oliveira e outras 7 rainhas do Carnaval e prepara maternidade com bondinho, Cristo Redentor e doces personalizados",
     "link": "https://www.terra.com.br/diversao/carnaval/falta-pouquinho-a-espera-de-rio-sabrina-sato-ganha-homenagem-de-anitta-paolla-oliveira-e-outras-7-rainhas-do-carnaval-e-prepara-maternidade-com-bondinho-cristo-redentor-e-doces-personalizados,06bd5361e3712df5d2d5c462282bd00fvtcnafyc.html",
     "fonte": "Terra",
@@ -3557,15 +3566,6 @@
     "data": "2026-11-21T01:40:22+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Paolla Oliveira brilha no ensaio de quadra da Imperatriz",
-    "link": "https://gshow.globo.com/carnaval/2027/noticia/paolla-oliveira-brilha-no-ensaio-de-quadra-da-imperatriz.ghtml",
-    "fonte": "Gshow",
-    "categoria": "televisao",
-    "data": "2026-11-21T01:00:55.025804+00:00",
-    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
    }
   ],
   "publicada": true
@@ -4061,6 +4061,15 @@
  "virginia-fonseca": {
   "nome": "Virginia Fonseca",
   "itens": [
+   {
+    "titulo": "Virginia Fonseca presenteia maquiador com relógio de luxo de R$ 30 mil: 'Onde eu vou usar?'",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/virginia-fonseca-presenteia-maquiador-com-relogio-de-luxo-nem-sei-onde-vou-usar.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-24T01:45:55.876199+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Virginia Fonseca, Neymar, Kris Jenner e mais: confira as árvores de Natal dos famosos",
     "link": "https://revistaquem.globo.com/casa-dos-famosos/noticia/2026/12/virginia-fonseca-neymar-kris-jenner-e-mais-confira-as-arvores-de-natal-dos-famosos.ghtml",
@@ -4589,15 +4598,6 @@
     "fonte": "Quem",
     "categoria": "celebridades",
     "data": "2026-12-06T18:48:15.458223+00:00",
-    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Virginia Fonseca e César Ramos são flagrados juntos em Goiânia; veja onde os dois estiveram",
-    "link": "https://contigo.com.br/noticias/famosos/virginia-fonseca-e-cesar-ramos-sao-flagrados-juntos-em-goiania-veja-onde-os-dois-estiveram.phtml",
-    "fonte": "Contigo",
-    "categoria": "celebridades",
-    "data": "2026-12-06T18:06:12+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
    }
@@ -9535,6 +9535,60 @@
   "nome": "Sabrina Sato",
   "itens": [
    {
+    "titulo": "Sabrina Sato é parabenizada pela Vila Isabel por nascimento de filho Rio: 'Aqui ele tem uma imensa família'",
+    "link": "https://gshow.globo.com/carnaval/2027/noticia/sabrina-sato-e-parabenizada-pela-vila-isabel-por-nascimento-de-rio.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-24T02:27:15+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Sabrina Sato e Nicolas Prattes mostram parto do filho: 'Nosso Rio de amor chegou!'",
+    "link": "https://gshow.globo.com/comportamento/maternidade/noticia/sabrina-sato-e-nicolas-prattes-mostram-parto-do-filho-nosso-rio-de-amor-chegou.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-24T01:58:53+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Famosos parabenizam Sabrina Sato e Nicolas Prattes pelo nascimento de Rio",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/famosos-parabenizam-sabrina-sato-e-nicolas-prattes-pelo-nascimento-de-rio.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-24T01:40:47+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Sabrina Sato e Nicolas Prattes mostram momento do parto do filho: 'Agora, a nossa vida muda'; vídeo",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/sabrina-sato-e-nicolas-prattes-mostram-rostinho-do-filho-pela-primeira-vez.ghtml",
+    "fonte": "Quem",
+    "categoria": "virais",
+    "data": "2026-12-24T01:40:01+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Tente não chorar! Nicolas Prattes vai às lágrimas no parto de Sabrina Sato, e reação de Zoe ao conhecer o irmão Rio encanta. Assista",
+    "link": "https://www.terra.com.br/diversao/gente/tente-nao-chorar-nicolas-prattes-vai-as-lagrimas-no-parto-de-sabrina-sato-e-reacao-de-zoe-ao-conhecer-o-irmao-rio-encanta-assista,f8685882e34acf31da6b0a5721d2d38cfplwlz74.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-24T00:20:08+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nicolas_Prattes_in_2020.jpg/1280px-Nicolas_Prattes_in_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Giselle de Prattes / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Sabrina Sato surpreende ao exibir imagens inéditas do nascimento do filho com Nicolas Prattes",
+    "link": "https://contigo.com.br/noticias/famosos/sabrina-sato-surpreende-ao-exibir-imagens-ineditas-do-nascimento-do-filho-com-nicolas-prattes.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-23T23:18:32+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Sabrina Sato compartilha primeiro registro de Rio e se declara a Nicolas Prattes: 'Meu amor'",
     "link": "https://gshow.globo.com/comportamento/maternidade/noticia/sabrina-sato-compartilha-primeiro-registro-de-rio-e-mostra-pezinhos-do-filho.ghtml",
     "fonte": "Gshow",
@@ -10019,60 +10073,6 @@
     "data": "2026-12-05T11:51:16.497331+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Sabrina Sato: 'Parece que eu estou sendo mãe pela primeira vez'",
-    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/sabrina-sato-parece-que-eu-estou-sendo-mae-pela-primeira-vez.ghtml",
-    "fonte": "Quem",
-    "categoria": "celebridades",
-    "data": "2026-12-04T18:01:53.623512+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Sabrina Sato faz desabafo na reta final da gravidez sobre o nascimento do filho",
-    "link": "https://contigo.com.br/noticias/famosos/sabrina-sato-faz-desabafo-na-reta-final-da-gravidez-sobre-o-nascimento-do-filho.phtml",
-    "fonte": "Contigo",
-    "categoria": "celebridades",
-    "data": "2026-12-04T17:47:04+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Nasceu? Sabrina Sato mostra rosto do segundo filho e encanta fãs",
-    "link": "https://contigo.com.br/noticias/famosos/nasceu-sabrina-sato-mostra-rosto-do-segundo-filho-e-encanta-fas.phtml",
-    "fonte": "Contigo",
-    "categoria": "celebridades",
-    "data": "2026-12-04T15:25:58+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Sabrina Sato fala sobre perda de sono por ansiedade na reta final da gravidez: 'Lembro de tudo que ainda tenho pra fazer'",
-    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/sabrina-sato-fala-sobre-ultimo-mes-de-gestacao.ghtml",
-    "fonte": "Quem",
-    "categoria": "celebridades",
-    "data": "2026-12-04T12:42:33.788495+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Sabrina Sato conta que pets sentiram gravidez dela e brinca: 'E o chulé do Nicolas também'",
-    "link": "https://gshow.globo.com/gnt/noticia/sabrina-sato-conta-que-pets-sentiram-gravidez-dela-e-brinca-e-o-chule-do-nicolas-tambem.ghtml",
-    "fonte": "Gshow",
-    "categoria": "televisao",
-    "data": "2026-12-04T02:10:19.027702+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Duda Nagle deixa apartamento onde morou após separação de Sabrina Sato: 'Fase mais conturbada da minha vida'",
-    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/duda-nagle-deixa-apartamento-onde-morou-apos-separacao-de-sabrina-sato-fase-mais-conturbada-da-minha-vida.ghtml",
-    "fonte": "Gshow",
-    "categoria": "televisao",
-    "data": "2026-12-03T15:24:50.359060+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/79/Duda_Nagle_png.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Enzo Raifons / CC0, via Wikimedia Commons"
    }
   ],
   "publicada": true
@@ -13683,6 +13683,15 @@
  "roberto-carlos": {
   "nome": "Roberto Carlos",
   "itens": [
+   {
+    "titulo": "Você sabia? Roberto Carlos teve o filho como convidado em seu primeiro especial de Natal",
+    "link": "https://caras.com.br/tv/voce-sabia-roberto-carlos-teve-o-filho-como-convidado-em-seu-primeiro-especial-de-natal.phtml",
+    "fonte": "Caras",
+    "categoria": "curiosidades",
+    "data": "2026-12-23T23:52:08+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg/1280px-Roberto_Carlos_Credicard_Hall_%2842626066250%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Teca Lamboglia from São Paulo, Brasil / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Roberto Carlos celebra a arte de saber viver em especial de fim de ano; veja onde assistir",
     "link": "https://gshow.globo.com/tv/noticia/roberto-carlos-celebra-a-arte-de-saber-viver-em-especial-de-fim-de-ano-veja-onde-assistir.ghtml",
@@ -19792,6 +19801,15 @@
   "nome": "Renata Vasconcellos",
   "itens": [
    {
+    "titulo": "Renata Vasconcellos aproveita salão de beleza com a irmã gêmea",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/renata-vasconcellos-aproveita-salao-de-beleza-com-a-irma-gemea.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-24T01:45:55.876199+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/82/Renata_Vasconcellos_01_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Nathália Carvalho / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Público detona 'Jornal Nacional' após texto de Renata Vasconcellos: 'Canalhice'",
     "link": "https://www.terra.com.br/diversao/tv/publico-detona-jornal-nacional-apos-texto-de-renata-vasconcellos-canalhice,acc05ddcbf2c73cfd6d9ed1f32fe5758y2sgyb8l.html",
     "fonte": "Terra",
@@ -20335,6 +20353,60 @@
  "nicolas-prattes": {
   "nome": "Nicolas Prattes",
   "itens": [
+   {
+    "titulo": "Sabrina Sato e Nicolas Prattes mostram parto do filho: 'Nosso Rio de amor chegou!'",
+    "link": "https://gshow.globo.com/comportamento/maternidade/noticia/sabrina-sato-e-nicolas-prattes-mostram-parto-do-filho-nosso-rio-de-amor-chegou.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-24T01:58:53+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Famosos parabenizam Sabrina Sato e Nicolas Prattes pelo nascimento de Rio",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/famosos-parabenizam-sabrina-sato-e-nicolas-prattes-pelo-nascimento-de-rio.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-24T01:40:47+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Sabrina Sato e Nicolas Prattes mostram momento do parto do filho: 'Agora, a nossa vida muda'; vídeo",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/sabrina-sato-e-nicolas-prattes-mostram-rostinho-do-filho-pela-primeira-vez.ghtml",
+    "fonte": "Quem",
+    "categoria": "virais",
+    "data": "2026-12-24T01:40:01+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Tente não chorar! Nicolas Prattes vai às lágrimas no parto de Sabrina Sato, e reação de Zoe ao conhecer o irmão Rio encanta. Assista",
+    "link": "https://www.terra.com.br/diversao/gente/tente-nao-chorar-nicolas-prattes-vai-as-lagrimas-no-parto-de-sabrina-sato-e-reacao-de-zoe-ao-conhecer-o-irmao-rio-encanta-assista,f8685882e34acf31da6b0a5721d2d38cfplwlz74.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-24T00:20:08+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nicolas_Prattes_in_2020.jpg/1280px-Nicolas_Prattes_in_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Giselle de Prattes / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Sabrina Sato surpreende ao exibir imagens inéditas do nascimento do filho com Nicolas Prattes",
+    "link": "https://contigo.com.br/noticias/famosos/sabrina-sato-surpreende-ao-exibir-imagens-ineditas-do-nascimento-do-filho-com-nicolas-prattes.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-23T23:18:32+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Nicolas Prattes fala sobre o nascimento do filho, Rio: ‘Você é a nossa oração atendida’",
+    "link": "https://caras.com.br/bebe/nicolas-prattes-fala-sobre-o-nascimento-do-filho-rio-voce-e-a-nossa-oracao-atendida.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-23T23:08:14+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nicolas_Prattes_in_2020.jpg/1280px-Nicolas_Prattes_in_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Giselle de Prattes / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Sabrina Sato compartilha primeiro registro de Rio e se declara a Nicolas Prattes: 'Meu amor'",
     "link": "https://gshow.globo.com/comportamento/maternidade/noticia/sabrina-sato-compartilha-primeiro-registro-de-rio-e-mostra-pezinhos-do-filho.ghtml",
@@ -25777,6 +25849,15 @@
   "nome": "Rafa Kalimann",
   "itens": [
    {
+    "titulo": "Rafa Kalimann mostra fazenda luxuosa da família após reforma: “Estamos felizes”; veja como ficou reproducao instagram",
+    "link": "https://hugogloss.uol.com.br/famosos/rafa-kalimann-fazenda/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-23T23:13:46+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/63/RafaKalimann2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Cortes PODDELAS [OFICIAL ] / CC BY 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Rafa Kalimann revela resultado de reforma em fazenda e celebra Natal após mudanças: 'Nossa cara'",
     "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/rafa-kalimann-revela-fotos-do-resultado-de-reforma-na-fazenda-nossa-cara.ghtml",
     "fonte": "Gshow",
@@ -27082,6 +27163,15 @@
  "sasha-meneghel": {
   "nome": "Sasha Meneghel",
   "itens": [
+   {
+    "titulo": "Atitude de João Lucas com Sasha Meneghel viraliza e chama atenção: ‘Ele é’",
+    "link": "https://contigo.com.br/noticias/famosos/atitude-de-joao-lucas-com-sasha-meneghel-viraliza-e-chama-atencao-ele-e.phtml",
+    "fonte": "Contigo",
+    "categoria": "virais",
+    "data": "2026-12-24T01:02:52+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Arezzo_Inverno_2019_com_Sasha_Meneghel_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Arezzo Brasil - YouTube / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "30 looks para se inspirar: de Sabrina Sato e Sasha Meneghel a Anne Hathaway e Bruna Biancardi, as grávidas de 2026 deram um banho de referência em moda, beleza e até na escolha dos nomes dos bebês",
     "link": "https://www.terra.com.br/diversao/gente/30-looks-para-se-inspirar-de-sabrina-sato-e-sasha-meneghel-a-anne-hathaway-e-bruna-biancardi-as-gravidas-de-2026-deram-um-banho-de-referencia-em-moda-beleza-e-ate-na-escolha-dos-nomes-dos-bebes,f4991cd3caa4806f78bd4d13cb0e6075jvl6t2bj.html",
@@ -33462,6 +33552,15 @@
   "nome": "Mari Gonzalez",
   "itens": [
    {
+    "titulo": "Mari Gonzalez exibe abdômen trincado em fotos de biquíni e recebe elogios de seguidores",
+    "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/mari-gonzalez-abre-album-de-fotos-de-biquini-em-salvador-mood-ativado.ghtml",
+    "fonte": "Gshow",
+    "categoria": "virais",
+    "data": "2026-12-24T01:29:37+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mari_Gonzalez_-_Mesacast_BBB_2024_%282%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Juliette, Mari Gonzalez, Kerline Cardoso e mais: ex-BBBs curtem dia de verão em praias; veja fotos",
     "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/juliette-mari-gonzalez-milena-moreira-e-mais-ex-bbbs-curtem-dia-de-verao-em-praias-veja-fotos.ghtml",
     "fonte": "Gshow",
@@ -34595,6 +34694,15 @@
  "viviane-araujo": {
   "nome": "Viviane Araújo",
   "itens": [
+   {
+    "titulo": "Viviane Araujo posta álbum de fotos com a família e tamanho da árvore de Natal impressiona",
+    "link": "https://gshow.globo.com/cultura-pop/noticia/viviane-araujo-posta-album-de-fotos-com-a-familia-e-tamanho-da-arvore-de-natal-impressiona.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-24T01:45:55.876199+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fe/2023-06-23_Viviane_Ara%C3%BAjo_02.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Agência Brasília / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Viviane Araújo e mais famosos curtem show da Xuxa no Maracanã; veja fotos",
     "link": "https://www.terra.com.br/diversao/gente/viviane-araujo-e-mais-famosos-curtem-show-da-xuxa-no-maracana-veja-fotos,452431d8e00688e03f5bc506cca1ae4e92pwii6t.html",
@@ -35735,6 +35843,15 @@
  "maju-coutinho": {
   "nome": "Maju Coutinho",
   "itens": [
+   {
+    "titulo": "De Sasha Meneghel a Maju Coutinho: Veja as 15 famosas que anunciaram gravidez em 2026",
+    "link": "https://www.terra.com.br/diversao/gente/de-sasha-meneghel-a-maju-coutinho-veja-as-15-famosas-que-anunciaram-gravidez-em-2026,b4b230e6cad0a0c527d6b96bc5e7d97ahqenxcft.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-24T00:08:52+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Maju_Coutinho%2C_2023.jpg/1280px-Maju_Coutinho%2C_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Maju Coutinho ganha chá de bebê da equipe do 'Fantástico'",
     "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/maju-coutinho-ganha-cha-de-bebe-da-equipe-do-fantastico.ghtml",
@@ -36915,6 +37032,24 @@
  "tati-machado": {
   "nome": "Tati Machado",
   "itens": [
+   {
+    "titulo": "Tati Machado posa com filho de um mês e se declara: 'Meu lugar preferido'",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/tati-machado-posa-com-filho-e-se-declara-meu-lugar-preferido.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-24T02:43:32+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tati_Machado.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Tati Machado encanta ao posar agarrada com filho de um mês: 'Lugar preferido'",
+    "link": "https://www.terra.com.br/diversao/gente/tati-machado-encanta-ao-posar-agarrada-com-filho-de-um-mes-lugar-preferido,1f6273a386cc58f8a4ca9c82ad0993de0emgoilu.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-24T01:11:46+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tati_Machado.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Tati Machado enaltece o marido em meio a tarefas do dia a dia com filho de um mês: 'Pai presente'",
     "link": "https://revistaquem.globo.com/noticias/trend/noticia/2026/12/tati-machado-enaltece-o-marido-em-meio-a-tarefas-do-dia-a-dia-pai-presente.ghtml",
@@ -39584,6 +39719,15 @@
   "nome": "Bruce Willis",
   "itens": [
    {
+    "titulo": "Bruce Willis: Esposa dá atualização comovente do quadro de saúde do ator após diagnóstico de demência Bruce Willis: Esposa dá atualização comovente do quadro de saúde do ator após diagnóstico de demência",
+    "link": "https://hugogloss.uol.com.br/famosos/bruce-willis-esposa/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-23T23:04:36+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bruce_Willis_by_Gage_Skidmore_3.jpg/1280px-Bruce_Willis_by_Gage_Skidmore_3.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Gage Skidmore / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Bruce Willis aparece sorridente ao lado da filha em novo registro: 'Gratidão'",
     "link": "https://www.terra.com.br/diversao/gente/bruce-willis-aparece-sorridente-ao-lado-da-filha-em-novo-registro-gratidao,f0864cfed6b3aae226d1886f3396e8a041cml13w.html",
     "fonte": "Terra",
@@ -39922,6 +40066,15 @@
  "ana-paula-renault": {
   "nome": "Ana Paula Renault",
   "itens": [
+   {
+    "titulo": "Lembra deles? Os campeões do BBB que conquistaram espaço na TV após o reality assim como Ana Paula Renault",
+    "link": "https://caras.com.br/tv/lembra-deles-os-campeoes-do-bbb-que-conquistaram-espaco-na-tv-apos-o-reality-assim-como-ana-paula-renault.phtml",
+    "fonte": "Caras",
+    "categoria": "televisao",
+    "data": "2026-12-23T23:26:50+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ana_Paula_Renault_em_janeiro_de_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Demitida? Ana Paula Renault fala pela primeira vez após ter programa cancelado na Globo",
     "link": "https://contigo.com.br/noticias/famosos/demitida-ana-paula-renault-fala-pela-primeira-vez-apos-ter-programa-cancelado-na-globo.phtml",
@@ -40437,6 +40590,15 @@
  "claudia-raia": {
   "nome": "Claudia Raia",
   "itens": [
+   {
+    "titulo": "Claudia Raia celebra 60 anos e recebe homenagem emocionante do filho Enzo Celulari; veja",
+    "link": "https://caras.com.br/atualidades/claudia-raia-celebra-60-anos-e-recebe-homenagem-emocionante-do-filho-enzo-celulari-veja.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-23T23:08:03+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Caudia_Raia_no_Sem_Censura_TV_Brasil.jpg/1280px-Caudia_Raia_no_Sem_Censura_TV_Brasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Bastidores da Telinha / CC0, via Wikimedia Commons"
+   },
    {
     "titulo": "Claudia Raia ganha declaração emocionante de Enzo Celulari ao celebrar chegada dos 60 anos",
     "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/claudia-raia-ganha-declaracao-emocionante-de-enzo-celulari-ao-celebrar-chegada-dos-60-anos.ghtml",
@@ -41658,6 +41820,24 @@
  "justin-timberlake": {
   "nome": "Justin Timberlake",
   "itens": [
+   {
+    "titulo": "Justin Timberlake relata primeira conversa com o pai após abuso sexual na infância",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/justin-timberlake-detalha-conversa-com-seu-pai-apos-abuso-sexual-na-infancia.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-24T00:51:36+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Justin_Timberlake_Cannes_2016_-_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Justin Timberlake revela conversa sensível com o pai após abuso sexual na infância: ‘Me vi inconsolável’ Justin Timberlake revela conversa sensível com o pai após abuso sexual na infância: ‘Me vi inconsolável’",
+    "link": "https://hugogloss.uol.com.br/famosos/justin-timberlake-pai-abuso/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-23T21:38:14+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Justin_Timberlake_Cannes_2016_-_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Jessica Biel quebra silêncio sobre suposta traição de Justin Timberlake com atriz e revela o que realmente a abalou: “Partiu meu coração” Jessica Biel e Justin Timberlake se casaram em 2012. (Foto: Getty Images)",
     "link": "https://hugogloss.uol.com.br/buzz/vinoinstagram/jessica-biel-justin/",
@@ -47768,6 +47948,15 @@
   "nome": "Clint Eastwood",
   "itens": [
    {
+    "titulo": "Causa da morte de Clint Eastwood é revelada",
+    "link": "https://www.terra.com.br/diversao/gente/causa-da-morte-de-clint-eastwood-e-revelada,b4a8dcea06701e8b4d25de1f15617e2e0omx6p99.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-24T01:22:06+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Lance Cpl. Melissa I. Ugalde / Public domain, via Wikimedia Commons"
+   },
+   {
     "titulo": "Clint Eastwood deixa fortuna de R$ 2,3 bilhões aos oito filhos, diz site",
     "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/clint-eastwood-deixa-heranca-avaliada-em-us-400-milhoes-para-filhos-diz-site.ghtml",
     "fonte": "Quem",
@@ -49548,6 +49737,15 @@
   "nome": "Mateus Solano",
   "itens": [
    {
+    "titulo": "'Lá na Minha Terra': Mateus Solano surge sem camisa e espanta a web: 'Ele tá assim?'",
+    "link": "https://www.terra.com.br/diversao/tv/novelas/la-na-minha-terra-mateus-solano-surge-sem-camisa-e-espanta-a-web-ele-ta-assim,c83458d2ef796fbd7cf78263f7b25420aipjsq3u.html",
+    "fonte": "Terra",
+    "categoria": "virais",
+    "data": "2026-12-24T00:23:24+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ed/25o_Premio_da_Musica_Brasileira_%2814189711785%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: 25º Prêmio da Música Brasileira / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Mateus Solano muda hábitos em família e adota rotina especial ao lado dos 2 filhos; entenda",
     "link": "https://caras.com.br/atualidades/mateus-solano-educacao-sustentavel-flora-benjamin.phtml",
     "fonte": "Caras",
@@ -50711,6 +50909,15 @@
  "maya-massafera": {
   "nome": "Maya Massafera",
   "itens": [
+   {
+    "titulo": "Supla, Diego Alemão, Maya Massafera, Maria Melilo, Max Porto, Carol Nakamura, Gkay: veja os nomes ventilados para o BBB 27",
+    "link": "https://www.terra.com.br/diversao/tv/reality-shows/supla-diego-alemao-maya-massafera-maria-melilo-max-porto-carol-nakamura-gkay-veja-os-nomes-ventilados-para-o-bbb-27,5967dc991e6dc1ff981a325be91f2669slnz6g2q.html",
+    "fonte": "Terra",
+    "categoria": "televisao",
+    "data": "2026-12-24T00:35:04+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maya_Massafera_-_Stories_da_Mans%C3%A3o_2026.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Maya Massafera exibe corpo após gastar 5 milhões em cirurgias, e web reage: 'Melhorou muito'",
     "link": "https://revistaquem.globo.com/moda-e-beleza/estetica/noticia/2026/12/maya-massafera-exibe-corpo-apos-gastar-5-milhoes-em-cirurgias-e-web-reage-melhorou-muito.ghtml",
@@ -60141,6 +60348,48 @@
     "data": "2026-12-23T20:40:00+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/71/Reginaldo_Lopes_em_junho_de_2018_%28recorte%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Luis Macedo/Câmara dos Deputados / CC BY 3.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "any-gabrielly": {
+  "nome": "Any Gabrielly",
+  "itens": [
+   {
+    "titulo": "Atriz da Netflix, Any Gabrielly revela que foi impedida de doar sangue: 'Sou solteira e transo'",
+    "link": "https://www.terra.com.br/diversao/gente/atriz-da-netflix-any-gabrielly-revela-que-foi-impedida-de-doar-sangue-sou-solteira-e-transo,a9a1f4165867370f6911503b3bb8749675nsqp3p.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-24T01:23:09+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/62/Any_Gabrielly_2021.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: XIXRogerW / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "dede-santana": {
+  "nome": "Dedé Santana",
+  "itens": [
+   {
+    "titulo": "Aos 90 anos, Dedé Santana realiza protocolo de rejuvenescimento facial; veja antes e depois",
+    "link": "https://revistaquem.globo.com/moda-e-beleza/estetica/noticia/2026/12/aos-90-anos-dede-santana-realiza-protocolo-de-rejuvenescimento-facial-veja-antes-e-depois.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-24T00:45:24+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/DSCF6643_%2854195868890%29_%28cropped%29.jpg/1280px-DSCF6643_%2854195868890%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: amigosdaarte / Public domain, via Wikimedia Commons"
+   }
+  ]
+ },
+ "lucas-bravo": {
+  "nome": "Lucas Bravo",
+  "itens": [
+   {
+    "titulo": "Emily em Paris: Lucas Bravo, o Gabriel, revela que pediu para ter papel reduzido na quinta temporada e explica o motivo Lucas Bravo explica papel reduzido em “Emily em Paris” e revela bastidores de decisão (Foto: Caroline Dubois/Netflix)",
+    "link": "https://hugogloss.uol.com.br/tv/series/lucas-bravo-emily-em-paris/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-24T00:33:09+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/01/Lucas_Bravo.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: am730 / CC BY 3.0, via Wikimedia Commons"
    }
   ]
  }
