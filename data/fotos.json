@@ -156473,5 +156473,35 @@
   "descricao": "escritor russo",
   "nasc": 1828,
   "morte": 1910
+ },
+ "v:Nara Leão": {
+  "descricao": "cantora e compositora brasileira",
+  "nasc": 1942,
+  "morte": 1989
+ },
+ "v:Gerard Piqué": {
+  "descricao": "futebolista espanhol",
+  "nasc": 1987,
+  "morte": null
+ },
+ "p:Gerard Piqué": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gerard_Piqu%C3%A9_2017.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Кирилл Венедиктов / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Gerard_Piqu%C3%A9_2017.jpg"
+ },
+ "v:Ian Somerhalder": {
+  "descricao": "Ator norte-americano",
+  "nasc": 1978,
+  "morte": null
+ },
+ "v:Nikki Reed": {
+  "descricao": "Atriz americana",
+  "nasc": 1988,
+  "morte": null
+ },
+ "p:Nikki Reed": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nikki_Reed_Comic-Con_3%2C_2012.jpg/1280px-Nikki_Reed_Comic-Con_3%2C_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Gage Skidmore / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Nikki_Reed_Comic-Con_3,_2012.jpg"
  }
 }
