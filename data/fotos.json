@@ -156427,5 +156427,51 @@
   "descricao": "escritor russo",
   "nasc": 1821,
   "morte": 1881
+ },
+ "v:Gabi Guimarães": {
+  "descricao": "jogadora de voleibol brasileira",
+  "nasc": 1994,
+  "morte": null
+ },
+ "p:Gabi Guimarães": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2022-09-17_Deutschland_gegen_Brasilien_%28Volleyball-Freundschaftsspiel_der_Frauen%29_by_Sandro_Halank%E2%80%93080.jpg/1280px-2022-09-17_Deutschland_gegen_Brasilien_%28Volleyball-Freundschaftsspiel_der_Frauen%29_by_Sandro_Halank%E2%80%93080.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Sandro Halank , Wikimedia Commons / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:2022-09-17_Deutschland_gegen_Brasilien_(Volleyball-Freundschaftsspiel_der_Frauen)_by_Sandro_Halank%E2%80%93080.jpg"
+ },
+ "v:Jovem Pan": {
+  "descricao": "rede de rádio brasileira",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Los Angeles Lakers": {
+  "descricao": "time de basquetebol norte-americano",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Clash Royale": {
+  "descricao": "jogo eletrônico de 2016",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Jump Festa": {
+  "descricao": "convenção de anime e mangá em Tóquio, Japão",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Felipe Lucas": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Jorge Ben": {
+  "descricao": "violonista, pandeirista, guitarrista, percussionista, cantor e compositor brasileiro",
+  "nasc": 1942,
+  "morte": null
+ },
+ "p:Jorge Ben": null,
+ "v:Liev Tolstói": {
+  "descricao": "escritor russo",
+  "nasc": 1828,
+  "morte": 1910
  }
 }

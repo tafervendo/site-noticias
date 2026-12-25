@@ -316,6 +316,24 @@
   "nome": "Ana Castela",
   "itens": [
    {
+    "titulo": "Simone Mendes, Ana Castela, Virginia e mais: veja o Natal dos famosos",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/simone-mendes-ana-castela-virginia-e-mais-veja-como-foi-o-natal-dos-famosos.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T14:47:46+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/50/31.01.2026_%E2%80%93_Governador_Eduardo_Leite_participa_da_segunda_noite_do_Planeta_Atl%C3%A2ntida_-_55072122491_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Governo RS / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "No Natal, Ana Castela senta entre dois casais e brinca com solteirice: 'Não aguento mais'",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/no-natal-ana-castela-senta-entre-dois-casais-e-brinca-com-solteirice-nao-aguento-mais.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T14:26:54+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Onda de calor leva Virginia, Ana Castela e mais famosos para praias e piscinas; tem até banho de mangueira",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/calor-escaldante-leva-virginia-fonseca-ana-castela-e-mais-famosos-para-praias-e-piscinas.ghtml",
     "fonte": "Gshow",
@@ -834,24 +852,6 @@
     "fonte": "Quem",
     "categoria": "celebridades",
     "data": "2026-11-26T01:06:41.622359+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Com celulares proibidos após às 23h e presença de Jon Vlogs, Ana Castela discursa em festão: 'Vida de artista não é fácil'",
-    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/com-celulares-proibidos-apos-as-23h-ana-castela-discursa-em-festao-tematico-essa-vida-de-artista-nao-e-facil.ghtml",
-    "fonte": "Gshow",
-    "categoria": "televisao",
-    "data": "2026-11-24T09:02:20.284624+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Ana Castela aposta em visual rosa e cachos para celebrar aniversário de 23 anos; veja",
-    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/ana-castela-celebra-aniversario-de-23-anos-com-festa-tematica.ghtml",
-    "fonte": "Gshow",
-    "categoria": "televisao",
-    "data": "2026-11-24T00:21:25.928416+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
    }
@@ -2776,6 +2776,15 @@
   "nome": "Larissa Manoela",
   "itens": [
    {
+    "titulo": "Sabrina Sato, Virginia, Larissa Manoela e mais; veja looks escolhidos pelos famosos para a ceia de Natal",
+    "link": "https://caras.com.br/atualidades/sabrina-sato-virginia-larissa-manoela-e-mais-veja-looks-escolhidos-pelos-famosos-para-a-ceia-de-natal.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-25T16:02:12+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "De volta ao Brasil, Larissa Manoela se solta em aula de dança com funk e brinca: 'Correndo atrás do balde'; vídeos",
     "link": "https://revistaquem.globo.com/saude/fitness/noticia/2026/12/de-volta-ao-brasil-larissa-manoela-se-solta-em-aula-de-danca-com-funk-e-brinca-equilibrio-e-tudo.ghtml",
     "fonte": "Quem",
@@ -3600,6 +3609,24 @@
  "patricia-poeta": {
   "nome": "Patrícia Poeta",
   "itens": [
+   {
+    "titulo": "Vídeos do episódio de 'Encontro com Patrícia Poeta' de sexta-feira, 25 de dezembro de 2026",
+    "link": "https://gshow.globo.com/tv/encontro-com-patricia-poeta/episodio/2026/12/25/videos-do-episodio-de-encontro-com-patricia-poeta-de-sexta-feira-25-de-dezembro-de-2026.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T16:00:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Patr%C3%ADcia_Poeta_001_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: BemDevassa / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Quem é o filho de Patrícia Poeta? Famoso tem 24 anos",
+    "link": "https://tvfoco.uai.com.br/quem-e-o-filho-de-patricia-poeta-famoso-tem-24-anos/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-25T12:00:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Patr%C3%ADcia_Poeta_001_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: BemDevassa / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Vídeos do episódio de 'Encontro com Patrícia Poeta' de quinta-feira, 24 de dezembro de 2026",
     "link": "https://gshow.globo.com/tv/encontro-com-patricia-poeta/episodio/2026/12/24/videos-do-episodio-de-encontro-com-patricia-poeta-de-quinta-feira-24-de-dezembro-de-2026.ghtml",
@@ -5709,6 +5736,15 @@
   "nome": "Bianca Andrade",
   "itens": [
    {
+    "titulo": "Bianca Andrade, Rafa Kalimann e mais: veja como foi a noite de Natal dos ex-BBBs",
+    "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/bianca-andrade-rafa-kalimann-e-mais-veja-como-foi-a-noite-de-natal-dos-ex-bbbs.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T15:45:08+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Web_Summit_Rio_2025_-_1251_%2854487944998%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Bianca Andrade relembra Natal na infância e revela tradição com filho: 'Longe da tecnologia'",
     "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/bianca-andrade-relembra-natal-na-infancia-e-revela-tradicao-com-filho-longe-da-tecnologia.ghtml",
     "fonte": "Gshow",
@@ -6236,15 +6272,6 @@
     "fonte": "Quem",
     "categoria": "celebridades",
     "data": "2026-11-23T22:23:57.652952+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Web_Summit_Rio_2025_-_1251_%2854487944998%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Bianca Andrade reage ao nascimento do segundo filho de Fred Bruno e manda recado ao ex Foto: Globo/Manoella Mello; Beatriz Damy",
-    "link": "https://hugogloss.uol.com.br/famosos/bianca-filho-fred/",
-    "fonte": "Hugo Gloss",
-    "categoria": "celebridades",
-    "data": "2026-11-23T12:26:28+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Web_Summit_Rio_2025_-_1251_%2854487944998%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
    }
@@ -6924,6 +6951,15 @@
   "nome": "Flávio Bolsonaro",
   "itens": [
    {
+    "titulo": "Flávio Bolsonaro posa com a família no Natal e aparência das filhas vira assunto",
+    "link": "https://contigo.com.br/noticias/famosos/flavio-bolsonaro-posa-com-a-familia-no-natal-e-aparencia-das-filhas-vira-assunto.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-25T14:04:35+00:00",
+    "imagem": "",
+    "credito": ""
+   },
+   {
     "titulo": "Flávio Bolsonaro surpreende com comunicado natalino: ‘Senhora de idade chorando’",
     "link": "https://contigo.com.br/noticias/famosos/flavio-bolsonaro-surpreende-com-comunicado-natalino-senhora-de-idade-chorando.phtml",
     "fonte": "Contigo",
@@ -7535,6 +7571,15 @@
  "mariah-carey": {
   "nome": "Mariah Carey",
   "itens": [
+   {
+    "titulo": "Mariah Carey faz compras de Natal com os filhos, em Aspen",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/mariah-carey-faz-compras-de-natal-com-os-filhos-em-aspen.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-25T16:25:07.115965+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4b/MariahSandringham150825-18_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Raph_PH / CC BY 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Quanto custa passar o Natal em Aspen, destino da ‘rainha do Natal’ Mariah Carey? Duas diárias superam R$ 100 mil",
     "link": "https://caras.com.br/estilo-de-vida/quanto-custa-passar-o-natal-em-aspen-destino-da-rainha-do-natal-mariah-carey-duas-diarias-superam-r-100-mil.phtml",
@@ -9616,6 +9661,24 @@
   "nome": "Sabrina Sato",
   "itens": [
    {
+    "titulo": "Sabrina Sato celebra primeiro Natal com filho recém-nascido e brinca: 'Quase mudei o nome dele pra Natalino'",
+    "link": "https://g1.globo.com/pop-arte/noticia/2026/12/25/sabrina-sato-celebra-primeiro-natal-com-filho-recem-nascido-e-brinca-quase-mudei-o-nome-dele-pra-natalino.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-25T16:55:48+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Sabrina Sato, Virginia, Larissa Manoela e mais; veja looks escolhidos pelos famosos para a ceia de Natal",
+    "link": "https://caras.com.br/atualidades/sabrina-sato-virginia-larissa-manoela-e-mais-veja-looks-escolhidos-pelos-famosos-para-a-ceia-de-natal.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-25T16:02:12+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Sabrina Sato mostra primeira foto do encontro de Zoe e Rio; veja",
     "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/sabrina-sato-mostra-primeira-foto-do-encontro-de-zoe-e-rio.ghtml",
     "fonte": "Quem",
@@ -9819,6 +9882,15 @@
     "fonte": "g1",
     "categoria": "ultimas",
     "data": "2026-12-23T19:33:02+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Nasce Rio, filho de Sabrina Sato e Nicolas Prattes, em São Paulo",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/nasce-rio-filho-de-sabrina-sato-e-nicolas-prattes-em-sao-paulo.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-23T19:15:19+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
    },
@@ -10125,33 +10197,6 @@
     "fonte": "Quem",
     "categoria": "celebridades",
     "data": "2026-12-10T01:41:51.485316+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Grávida aos 45 anos, Sabrina Sato celebra maternidade em ensaio artístico",
-    "link": "https://www.terra.com.br/diversao/gravida-aos-45-anos-sabrina-sato-celebra-maternidade-em-ensaio-artistico,daba35e11a6302e868c8cd639d7705149oguanmo.html",
-    "fonte": "Terra",
-    "categoria": "ultimas",
-    "data": "2026-12-09T16:17:05+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Deu ruim? Sabrina Sato posta ensaio artístico de grávida é não escapa das críticas: ‘Terror’",
-    "link": "https://contigo.com.br/noticias/famosos/deu-ruim-sabrina-sato-posta-ensaio-artistico-de-gravida-e-nao-escapa-das-criticas-terror.phtml",
-    "fonte": "Contigo",
-    "categoria": "celebridades",
-    "data": "2026-12-09T13:47:02+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "'Passei por duas perdas': Sabrina Sato revela desafios para engravidar aos 45 anos em conversa com Maju Coutinho",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/09/passei-por-duas-perdas-sabrina-sato-revela-desafios-para-engravidar-aos-45-anos-em-conversa-com-maju-coutinho.ghtml",
-    "fonte": "g1",
-    "categoria": "ultimas",
-    "data": "2026-12-09T06:12:33.659610+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
    }
@@ -10740,6 +10785,15 @@
  "luiz-bacci": {
   "nome": "Luiz Bacci",
   "itens": [
+   {
+    "titulo": "RedeTV! e Luiz Bacci acertam os últimos detalhes e define estreia da nova fase do Mega Sonho",
+    "link": "https://www.terra.com.br/diversao/tv/redetv-e-luiz-bacci-acertam-os-ultimos-detalhes-e-define-estreia-da-nova-fase-do-mega-sonho,2d29cf9672f5d899b18f359a813deb0coadnln8w.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-25T16:01:48+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Luiz_Bacci.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Igor Leandro / CC BY-SA 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Luiz Bacci substituirá Marcelo de Carvalho na RedeTV!; saiba quando será a estreia",
     "link": "https://www.terra.com.br/diversao/tv/luiz-bacci-substituira-marcelo-de-carvalho-na-redetv-saiba-quando-sera-a-estreia,419b394bae5b65fe64798cef1c3853262zopwc0x.html",
@@ -14302,6 +14356,15 @@
   "nome": "Zé Felipe",
   "itens": [
    {
+    "titulo": "Virginia e Zé Felipe passam noite de Natal juntos com os filhos; saiba os detalhes",
+    "link": "https://contigo.com.br/noticias/famosos/virginia-e-ze-felipe-passam-noite-de-natal-juntos-com-os-filhos-saiba-os-detalhes.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-25T14:00:45+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Poliana Rocha explica sumiço dos filhos de Zé Felipe e Virginia em sua rede social: 'Não posso'",
     "link": "https://www.terra.com.br/diversao/gente/poliana-rocha-explica-sumico-dos-filhos-de-ze-felipe-e-virginia-em-sua-rede-social-nao-posso,5994f51fc36898892a1e3c75d9119268m4thpkyj.html",
     "fonte": "Terra",
@@ -14831,15 +14894,6 @@
     "data": "2026-11-28T19:01:49+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Virginia Fonseca e Zé Felipe se reencontram em apresentação das filhas e trocam alfinetadas: ‘Hoje é dia’",
-    "link": "https://caras.com.br/atualidades/virginia-fonseca-e-ze-felipe-se-reencontram-em-apresentacao-das-filhas-e-trocam-alfinetadas-hoje-e-dia.phtml",
-    "fonte": "Caras",
-    "categoria": "celebridades",
-    "data": "2026-11-28T16:20:38+00:00",
-    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
    }
   ],
   "publicada": true
@@ -18811,6 +18865,15 @@
   "nome": "Bruna Lombardi",
   "itens": [
    {
+    "titulo": "Bruna Lombardi fala sobre pressão estética, chegada do primeiro neto e escrita: 'Não sei o que seria de mim sem ela'",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/bruna-lombardi-fala-sobre-pressao-estetica-chegada-do-primeiro-neto-e-escrita-nao-sei-o-que-seria-de-mim-sem-ela.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-25T13:05:02+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bruna_Lombardi.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Bruna Lombardi / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Aos 74 e 80 anos, Bruna Lombardi e Carlos Alberto Riccelli aguardam a chegada do primeiro neto; conheça o único filho do casal",
     "link": "https://caras.com.br/atualidades/aos-74-e-80-anos-bruna-lombardi-e-carlos-alberto-riccelli-aguardam-a-chegada-do-primeiro-neto-conheca-o-unico-filho-do-casal.phtml",
     "fonte": "Caras",
@@ -20719,6 +20782,15 @@
     "fonte": "g1",
     "categoria": "ultimas",
     "data": "2026-12-23T19:33:02+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Nasce Rio, filho de Sabrina Sato e Nicolas Prattes, em São Paulo",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/nasce-rio-filho-de-sabrina-sato-e-nicolas-prattes-em-sao-paulo.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-23T19:15:19+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
    },
@@ -23506,6 +23578,15 @@
   "nome": "Vini Jr.",
   "itens": [
    {
+    "titulo": "Vini Jr. expõe 'empréstimo' de árvore de Natal de Militão e convoca web a zoar amigo: 'Sai da casa do Vini'",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/taina-militao-brinca-sobre-polemica-da-arvore-do-vini-jr-explanou-a-gente.ghtml",
+    "fonte": "Quem",
+    "categoria": "virais",
+    "data": "2026-12-25T16:25:07.115965+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/1280px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Gaab comemora show para Vini Jr. e expõe dificuldades: 'Me xingaram, me humilharam'",
     "link": "https://revistaquem.globo.com/entretenimento/musica/noticia/2026/12/filho-de-rodriguinho-gaab-diz-que-vida-mudou-em-3-semanas-me-humilharam-e-fizeram-tudo-pra-me-atrapalhar.ghtml",
     "fonte": "Quem",
@@ -26145,6 +26226,15 @@
  "rafa-kalimann": {
   "nome": "Rafa Kalimann",
   "itens": [
+   {
+    "titulo": "Bianca Andrade, Rafa Kalimann e mais: veja como foi a noite de Natal dos ex-BBBs",
+    "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/bianca-andrade-rafa-kalimann-e-mais-veja-como-foi-a-noite-de-natal-dos-ex-bbbs.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T15:45:08+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Web_Summit_Rio_2025_-_1251_%2854487944998%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "15 fotos de Natal dos famosos: Bruno Gagliasso e Giovanna Ewbank com árvore oriental no Japão, Rafa Kalimann e Nattan entre presentes estilo anos 90 e Huck e Angélica, Thaila Ayala, Mari Fernandez e mais posam em família antes da ceia",
     "link": "https://www.terra.com.br/diversao/gente/15-fotos-de-natal-dos-famosos-bruno-gagliasso-e-giovanna-ewbank-com-arvore-oriental-no-japao-rafa-kalimann-e-nattan-entre-presentes-estilo-anos-90-e-huck-e-angelica-thaila-ayala-mari-fernandez-e-mais-posam-em-familia-antes-da-ceia,3b474a928704a5b56040fa81e608633f31l6aacm.html",
@@ -30192,6 +30282,15 @@
   "nome": "Wanessa Camargo",
   "itens": [
    {
+    "titulo": "Wanessa Camargo parabeniza Clara e se declara para a irmã: 'Quero estar sempre pertinho'",
+    "link": "https://gshow.globo.com/cultura-pop/noticia/wanessa-camargo-parabeniza-clara-e-se-declara-para-a-irma-quero-estar-sempre-pertinho.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T16:25:07.115965+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wanessa_Camargo_at_De_Lado_com_a_Loba_2024_01.jpg/1280px-Wanessa_Camargo_at_De_Lado_com_a_Loba_2024_01.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Wanessa Camargo posa com os filhos e altura dos adolescentes impressiona",
     "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/wanessa-camargo-posa-com-os-filhos-e-altura-dos-adolescentes-impressiona.ghtml",
     "fonte": "Gshow",
@@ -32568,6 +32667,33 @@
  "simone-mendes": {
   "nome": "Simone Mendes",
   "itens": [
+   {
+    "titulo": "Governo Trump se manifesta após barrar Simone Mendes e família nos EUA",
+    "link": "https://contigo.com.br/noticias/famosos/governo-trump-se-manifesta-apos-barrar-simone-mendes-e-familia-nos-eua.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-25T15:14:01+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/50/31.01.2026_%E2%80%93_Governador_Eduardo_Leite_participa_da_segunda_noite_do_Planeta_Atl%C3%A2ntida_-_55072122491_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Governo RS / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Simone Mendes, Ana Castela, Virginia e mais: veja o Natal dos famosos",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/simone-mendes-ana-castela-virginia-e-mais-veja-como-foi-o-natal-dos-famosos.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T14:47:46+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/50/31.01.2026_%E2%80%93_Governador_Eduardo_Leite_participa_da_segunda_noite_do_Planeta_Atl%C3%A2ntida_-_55072122491_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Governo RS / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Após ser impedida de entrar nos EUA, Simone Mendes mostra Natal em casa com Kaká Diniz e filhos",
+    "link": "https://gshow.globo.com/cultura-pop/noticia/apos-ser-impedida-de-entrar-nos-eua-simone-mendes-mostra-natal-com-kaka-diniz-e-filhos.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T13:49:02+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/50/31.01.2026_%E2%80%93_Governador_Eduardo_Leite_participa_da_segunda_noite_do_Planeta_Atl%C3%A2ntida_-_55072122491_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Governo RS / CC BY-SA 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Barrada nos Estados Unidos, Simone Mendes tem mansão em Orlando de 6 quartos, piscina com borda infinita e mais luxos",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/barrada-nos-estados-unidos-simone-mendes-tem-mansao-em-orlando-de-6-quartos-piscina-com-borda-infinita-e-mais-luxos.ghtml",
@@ -38882,6 +39008,15 @@
   "nome": "Juliana Paes",
   "itens": [
    {
+    "titulo": "Juliana Paes conta por que usa adesivo no bumbum e revela desafios da perimenopausa",
+    "link": "https://www.terra.com.br/diversao/gente/juliana-paes-conta-por-que-usa-adesivo-no-bumbum-e-revela-desafios-da-perimenopausa,854b561012282ae4b87d409bda6a5cbdkkk7i66l.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-25T16:05:40+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/9_-_Juliana_Paes-003_%2816925722197%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Renan Katayama / CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Juliana Paes explica adesivo usado no bumbum e revela desafios da perimenopausa",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/juliana-paes-explica-adesivo-usado-no-bumbum-e-revela-desafios-da-perimenopausa.ghtml",
     "fonte": "Gshow",
@@ -39333,6 +39468,15 @@
  "tony-ramos": {
   "nome": "Tony Ramos",
   "itens": [
+   {
+    "titulo": "'Se Eu Fosse Você 3', comédia com Glória Pires e Tony Ramos, estreia no streaming",
+    "link": "https://www.terra.com.br/diversao/entre-telas/se-eu-fosse-voce-3-comedia-com-gloria-pires-e-tony-ramos-estreia-no-streaming,0f934061216da901bb0cc2442fd84664f31rsufc.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-25T15:58:25+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gl%C3%B3ria_Pires2019.jpg/1280px-Gl%C3%B3ria_Pires2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: VIVA / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Tony Ramos assume desejo de se afastar das novelas com o fim de ‘Quem Ama Cuida’",
     "link": "https://contigo.com.br/noticias/famosos/tony-ramos-assume-desejo-de-se-afastar-das-novelas-com-o-fim-de-quem-ama-cuida.phtml",
@@ -48527,6 +48671,15 @@
   "nome": "Clint Eastwood",
   "itens": [
    {
+    "titulo": "Clint Eastwood nos bastidores: como o diretor comanda sets rápidos e econômicos",
+    "link": "https://www.terra.com.br/diversao/entre-telas/clint-eastwood-nos-bastidores-como-o-diretor-comanda-sets-rapidos-e-economicos,0674b379123c6799f6141ed761d36c4b2puke46m.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-25T16:07:14+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Lance Cpl. Melissa I. Ugalde / Public domain, via Wikimedia Commons"
+   },
+   {
     "titulo": "Causa da morte de Clint Eastwood é revelada",
     "link": "https://www.terra.com.br/diversao/gente/causa-da-morte-de-clint-eastwood-e-revelada,b4a8dcea06701e8b4d25de1f15617e2e0omx6p99.html",
     "fonte": "Terra",
@@ -50210,6 +50363,15 @@
   "nome": "Carlo Porto",
   "itens": [
    {
+    "titulo": "Carlo Porto muda alimentação e intensifica treinos para interpretar Jesus na Paixão de Cristo: ‘Feito de maneira saudável’",
+    "link": "https://caras.com.br/entrevistas/carlo-porto-muda-alimentacao-e-intensifica-treinos-para-interpretar-jesus-na-paixao-de-cristo-feito-de-maneira-saudavel.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-25T14:13:57+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/45/Carlo_Porto.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Portal ArteBlitz / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Paixão de Cristo de Nova Jerusalém 2027 terá Carlo Porto interpretando Jesus; confira elenco completo",
     "link": "https://www.terra.com.br/diversao/paixao-de-cristo-de-nova-jerusalem-2027-tera-carlo-porto-interpretando-jesus-confira-elenco-completo,4b6992ade9902b9da6ce9e32a700e948z05aayai.html",
     "fonte": "Terra",
@@ -50218,7 +50380,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/45/Carlo_Porto.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Portal ArteBlitz / CC BY 3.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "samuel-lino": {
   "nome": "Samuel Lino",
@@ -52898,6 +53061,15 @@
  "gloria-pires": {
   "nome": "Gloria Pires",
   "itens": [
+   {
+    "titulo": "'Se Eu Fosse Você 3', comédia com Glória Pires e Tony Ramos, estreia no streaming",
+    "link": "https://www.terra.com.br/diversao/entre-telas/se-eu-fosse-voce-3-comedia-com-gloria-pires-e-tony-ramos-estreia-no-streaming,0f934061216da901bb0cc2442fd84664f31rsufc.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-25T15:58:25+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gl%C3%B3ria_Pires2019.jpg/1280px-Gl%C3%B3ria_Pires2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: VIVA / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Gloria Pires celebra chegada do verão mostrando dias de piscina, praia e natureza; vídeo",
     "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/gloria-pires-celebra-chegada-do-verao.ghtml",
@@ -56713,6 +56885,15 @@
   "nome": "Rafael Guanaes",
   "itens": [
    {
+    "titulo": "Rafael Guanaes aprova, e São Paulo encaminha contratação de zagueiro do Bahia",
+    "link": "https://tvfoco.uai.com.br/rafael-guanaes-aprova-e-sao-paulo-encaminha-contratacao-de-zagueiro-do-bahia/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-25T13:30:00+00:00",
+    "imagem": "",
+    "credito": ""
+   },
+   {
     "titulo": "Rafael Guanaes diz sim ao São Paulo e pode ser o novo técnico do Tricolor",
     "link": "https://tvfoco.uai.com.br/rafael-guanaes-diz-sim-ao-sao-paulo-e-pode-ser-o-novo-tecnico-do-tricolor/",
     "fonte": "OTV Foco",
@@ -59820,6 +60001,15 @@
   "nome": "Selton Mello",
   "itens": [
    {
+    "titulo": "Selton Mello faz homenagem em primeiro Natal sem o pai: 'Só amor e memórias'",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/selton-mello-faz-declaracao-em-primeiro-natal-sem-o-pai-so-amor-e-memorias.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-25T16:42:23+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Selton_Mello-68515_%28cropped%29.jpg/1280px-Selton_Mello-68515_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Harald Krichel / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Por que Selton Mello nunca teve filhos? Ator explicou por que não sonha em construir uma família",
     "link": "https://caras.com.br/atualidades/por-que-selton-mello-nunca-teve-filhos-ator-explicou-por-que-nao-sonha-em-construir-uma-familia.phtml",
     "fonte": "Caras",
@@ -61338,6 +61528,34 @@
     "data": "2026-12-24T22:33:31+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "gabi-guimaraes": {
+  "nome": "Gabi Guimarães",
+  "itens": [
+   {
+    "titulo": "Saída de Lívia Nepomuceno da Band abre as portas para Gabi Guimarães, que ganha novas funções no canal",
+    "link": "https://www.terra.com.br/diversao/tv/saida-de-livia-nepomuceno-da-band-abre-as-portas-para-gabi-guimaraes-que-ganha-novas-funcoes-no-canal,153562ae001347998878a68fd2f0cdf7adh48nqv.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-25T16:17:09+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2022-09-17_Deutschland_gegen_Brasilien_%28Volleyball-Freundschaftsspiel_der_Frauen%29_by_Sandro_Halank%E2%80%93080.jpg/1280px-2022-09-17_Deutschland_gegen_Brasilien_%28Volleyball-Freundschaftsspiel_der_Frauen%29_by_Sandro_Halank%E2%80%93080.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Sandro Halank , Wikimedia Commons / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "jorge-ben": {
+  "nome": "Jorge Ben",
+  "itens": [
+   {
+    "titulo": "Pedro Frossard canta Jorge Ben, Luiz Gonzaga e Rita Lee na ponte que liga o Brasil à Turquia pelo álbum 'Cirandeiro'",
+    "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/25/pedro-frossard-canta-jorge-ben-luiz-gonzaga-e-rita-lee-na-ponte-que-liga-o-brasil-a-turquia-pelo-album-cirandeiro.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-25T14:15:04+00:00",
+    "imagem": "",
+    "credito": ""
    }
   ]
  }
