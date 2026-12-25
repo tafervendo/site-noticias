@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-24",
+  "dia": "2026-12-25",
   "n": 100
  },
  "v:Demi Moore": {
@@ -156422,5 +156422,10 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg"
+ },
+ "v:Fiódor Dostoiévski": {
+  "descricao": "escritor russo",
+  "nasc": 1821,
+  "morte": 1881
  }
 }
