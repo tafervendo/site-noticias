@@ -156391,5 +156391,36 @@
   "descricao": "programa de televisão humorístico brasileiro produzido e exibido pela Rede Globo",
   "nasc": null,
   "morte": null
+ },
+ "v:Feliz Natal": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Rey Vaqueiro": {
+  "descricao": "cantor e compositor brasileiro",
+  "nasc": 1999,
+  "morte": null
+ },
+ "v:Alan Watts": {
+  "descricao": "Filosofo e teólogo inglês conhecido por difundir filosofias orientais",
+  "nasc": 1915,
+  "morte": 1973
+ },
+ "v:Martin Scorsese": {
+  "descricao": "cineasta norte-americano",
+  "nasc": 1942,
+  "morte": null
+ },
+ "p:Rey Vaqueiro": null,
+ "v:Pau Cubarsí": {
+  "descricao": "futebolista espanhol",
+  "nasc": 2007,
+  "morte": null
+ },
+ "p:Pau Cubarsí": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_(cropped).jpg"
  }
 }
