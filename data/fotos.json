@@ -156589,5 +156589,15 @@
   "descricao": "escritor, médico e diplomata brasileiro (1908–1967)",
   "nasc": 1908,
   "morte": 1967
+ },
+ "v:Rubem Alves": {
+  "descricao": "psicanalista, educador, teólogo e escritor brasileiro",
+  "nasc": 1933,
+  "morte": 2014
+ },
+ "v:Biblioteca Nacional": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
  }
 }
