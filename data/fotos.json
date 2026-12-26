@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-25",
+  "dia": "2026-12-26",
   "n": 100
  },
  "v:Demi Moore": {
@@ -156518,5 +156518,10 @@
   "descricao": "poeta e dramaturgo espanhol",
   "nasc": 1898,
   "morte": 1936
+ },
+ "v:Árvores de Natal": {
+  "descricao": "árvore que é decorada para o Natal",
+  "nasc": null,
+  "morte": null
  }
 }
