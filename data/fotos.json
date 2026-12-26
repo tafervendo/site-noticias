@@ -156523,5 +156523,35 @@
   "descricao": "árvore que é decorada para o Natal",
   "nasc": null,
   "morte": null
+ },
+ "v:Roupa Nova": {
+  "descricao": "conjunto musical de pop rock brasileiro",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Fábio Santos": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Mario Quintana": {
+  "descricao": "escritor, poeta, tradutor e jornalista brasileiro (1905-1994)",
+  "nasc": 1906,
+  "morte": 1994
+ },
+ "v:Black Alien": {
+  "descricao": "músico brasileiro",
+  "nasc": 1972,
+  "morte": null
+ },
+ "p:Black Alien": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mic_Master_Black_%286062524001%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Alex Carvalho from Rio de Janeiro, Brasil / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Mic_Master_Black_(6062524001).jpg"
+ },
+ "v:Hoi An": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
  }
 }
