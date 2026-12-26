@@ -156503,5 +156503,20 @@
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nikki_Reed_Comic-Con_3%2C_2012.jpg/1280px-Nikki_Reed_Comic-Con_3%2C_2012.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "credito": "Foto: Gage Skidmore / CC BY-SA 2.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Nikki_Reed_Comic-Con_3,_2012.jpg"
+ },
+ "v:Rabindranath Tagore": {
+  "descricao": "poeta e filósofo bengali (1861-1941)",
+  "nasc": 1861,
+  "morte": 1941
+ },
+ "v:David Crosby": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Federico García Lorca": {
+  "descricao": "poeta e dramaturgo espanhol",
+  "nasc": 1898,
+  "morte": 1936
  }
 }
