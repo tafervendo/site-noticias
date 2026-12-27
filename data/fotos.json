@@ -156695,5 +156695,41 @@
   "descricao": "poeta, professor e advogado brasileiro (1927–2014)",
   "nasc": 1927,
   "morte": 2014
- }
+ },
+ "v:Passinho do Jamal": {
+  "descricao": "coreografia de brega funk criada por Jamal e Eo Chapa",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Ester Expósito": {
+  "descricao": "Atriz espanhola",
+  "nasc": 2000,
+  "morte": null
+ },
+ "p:Ester Expósito": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Goyas_2025_-_Ester_Exp%C3%B3sito_%28cropped%29.jpg/1280px-Goyas_2025_-_Ester_Exp%C3%B3sito_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Pedro J Pacheco / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Goyas_2025_-_Ester_Exp%C3%B3sito_(cropped).jpg"
+ },
+ "v:Raquel Pacheco": {
+  "descricao": "escritora, DJ, roteirista e empresária brasileira",
+  "nasc": 1984,
+  "morte": null
+ },
+ "v:Ilhas Marshall": {
+  "descricao": "país da Oceania",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Juliana Alves": {
+  "descricao": "actriz brasileira",
+  "nasc": 1982,
+  "morte": null
+ },
+ "v:Alex Luna": {
+  "descricao": "futebolista argentino",
+  "nasc": 2004,
+  "morte": null
+ },
+ "p:Alex Luna": null
 }
