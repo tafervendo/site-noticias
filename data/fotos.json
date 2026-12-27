@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-26",
+  "dia": "2026-12-27",
   "n": 100
  },
  "v:Demi Moore": {
@@ -156604,5 +156604,40 @@
   "descricao": "município brasileiro do estado do Piauí",
   "nasc": null,
   "morte": null
+ },
+ "v:Paralamas do Sucesso": {
+  "descricao": "banda de rock brasileira",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Charly García": {
+  "descricao": "Cantor, compositor e músico argentino",
+  "nasc": 1951,
+  "morte": null
+ },
+ "p:Charly García": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Charly_Garc%C3%ADa_%28cropped%29.jpg/1280px-Charly_Garc%C3%ADa_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Prensa TV Pública from Buenos Aires, Argentina / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Charly_Garc%C3%ADa_(cropped).jpg"
+ },
+ "v:Samuel Xavier": {
+  "descricao": "futebolista brasileiro",
+  "nasc": 1990,
+  "morte": null
+ },
+ "p:Samuel Xavier": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f1/SamuelXavier2021.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Show do Esporte / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:SamuelXavier2021.png"
+ },
+ "v:Mia Couto": {
+  "descricao": "escritor moçambicano",
+  "nasc": 1955,
+  "morte": null
+ },
+ "p:Mia Couto": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mia_Couto_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Mia_Couto.jpg : Luis Miguel Martins from Portugal… / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Mia_Couto_cropped.jpg"
  }
 }
