@@ -199,7 +199,17 @@
  },
  "raul-gil": {
   "nome": "Raul Gil",
-  "itens": [],
+  "itens": [
+   {
+    "titulo": "Por onde anda o apresentador Raul Gil? Aos 88, ele vive em refúgio e está assim hoje",
+    "link": "https://tvfoco.uai.com.br/por-onde-anda-o-apresentador-raul-gil-aos-88-ele-vive-em-refugio-e-esta-assim-hoje/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-27T11:30:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Raul_Gil_em_2018.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Vovô Raul Gil Oficial / CC BY 3.0, via Wikimedia Commons"
+   }
+  ],
   "publicada": true
  },
  "elisa-veeck": {
@@ -315,6 +325,15 @@
  "ana-castela": {
   "nome": "Ana Castela",
   "itens": [
+   {
+    "titulo": "Vlogs entra na polêmica das joias que Ana Castela teria ganhado de Zé Felipe e rebate internauta",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/jon-vlogs-responde-suposto-comentario-de-ana-castela-sobre-ele-e-ze-felipe-e-web-reage-vixe-ta-se-doendo.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T13:14:16+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
+   },
    {
     "titulo": "Ana Castela e Jon Vlogs curtem juntos festa em barco em meio a rumores de romance; vídeos",
     "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/ana-castela-e-jon-vlogs-curtem-barco-em-meio-a-rumores-de-romance-videos.ghtml",
@@ -845,15 +864,6 @@
     "data": "2026-11-27T17:13:59+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Indireta pra Zé Felipe? De biquíni, Ana Castela posta: 'Sabe quando ela vai ser melhor que eu? Nunca'",
-    "link": "https://revistaquem.globo.com/noticias/noticia/2026/11/ana-castela-mostra-shape-de-biquini-em-trend-com-musica-de-amiga.ghtml",
-    "fonte": "Quem",
-    "categoria": "celebridades",
-    "data": "2026-11-26T23:53:48.092446+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
    }
   ],
   "publicada": true
@@ -1942,6 +1952,24 @@
   "nome": "Ivete Sangalo",
   "itens": [
    {
+    "titulo": "Aos 17 anos, filho de Ivete Sangalo estreia como DJ em festa de Réveillon em Trancoso",
+    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/aos-17-anos-filho-de-ivete-sangalo-estreia-como-dj-em-festa-de-reveillon-em-trancoso.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T16:55:19.814783+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg/1280px-Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Ivete Sangalo se diverte ao malhar de pijama: 'Para não perder a motivação'",
+    "link": "https://gshow.globo.com/carnaval/noticia/ivete-sangalo-se-diverte-ao-malhar-de-pijama-para-nao-perder-a-motivacao.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-27T16:36:54+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg/1280px-Ivete_Sangalo_SAM_0058_%2854481946217%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Web Summit Rio from Rio de Janeiro, Brazil / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Quem acompanha? Ivete Sangalo dispara em treino de corrida",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/quem-acompanha-ivete-sangalo-dispara-em-treino-de-corrida.ghtml",
     "fonte": "Gshow",
@@ -2998,6 +3026,15 @@
   "nome": "Luísa Sonza",
   "itens": [
    {
+    "titulo": "De biquíni, Luísa Sonza rebola com novo hit, mas web só repara em dois detalhes; vídeo!",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/de-biquini-luisa-sonza-da-tudo-de-si-em-danca-de-seu-novo-hit-mas-outro-detalhe-e-o-que-chama-atencao-da-web.ghtml",
+    "fonte": "Quem",
+    "categoria": "virais",
+    "data": "2026-12-27T14:40:33+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/LuisaSonza_Gisele.jpg/1280px-LuisaSonza_Gisele.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Judeilton / CC0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Luísa Sonza celebra 4 meses de noivado e mostra aliança, avaliada em mais de R$ 800 mil; amplie",
     "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/luisa-sonza-celebra-4-meses-de-noivado-e-mostra-alianca-avaliada-em-mais-de-r-800-mil-amplie.ghtml",
     "fonte": "Quem",
@@ -3117,6 +3154,15 @@
  "paolla-oliveira": {
   "nome": "Paolla Oliveira",
   "itens": [
+   {
+    "titulo": "Paolla Oliveira traumatizou com bafo de ator em novela: “Entrega na mão de Deus”",
+    "link": "https://tvfoco.uai.com.br/paolla-oliveira-traumatizou-com-bafo-de-gala/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-27T11:00:00+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Paolla Oliveira compartilha fotos no Natal ao lado da família",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/paolla-oliveira-compartilha-foto-no-natal-ao-lado-da-familia.ghtml",
@@ -3645,15 +3691,6 @@
     "fonte": "Gshow",
     "categoria": "televisao",
     "data": "2026-11-22T20:42:08.101632+00:00",
-    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Paolla Oliveira samba muito em ensaio e mostra entrosamento com passistas da Imperatriz; vídeo",
-    "link": "https://gshow.globo.com/carnaval/2027/noticia/paolla-oliveira-brilha-em-ensaio-de-quadra-da-imperatriz.ghtml",
-    "fonte": "Gshow",
-    "categoria": "virais",
-    "data": "2026-11-21T02:28:32.761809+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Paolla_Oliveira.jpg/1280px-Paolla_Oliveira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
    }
@@ -4215,6 +4252,24 @@
   "nome": "Virginia Fonseca",
   "itens": [
    {
+    "titulo": "Virginia Fonseca chega à mansão onde irá passar Reveillón e mostra detalhes do imóvel; assista aos vídeos!",
+    "link": "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/virginia-chega-a-mansao-onde-ira-passar-reveillon.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T17:41:52+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Virginia Fonseca chega à praia na caçamba de caminhonete em Alagoas: 'Bora viver'",
+    "link": "https://revistaquem.globo.com/viagem/noticia/2026/12/virginia-fonseca-chega-para-curtir-praia-em-no-capo-de-caminhonete-alagoas-bora-viver.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T16:55:19.814783+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Solteira, Virginia Fonseca curte primeira noite do Réveillon Amoré",
     "link": "https://revistaquem.globo.com/eventos/noticia/2026/12/solteira-virginia-fonseca-curte-primeira-noite-do-reveillon-amore.ghtml",
     "fonte": "Quem",
@@ -4733,24 +4788,6 @@
     "fonte": "Hugo Gloss",
     "categoria": "virais",
     "data": "2026-12-10T15:46:53+00:00",
-    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Maria Flor 'dedura' José Leonardo após pergunta de Virginia Fonseca; vídeo",
-    "link": "https://revistaquem.globo.com/noticias/filhos-dos-famosos/noticia/2026/12/maria-flor-dedura-jose-leonardo-apos-pergunta-de-virginia-fonseca-video.ghtml",
-    "fonte": "Quem",
-    "categoria": "virais",
-    "data": "2026-12-10T14:30:08.551252+00:00",
-    "imagem": "",
-    "credito": ""
-   },
-   {
-    "titulo": "É oficial? Virginia Fonseca responde se está namorando o piloto César Ramos",
-    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/e-oficial-virginia-fonseca-responde-se-esta-namorando-o-piloto-cesar-ramos.ghtml",
-    "fonte": "Quem",
-    "categoria": "celebridades",
-    "data": "2026-12-10T14:30:08.551252+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg/1280px-Virginia_Fonseca_na_CPI_das_BETS_02_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Andressa Anholete/Agência Senado / CC BY 2.0, via Wikimedia Commons"
    }
@@ -9778,6 +9815,15 @@
   "nome": "Sabrina Sato",
   "itens": [
    {
+    "titulo": "Look exótico de Sabrina Sato para deixar a maternidade é de grife italiana de luxo",
+    "link": "https://caras.com.br/atualidades/look-exotico-de-sabrina-sato-para-deixar-a-maternidade-e-de-grife-italiana-de-luxo.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-27T13:56:59+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Sabrina Sato e Nicolas Prattes deixam maternidade com o filho e chamam atenção por detalhe",
     "link": "https://www.terra.com.br/diversao/gente/sabrina-sato-e-nicolas-prattes-deixam-maternidade-com-o-filho-e-chamam-atencao-por-detalhe,20ea1d3d350b66b81b5a410de7ed2109n6c4q8ck.html",
     "fonte": "Terra",
@@ -10307,15 +10353,6 @@
     "data": "2026-12-12T22:54:09+00:00",
     "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nicolas_Prattes_in_2020.jpg/1280px-Nicolas_Prattes_in_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Foto: Giselle de Prattes / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Após foto com bebê, Sabrina Sato desmente nascimento do filho: 'Rio ainda está aqui dentro'",
-    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/apos-foto-de-nicolas-prattes-com-bebe-sabrina-sato-desmente-nascimento-do-filho-rio-ainda-esta-aqui-dentro.ghtml",
-    "fonte": "Quem",
-    "categoria": "celebridades",
-    "data": "2026-12-12T15:40:12+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sabrina_Sato_at_the_Lady_Night_in_2022_%2802%29.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Humor Multishow / CC BY 3.0, via Wikimedia Commons"
    }
   ],
   "publicada": true
@@ -13130,6 +13167,15 @@
   "nome": "Nikolas Ferreira",
   "itens": [
    {
+    "titulo": "Jair Renan manda recado polêmico a Nikolas Ferreira: ‘Vai ser eu e você’",
+    "link": "https://contigo.com.br/noticias/famosos/jair-renan-manda-recado-polemico-a-nikolas-ferreira-vai-ser-eu-e-voce.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-27T16:27:32+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nikolas_Ferreira_in_2023_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Pablo Valadares / Câmara dos Deputados / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Malafaia defende Nikolas Ferreira e critica filhos de Bolsonaro: ‘Não seriam nada’",
     "link": "https://contigo.com.br/noticias/famosos/malafaia-defende-nikolas-ferreira-e-critica-filhos-de-bolsonaro-nao-seriam-nada.phtml",
     "fonte": "Contigo",
@@ -13834,6 +13880,15 @@
   "nome": "Celso Portiolli",
   "itens": [
    {
+    "titulo": "Após proposta de R$ 3 milhões por mês da Globo, Celso Portiolli decide futuro no SBT",
+    "link": "https://www.correio24horas.com.br/em-alta/apos-proposta-de-r-3-milhoes-por-mes-da-globo-celso-portiolli-decide-futuro-no-sbt-1226",
+    "fonte": "Jornal Correio",
+    "categoria": "em-alta",
+    "data": "2026-12-27T16:30:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/29/Celso_Portiolli_2021.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: SBT Interior / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Celso Portiolli faz rara aparição com os filhos de 26, 23 e 20 anos",
     "link": "https://caras.com.br/atualidades/celso-portiolli-faz-rara-aparicao-com-os-filhos-de-26-23-e-20-anos.phtml",
     "fonte": "Caras",
@@ -14482,6 +14537,24 @@
   "nome": "Zé Felipe",
   "itens": [
    {
+    "titulo": "Zé Felipe mostra penteado feito por Maria Flor e diverte web",
+    "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/ze-felipe-mostra-penteado-feito-por-maria-alice-e-diverte.ghtml",
+    "fonte": "Gshow",
+    "categoria": "virais",
+    "data": "2026-12-27T16:08:59+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Vlogs entra na polêmica das joias que Ana Castela teria ganhado de Zé Felipe e rebate internauta",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/jon-vlogs-responde-suposto-comentario-de-ana-castela-sobre-ele-e-ze-felipe-e-web-reage-vixe-ta-se-doendo.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T13:14:16+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Ana_Castela_-_Ver%C3%A3o_Maior_Paran%C3%A1_2026_%28cropped%29_2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Igor Jacinto/Vice Governadoria / CC0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Virginia e Zé Felipe passam noite de Natal juntos com os filhos; saiba os detalhes",
     "link": "https://contigo.com.br/noticias/famosos/virginia-e-ze-felipe-passam-noite-de-natal-juntos-com-os-filhos-saiba-os-detalhes.phtml",
     "fonte": "Contigo",
@@ -15000,24 +15073,6 @@
     "fonte": "Gshow",
     "categoria": "televisao",
     "data": "2026-11-28T21:43:15.814311+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Divertiram a web: Virginia e Zé Felipe se reencontram em apresentação na escola das filhas e trocam alfinetadas",
-    "link": "https://www.terra.com.br/diversao/gente/divertiram-a-web-virginia-e-ze-felipe-se-reencontram-em-apresentacao-na-escola-das-filhas-e-trocam-alfinetadas,a7ef18b80be038621d673385ce1d756ddlszjo6o.html",
-    "fonte": "Terra",
-    "categoria": "virais",
-    "data": "2026-11-28T19:02:05+00:00",
-    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
-   },
-   {
-    "titulo": "Zé Felipe nega indireta para Carlinhos Maia após desabafo sobre crianças, e humorista se manifesta; assista Fotos: Reprodução/ Instagram",
-    "link": "https://hugogloss.uol.com.br/famosos/ze-felipe-carlinhos/",
-    "fonte": "Hugo Gloss",
-    "categoria": "virais",
-    "data": "2026-11-28T19:01:49+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Ana_Castela_e_Z%C3%A9_Felipe_no_anivers%C3%A1rio_de_Marrone_%28Z%C3%A9_Felipe%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Record Goiás / CC BY 3.0, via Wikimedia Commons"
    }
@@ -22499,6 +22554,15 @@
   "nome": "Cristiano Ronaldo",
   "itens": [
    {
+    "titulo": "Jornal alemão detona final de carreira de Cristiano Ronaldo: 'Triste fim'",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/26/jornal-alemao-detona-final-de-carreira-de-cristiano-ronaldo-triste-fim.ghtm",
+    "fonte": "UOL",
+    "categoria": "em-alta",
+    "data": "2026-12-27T16:20:00+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/1280px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Georgina Rodríguez mostra decoração de Natal de sua casa com Cristiano Ronaldo e impressiona por 'simplicidade'",
     "link": "https://gshow.globo.com/cultura-pop/famosos/noticia/georgina-rodriguez-mostra-decoracao-de-natal-da-mansao-onde-vive-com-cristiano-ronaldo-arvore-do-ano.ghtml",
     "fonte": "Gshow",
@@ -23858,6 +23922,15 @@
   "nome": "Vini Jr.",
   "itens": [
    {
+    "titulo": "Vini Jr. ‘fala demais’ e expõe casal famoso que usou sua árvore de Natal emprestada",
+    "link": "https://contigo.com.br/noticias/famosos/vini-jr-fala-demais-e-expoe-casal-famoso-que-usou-sua-arvore-de-natal-emprestada.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-27T15:13:22+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg/1280px-Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Bryan Berlin / CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "'Ela ainda quer o Vini Jr.': Virgínia surge com blusa do Real Madrid em foto e 'apelo' dos amigos da influencer agita a web. Entenda!",
     "link": "https://www.terra.com.br/diversao/gente/ela-ainda-quer-o-vini-jr-virginia-surge-com-blusa-do-real-madrid-em-foto-e-apelo-dos-amigos-da-influencer-agita-a-web-entenda,8699be45b7963660ae4f0175d7b5dc82p5yyucn4.html",
     "fonte": "Terra",
@@ -24742,6 +24815,15 @@
  "cintia-dicker": {
   "nome": "Cintia Dicker",
   "itens": [
+   {
+    "titulo": "Pedro Scooby viaja com Cintia Dicker e os filhos: 'De férias com a ex'",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/pedro-scooby-viaja-com-cintia-dicker-e-filhos-de-ferias-com-a-ex.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T16:55:19.814783+00:00",
+    "imagem": "",
+    "credito": ""
+   },
    {
     "titulo": "Ex-casal, Cintia Dicker e Scooby se reúnem em pool party nos 4 anos da filha: 'Nossa Mulher-Maravilha'",
     "link": "https://revistaquem.globo.com/eventos/festa/noticia/2026/12/cintia-dicker-faz-pool-party-pelos-4-anos-da-filha-aurora-nossa-mulher-maravilha.ghtml",
@@ -26660,6 +26742,15 @@
   "nome": "Rafa Kalimann",
   "itens": [
    {
+    "titulo": "Rafa Kalimann mostra fazenda reformada e celebra: 'Nossa casa com cara de casa que tanto sonhamos'",
+    "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/rafa-kalimann-abre-album-de-natal-e-celebra-o-melhor-das-nossas-vidas.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-27T15:22:47+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/63/RafaKalimann2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Cortes PODDELAS [OFICIAL ] / CC BY 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Rafa Kalimann exibe corpão de biquíni e celebra o Natal dançando 'coladinha' com Nattan",
     "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/rafa-kalimann-exibe-corpao-de-biquini-e-celebra-o-natal-dancando-coladinha-com-nattan.ghtml",
     "fonte": "Gshow",
@@ -28039,6 +28130,15 @@
   "nome": "Sasha Meneghel",
   "itens": [
    {
+    "titulo": "Xuxa Meneghel pode sofrer reviravolta na Justiça e ficar sem indenização de R$ 50 mil por danos morais: processo envolve acusação absurda contra mãe de Sasha Meneghel",
+    "link": "https://www.terra.com.br/diversao/gente/xuxa-meneghel-pode-sofrer-reviravolta-na-justica-e-ficar-sem-indenizacao-de-r-50-mil-por-danos-morais-processo-envolve-acusacao-absurda-contra-mae-de-sasha-meneghel,0ef575b5217804463a16610a85a52b16mwr9gag4.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-27T15:55:12+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/26/Xuxa_no_Bar_do_Gog%C3%B3_em_2024.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Atitude de João Lucas com Sasha Meneghel viraliza e chama atenção: ‘Ele é’",
     "link": "https://contigo.com.br/noticias/famosos/atitude-de-joao-lucas-com-sasha-meneghel-viraliza-e-chama-atencao-ele-e.phtml",
     "fonte": "Contigo",
@@ -28764,6 +28864,15 @@
  "olivia-rodrigo": {
   "nome": "Olivia Rodrigo",
   "itens": [
+   {
+    "titulo": "Olivia Rodrigo afirma não se abalar com críticas por suas posições políticas",
+    "link": "https://www.terra.com.br/diversao/musica/meu-sonora/pop-internacional/olivia-rodrigo-afirma-nao-se-abalar-com-criticas-por-suas-posicoes-politicas,2ce791e2e41ce2d8f297e50851a00fa4kawvclex.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-27T16:31:48+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Glasto2025-546_%28cropped_2%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Raph_PH / CC BY 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "GiroPop: Olivia Rodrigo, Lisa e Marcos e Belutti lançam projetos natalinos",
     "link": "https://gshow.globo.com/cultura-pop/noticia/giropop-olivia-rodrigo-lisa-e-marcos-e-belutti-lancam-projetos-natalinos.ghtml",
@@ -32219,6 +32328,15 @@
  "abel-ferreira": {
   "nome": "Abel Ferreira",
   "itens": [
+   {
+    "titulo": "Palmeiras: Abel Ferreira dá aval e reforço de R$ 3 milhões vira aposta para 2027",
+    "link": "https://tvfoco.uai.com.br/palmeiras-abel-ferreira-da-aval-e-reforco-de-r-3-milhoes-vira-aposta-para-2027/",
+    "fonte": "OTV Foco",
+    "categoria": "televisao",
+    "data": "2026-12-27T16:30:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Audi%C3%AAncia_com_Abel_Ferreira%2C_T%C3%A9cnico_do_Palmeiras_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Governo do Estado de São Paulo / CC BY 2.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Kart cross de Abel Ferreira tem DNA espanhol e alma de carro de corrida",
     "link": "https://www.band.com.br/bandmotor/kart-cross-de-abel-ferreira-tem-dna-espanhol-e-alma-de-carro-de-corrida",
@@ -43028,6 +43146,33 @@
   "nome": "Thiago Lacerda",
   "itens": [
    {
+    "titulo": "Thiago Lacerda conta que tentou convidar Ana Paula Arósio para voltar aos palcos e diz que eles não têm contato",
+    "link": "https://www.terra.com.br/diversao/gente/thiago-lacerda-conta-que-tentou-convidar-ana-paula-arosio-para-voltar-aos-palcos-e-diz-que-eles-nao-tem-contato,373a694f07ccd5fc4da4bfa43d24f42aqgoztcg5.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-27T15:29:37+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/18/Thiago_Lacerda4.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Braswiki / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Thiago Lacerda revela que tentou convidar Ana Paula Arósio para peça após “Terra Nostra” e conta o que aconteceu Thiago Lacerda revela convite para Ana Paula Arósio e opina sobre afastamento da atriz: 'Razões dela' (Foto: Fábio Rocha/Globo ; Webert Belicio/ AgNews)",
+    "link": "https://hugogloss.uol.com.br/famosos/thiago-lacerda-ana-paula-arosio/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-27T15:28:42+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/18/Thiago_Lacerda4.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Braswiki / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Thiago Lacerda abre o coração sobre Ana Paula Arósio e revela convite que nunca conseguiu fazer",
+    "link": "https://contigo.com.br/noticias/famosos/thiago-lacerda-abre-o-coracao-sobre-ana-paula-arosio-e-revela-convite-que-nunca-conseguiu-fazer.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-27T15:02:59+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/18/Thiago_Lacerda4.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Braswiki / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Thiago Lacerda fala da importância do papel em Por Você em sua carreira: 'Homem comum'",
     "link": "https://gshow.globo.com/novelas/por-voce/noticia/thiago-lacerda-fala-da-importancia-do-papel-em-por-voce-em-sua-carreira-homem-comum.ghtml",
     "fonte": "Gshow",
@@ -43976,6 +44121,15 @@
  "carla-diaz": {
   "nome": "Carla Díaz",
   "itens": [
+   {
+    "titulo": "Carla Diaz posa de biquíni vermelho, renova bronzeado e é elogiada: 'Perfeição tem nome'",
+    "link": "https://gshow.globo.com/realities/bbb/depois-do-bbb/noticia/carla-diaz-posa-de-biquini-e-renova-bronzeado.ghtml",
+    "fonte": "Gshow",
+    "categoria": "televisao",
+    "data": "2026-12-27T16:55:19.814783+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Carla_Diaz.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Paolla Oliveira, Carla Diaz e mais famosos lamentam morte de Milton Perácio, presidente da Grande Rio",
     "link": "https://www.terra.com.br/diversao/gente/paolla-oliveira-carla-diaz-e-mais-famosos-lamentam-morte-de-milton-peracio-presidente-da-grande-rio,ea29ff00a7f9d3227d8f4fd22fdd8a84j1lkc2o6.html",
@@ -48965,6 +49119,33 @@
   "nome": "Ana Paula Arósio",
   "itens": [
    {
+    "titulo": "Thiago Lacerda conta que tentou convidar Ana Paula Arósio para voltar aos palcos e diz que eles não têm contato",
+    "link": "https://www.terra.com.br/diversao/gente/thiago-lacerda-conta-que-tentou-convidar-ana-paula-arosio-para-voltar-aos-palcos-e-diz-que-eles-nao-tem-contato,373a694f07ccd5fc4da4bfa43d24f42aqgoztcg5.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-27T15:29:37+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/18/Thiago_Lacerda4.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Braswiki / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Thiago Lacerda revela que tentou convidar Ana Paula Arósio para peça após “Terra Nostra” e conta o que aconteceu Thiago Lacerda revela convite para Ana Paula Arósio e opina sobre afastamento da atriz: 'Razões dela' (Foto: Fábio Rocha/Globo ; Webert Belicio/ AgNews)",
+    "link": "https://hugogloss.uol.com.br/famosos/thiago-lacerda-ana-paula-arosio/",
+    "fonte": "Hugo Gloss",
+    "categoria": "celebridades",
+    "data": "2026-12-27T15:28:42+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/18/Thiago_Lacerda4.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Braswiki / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Thiago Lacerda abre o coração sobre Ana Paula Arósio e revela convite que nunca conseguiu fazer",
+    "link": "https://contigo.com.br/noticias/famosos/thiago-lacerda-abre-o-coracao-sobre-ana-paula-arosio-e-revela-convite-que-nunca-conseguiu-fazer.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-27T15:02:59+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/18/Thiago_Lacerda4.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Braswiki / CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Dublê revela problemas de Ana Paula Arósio em bastidores da Globo e até desmaio",
     "link": "https://tvfoco.uai.com.br/duble-revela-problemas-de-ana-paula-arosio-em-bastidores/",
     "fonte": "OTV Foco",
@@ -50285,6 +50466,15 @@
  "vitoria-strada": {
   "nome": "Vitória Strada",
   "itens": [
+   {
+    "titulo": "Vitória Strada fala sobre a passagem do tempo e revela o que conseguiu deixar para trás",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/vitoria-strada-fala-sobre-a-passagem-do-tempo-e-revela-o-que-conseguiu-deixar-para-tras.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T13:05:03+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Vit%C3%B3ria_Strada_-_Big_Show_2025.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 4.0, via Wikimedia Commons"
+   },
    {
     "titulo": "Elas que Lutem!: Vitória Strada aposta em franja e em cabelão para nova novela das 7",
     "link": "https://gshow.globo.com/novelas/noticia/elas-que-lutem-vitoria-strada-aposta-em-franja-e-em-cabelao-para-nova-novela-das-7.ghtml",
@@ -52397,6 +52587,15 @@
   "nome": "Xuxa Meneghel",
   "itens": [
    {
+    "titulo": "Xuxa Meneghel pode sofrer reviravolta na Justiça e ficar sem indenização de R$ 50 mil por danos morais: processo envolve acusação absurda contra mãe de Sasha Meneghel",
+    "link": "https://www.terra.com.br/diversao/gente/xuxa-meneghel-pode-sofrer-reviravolta-na-justica-e-ficar-sem-indenizacao-de-r-50-mil-por-danos-morais-processo-envolve-acusacao-absurda-contra-mae-de-sasha-meneghel,0ef575b5217804463a16610a85a52b16mwr9gag4.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-27T15:55:12+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/26/Xuxa_no_Bar_do_Gog%C3%B3_em_2024.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Xuxa Meneghel revela que criará primeiro neto como vegano: 'Prefiro bicho a gente'",
     "link": "https://www.terra.com.br/diversao/gente/xuxa-meneghel-revela-que-criara-primeiro-neto-como-vegano-prefiro-bicho-a-gente,5b43bdfa84cd5cec16bd5d70df97ebf54pn6hcwn.html",
     "fonte": "Terra",
@@ -52405,7 +52604,8 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/26/Xuxa_no_Bar_do_Gog%C3%B3_em_2024.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "javier-bardem": {
   "nome": "Javier Bardem",
@@ -57569,6 +57769,15 @@
   "nome": "Gil Coelho",
   "itens": [
    {
+    "titulo": "Gil Coelho conta como paternidade e relacionamento o transformaram: 'Ressignificar minha história'",
+    "link": "https://revistaquem.globo.com/entrevistas/noticia/2026/12/gil-coelho-conta-como-paternidade-e-relacionamento-o-transformaram-ressignificar-minha-historia.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T13:06:07+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/81/Gil_Coelho.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Bahia Notícias / CC BY-SA 2.5, via Wikimedia Commons"
+   },
+   {
     "titulo": "'Quero que minha filha tenha orgulho de mim': aos 39 anos e estreando em original Netflix, Gil Coelho encara a paternidade pela 1ª vez, amadurece na carreira e explica o cuidado diante de humor com evangélicos na série 'Os Crentes'",
     "link": "https://www.terra.com.br/diversao/quero-que-minha-filha-tenha-orgulho-de-mim-aos-39-anos-e-estreando-em-original-netflix-gil-coelho-encara-a-paternidade-pela-1-vez-amadurece-na-carreira-e-explica-o-cuidado-diante-de-humor-com-evangelicos-na-serie-os-crentes,c76aa223f380d44e7460425e4c42095e5580at7k.html",
     "fonte": "Terra",
@@ -60105,6 +60314,24 @@
   "nome": "Megan Fox",
   "itens": [
    {
+    "titulo": "Fiuk deixa web confusa ao exibir anel no dedo da 'Megan Fox brasileira': 'Esse não sabe o que quer'; veja comentários",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/fiuk-deixa-seguidores-confusos-ao-exibir-anel-no-dedo-da-megan-fox-brasileira-sem-entender-ainda.ghtml",
+    "fonte": "Quem",
+    "categoria": "virais",
+    "data": "2026-12-27T16:24:59+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Megan_Fox_-_Jennifer%27s_Body.jpg/1280px-Megan_Fox_-_Jennifer%27s_Body.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Kevin Paul / CC BY 4.0, via Wikimedia Commons"
+   },
+   {
+    "titulo": "Vão casar? Após fazerem vídeo adulto, Fiuk e ‘Megan Fox brasileira’ surgem com anel",
+    "link": "https://contigo.com.br/noticias/famosos/vao-casar-apos-fazerem-video-adulto-fiuk-e-megan-fox-brasileira-surgem-com-anel.phtml",
+    "fonte": "Contigo",
+    "categoria": "virais",
+    "data": "2026-12-27T14:32:43+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Megan_Fox_-_Jennifer%27s_Body.jpg/1280px-Megan_Fox_-_Jennifer%27s_Body.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Kevin Paul / CC BY 4.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Fiuk aparece em clima de romance com 'Megan Fox brasileira': 'Tenho o direito de ser feliz'",
     "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/fiuk-aparece-em-clima-de-romance-com-megan-fox-brasileira-tenho-o-direito-de-ser-feliz.ghtml",
     "fonte": "Quem",
@@ -62537,6 +62764,15 @@
   "nome": "Black Alien",
   "itens": [
    {
+    "titulo": "Black Alien apronta álbum para 2027 enquanto tem gravações raras editadas em EP produzido por Barba Negra",
+    "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/27/black-alien-apronta-album-para-2027-enquanto-tem-gravacoes-raras-editadas-em-ep-produzido-por-barba-negra.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-27T14:51:39+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mic_Master_Black_%286062524001%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Alex Carvalho from Rio de Janeiro, Brasil / CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   {
     "titulo": "Black Alien lança 'Gizelda Records: O Novo Velho Gus', EP que resgata vocais antigos",
     "link": "https://www.terra.com.br/diversao/musica/black-alien-lanca-gizelda-records-o-novo-velho-gus-ep-que-resgata-vocais-antigos,0ed41a1cee2914ecbe0a451bbc3a8ac81xdp1w69.html",
     "fonte": "Terra",
@@ -62545,11 +62781,21 @@
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mic_Master_Black_%286062524001%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Alex Carvalho from Rio de Janeiro, Brasil / CC BY-SA 2.0, via Wikimedia Commons"
    }
-  ]
+  ],
+  "publicada": true
  },
  "rogerio-marcico": {
   "nome": "Rogério Márcico",
   "itens": [
+   {
+    "titulo": "Rogério Márcico, dublador e ator de ‘O Rei do Gado’, era dono de fazenda de 50 alqueires",
+    "link": "https://caras.com.br/atualidades/rogerio-marcico-dublador-e-ator-de-o-rei-do-gado-era-dono-de-fazenda-de-50-alqueires.phtml",
+    "fonte": "Caras",
+    "categoria": "celebridades",
+    "data": "2026-12-27T16:01:44+00:00",
+    "imagem": "",
+    "credito": ""
+   },
    {
     "titulo": "Rogério Márcico, ator de 'O Rei do Gado' e dublador de Barney, dos 'Flintstones', morre aos 96 anos",
     "link": "https://www.terra.com.br/diversao/rogerio-marcico-ator-de-o-rei-do-gado-e-dublador-de-barney-dos-flintstones-morre-aos-96-anos,798f543c6dbbae294a46607eea4a4832xtqzye33.html",
@@ -62610,6 +62856,76 @@
     "data": "2026-12-27T03:04:00+00:00",
     "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mia_Couto_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "credito": "Foto: Mia_Couto.jpg : Luis Miguel Martins from Portugal… / CC BY-SA 3.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "frank-ocean": {
+  "nome": "Frank Ocean",
+  "itens": [
+   {
+    "titulo": "Frank Ocean lança música inédita após seis anos sem novidades",
+    "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/27/frank-ocean-lanca-musica-inedita-apos-seis-anos-sem-novidades-ouca.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-27T16:55:19.814783+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Ocean_2022_Blonded.jpg/1280px-Frank_Ocean_2022_Blonded.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Andras Ladocsi / CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "jair-renan": {
+  "nome": "Jair Renan",
+  "itens": [
+   {
+    "titulo": "Jair Renan manda recado polêmico a Nikolas Ferreira: ‘Vai ser eu e você’",
+    "link": "https://contigo.com.br/noticias/famosos/jair-renan-manda-recado-polemico-a-nikolas-ferreira-vai-ser-eu-e-voce.phtml",
+    "fonte": "Contigo",
+    "categoria": "celebridades",
+    "data": "2026-12-27T16:27:32+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nikolas_Ferreira_in_2023_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Pablo Valadares / Câmara dos Deputados / CC BY 3.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "gwen-stefani": {
+  "nome": "Gwen Stefani",
+  "itens": [
+   {
+    "titulo": "Gwen Stefani é acusada de copiar clássico natalino dos anos 1980",
+    "link": "https://www.terra.com.br/diversao/musica/meu-sonora/pop-internacional/gwen-stefani-e-acusada-de-copiar-classico-natalino-dos-anos-1980,79175c8ca970160f1ff47a66035fb5264tr030xo.html",
+    "fonte": "Terra",
+    "categoria": "ultimas",
+    "data": "2026-12-27T16:21:44+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/79/Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_%28cropped%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Pete Souza / Public domain, via Wikimedia Commons"
+   }
+  ]
+ },
+ "matt-smith": {
+  "nome": "Matt Smith",
+  "itens": [
+   {
+    "titulo": "Matt Smith, o Daemon de 'A Casa do Dragão', passa Natal no Rio; virada do ano também deve ser no Brasil!",
+    "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/matt-smith-o-daemon-de-a-casa-do-dragao-passa-natal-no-rj-saiba-onde-sera-a-virada.ghtml",
+    "fonte": "Quem",
+    "categoria": "celebridades",
+    "data": "2026-12-27T16:04:50+00:00",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Matt_Smith_at_Los_Angeles_Comic_Con_2023.jpg/1280px-Matt_Smith_at_Los_Angeles_Comic_Con_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credito": "Foto: Kevin Paul / CC BY 4.0, via Wikimedia Commons"
+   }
+  ]
+ },
+ "walmir-lima": {
+  "nome": "Walmir Lima",
+  "itens": [
+   {
+    "titulo": "Walmir Lima, bamba baiano que compôs 'Ilha de maré' e lançou Zeca Pagodinho, fez história no samba de Salvador",
+    "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/27/walmir-lima-bamba-baiano-que-compos-ilha-de-mare-e-lancou-zeca-pagodinho-fez-historia-no-samba-de-salvador.ghtml",
+    "fonte": "g1",
+    "categoria": "ultimas",
+    "data": "2026-12-27T06:00:00+00:00",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Abertura_do_Carnaval_2024_%2853519886801%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credito": "Foto: Governo do Estado de São Paulo / CC BY 2.0, via Wikimedia Commons"
    }
   ]
  }

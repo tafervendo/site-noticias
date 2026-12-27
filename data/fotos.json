@@ -156639,5 +156639,61 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mia_Couto_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: Mia_Couto.jpg : Luis Miguel Martins from Portugal… / CC BY-SA 3.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Mia_Couto_cropped.jpg"
+ },
+ "v:Frank Ocean": {
+  "descricao": "Cantor, compositor e rapper norte-americano",
+  "nasc": 1987,
+  "morte": null
+ },
+ "p:Frank Ocean": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Ocean_2022_Blonded.jpg/1280px-Frank_Ocean_2022_Blonded.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Andras Ladocsi / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Frank_Ocean_2022_Blonded.jpg"
+ },
+ "v:Enzo Celulari": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Jair Renan": {
+  "descricao": "político brasileiro, Vereador de Balneário Camboriú, Santa Catarina",
+  "nasc": 1998,
+  "morte": null
+ },
+ "v:Gwen Stefani": {
+  "descricao": "Cantora/campositora estadunidense",
+  "nasc": 1969,
+  "morte": null
+ },
+ "p:Gwen Stefani": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/79/Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_%28cropped%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Pete Souza / Public domain, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Gwen_Stefani_State_Dinner_performance_(cropped)_(cropped).jpg"
+ },
+ "v:Matt Smith": {
+  "descricao": "ator inglês",
+  "nasc": 1982,
+  "morte": null
+ },
+ "p:Matt Smith": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Matt_Smith_at_Los_Angeles_Comic_Con_2023.jpg/1280px-Matt_Smith_at_Los_Angeles_Comic_Con_2023.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Kevin Paul / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Matt_Smith_at_Los_Angeles_Comic_Con_2023.jpg"
+ },
+ "v:Walmir Lima": {
+  "descricao": "cantor e compositor brasileiro (1931–2026)",
+  "nasc": 1931,
+  "morte": null
+ },
+ "p:Walmir Lima": null,
+ "v:Marlene Dietrich": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Ariano Suassuna": {
+  "descricao": "poeta, professor e advogado brasileiro (1927–2014)",
+  "nasc": 1927,
+  "morte": 2014
  }
 }
