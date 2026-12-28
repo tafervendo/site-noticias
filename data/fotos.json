@@ -156746,5 +156746,81 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/58/Parx_e_Bruna_Surfistinha.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: Leonardo Cezar / CC BY 2.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Parx_e_Bruna_Surfistinha.jpg"
+ },
+ "v:Billie Lourd": {
+  "descricao": "atriz americana",
+  "nasc": 1992,
+  "morte": null
+ },
+ "p:Billie Lourd": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Billie_Lourd_by_Gage_Skidmore.jpg/1280px-Billie_Lourd_by_Gage_Skidmore.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Gage Skidmore / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Billie_Lourd_by_Gage_Skidmore.jpg"
+ },
+ "v:Tarcísio Filho": {
+  "descricao": "ator brasileiro",
+  "nasc": 1964,
+  "morte": null
+ },
+ "p:Tarcísio Filho": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tarc%C3%ADsio_Filho.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Caderno Dois / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Tarc%C3%ADsio_Filho.png"
+ },
+ "v:Leo Messi": {
+  "descricao": "futebolista argentino",
+  "nasc": 1987,
+  "morte": null
+ },
+ "v:Ilhas Baleares": {
+  "descricao": "arquipélago no Mediterrâneo, comunidade autónoma e província de Espanha",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Zac Efron": {
+  "descricao": "ator norte-americano",
+  "nasc": 1987,
+  "morte": null
+ },
+ "p:Zac Efron": null,
+ "v:Paulo Borrachinha": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Gabriela Medvedovsky": {
+  "descricao": "atriz e baliarina brasileira",
+  "nasc": 1992,
+  "morte": null
+ },
+ "p:Gabriela Medvedovsky": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gabriela_Medvedovski.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Globoplay Novelas / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Gabriela_Medvedovski.png"
+ },
+ "v:Jorge Luis Borges": {
+  "descricao": "escritor argentino (1899-1986)",
+  "nasc": 1899,
+  "morte": 1986
+ },
+ "v:Kit Harington": {
+  "descricao": "Ator inglês (nascido em 1986)",
+  "nasc": 1986,
+  "morte": null
+ },
+ "p:Kit Harington": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/19/Kit_harrington_by_sachyn_mital_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Sachyn / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Kit_harrington_by_sachyn_mital_(cropped).jpg"
+ },
+ "v:Todo Mundo": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Elba Ramalho": {
+  "descricao": "cantora, compositora, multi-instrumentista e atriz brasileira",
+  "nasc": 1951,
+  "morte": null
  }
 }
