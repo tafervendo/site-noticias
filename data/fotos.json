@@ -156731,5 +156731,20 @@
   "nasc": 2004,
   "morte": null
  },
- "p:Alex Luna": null
+ "p:Alex Luna": null,
+ "v:Paula Barbosa": {
+  "descricao": "actriz brasileira",
+  "nasc": 1986,
+  "morte": null
+ },
+ "v:Banco do Nordeste": {
+  "descricao": "Instituição bancária brasileira",
+  "nasc": null,
+  "morte": null
+ },
+ "p:Raquel Pacheco": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/58/Parx_e_Bruna_Surfistinha.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Leonardo Cezar / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Parx_e_Bruna_Surfistinha.jpg"
+ }
 }
