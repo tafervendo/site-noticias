@@ -156882,5 +156882,25 @@
   "descricao": "Imperador do Brasil (1822–1831) e Rei de Portugal e Algarves (1826)",
   "nasc": 1798,
   "morte": 1834
+ },
+ "v:Raphael Logam": {
+  "descricao": "ator brasileiro",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Willem Dafoe": {
+  "descricao": "ator norte-americano",
+  "nasc": 1955,
+  "morte": null
+ },
+ "p:Willem Dafoe": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/12/Willem_Dafoe_at_78th_Locarno_Film_Festival_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Kalai Ramu / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Willem_Dafoe_at_78th_Locarno_Film_Festival_(cropped).jpg"
+ },
+ "v:Show da Virada": {
+  "descricao": "Programa especial de fim de ano da TV Globo",
+  "nasc": null,
+  "morte": null
  }
 }
