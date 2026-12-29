@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-28",
+  "dia": "2026-12-29",
   "n": 100
  },
  "v:Demi Moore": {
@@ -156822,5 +156822,30 @@
   "descricao": "cantora, compositora, multi-instrumentista e atriz brasileira",
   "nasc": 1951,
   "morte": null
+ },
+ "v:Gonçalves Dias": {
+  "descricao": "poeta e dramaturgo brasileiro",
+  "nasc": 1823,
+  "morte": 1864
+ },
+ "v:Filipe Ret": {
+  "descricao": "rapper, cantor, compositor, comunicólogo, poeta e empresário brasileiro",
+  "nasc": 1985,
+  "morte": null
+ },
+ "p:Filipe Ret": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/72/Filipe_Ret_Alerj_%28cropped%29.webp?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Desconhecido Unknown author / CC BY 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Filipe_Ret_Alerj_(cropped).webp"
+ },
+ "v:Gleici Damasceno": {
+  "descricao": "atriz e influenciadora digital brasileira",
+  "nasc": 1995,
+  "morte": null
+ },
+ "p:Gleici Damasceno": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gleici_Damasceno_at_Mesacast_BBB.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Gleici_Damasceno_at_Mesacast_BBB.png"
  }
 }
