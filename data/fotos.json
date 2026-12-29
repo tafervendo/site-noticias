@@ -156847,5 +156847,40 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gleici_Damasceno_at_Mesacast_BBB.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Gleici_Damasceno_at_Mesacast_BBB.png"
+ },
+ "v:Leandro Hassum": {
+  "descricao": "ator e humorista brasileiro",
+  "nasc": 1973,
+  "morte": null
+ },
+ "p:Leandro Hassum": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Leandro_Hassum_-_Os_Hassuns.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Leandro_Hassum_-_Os_Hassuns.jpg"
+ },
+ "v:Polícia Militar": {
+  "descricao": "corporação que exerce o poder de polícia no âmbito interno das forças armadas",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Carnaval do Rio": {
+  "descricao": "festival brasileiro",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Organização Mundial da Saúde": {
+  "descricao": "agência especializada das Nações Unidas",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Miguel de Unamuno": {
+  "descricao": "escritor espanhol (1864-1936)",
+  "nasc": 1864,
+  "morte": 1936
+ },
+ "v:Dom Pedro": {
+  "descricao": "Imperador do Brasil (1822–1831) e Rei de Portugal e Algarves (1826)",
+  "nasc": 1798,
+  "morte": 1834
  }
 }
