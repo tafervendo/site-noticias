@@ -156902,5 +156902,55 @@
   "descricao": "Programa especial de fim de ano da TV Globo",
   "nasc": null,
   "morte": null
+ },
+ "v:The Chainsmokers": {
+  "descricao": "dupla de DJ norte-americanos",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Izabel Goulart": {
+  "descricao": "modelo brasileira",
+  "nasc": 1984,
+  "morte": null
+ },
+ "p:Izabel Goulart": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/68/Cannes_2017_36.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Cannes_2017_36.jpg"
+ },
+ "v:Negritude Júnior": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Karine Teles": {
+  "descricao": "atriz, roteirista e cineasta brasileira (n. 1978)",
+  "nasc": 1978,
+  "morte": null
+ },
+ "v:Plantão da Globo": {
+  "descricao": "boletim jornalístico extraordinário da TV Globo",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Daniella Perez": {
+  "descricao": "atriz e bailarina brasileira (1970–1992)",
+  "nasc": 1970,
+  "morte": 1992
+ },
+ "v:Festa da Boa Morte": {
+  "descricao": "Bem registrado pelo Instituto do Patrimônio Artístico e Cultural da Bahia na cidade de Cachoeira",
+  "nasc": null,
+  "morte": null
+ },
+ "v:José Ruiz": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "p:Karine Teles": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Karine_Teles_-_loveling_-_IFFR_2018-1.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Vera de Kok / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Karine_Teles_-_loveling_-_IFFR_2018-1.jpg"
  }
 }
