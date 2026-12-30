@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-29",
+  "dia": "2026-12-30",
   "n": 100
  },
  "v:Demi Moore": {
@@ -156952,5 +156952,45 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Karine_Teles_-_loveling_-_IFFR_2018-1.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: Vera de Kok / CC BY-SA 4.0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Karine_Teles_-_loveling_-_IFFR_2018-1.jpg"
+ },
+ "v:Marcus Majella": {
+  "descricao": "ator brasileiro",
+  "nasc": 1979,
+  "morte": null
+ },
+ "p:Marcus Majella": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/MarcusMajella.jpg/1280px-MarcusMajella.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Turismo Bahia / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:MarcusMajella.jpg"
+ },
+ "v:Lucas do Rio Verde": {
+  "descricao": "município brasileiro do estado de Mato Grosso",
+  "nasc": null,
+  "morte": null
+ },
+ "v:George Berkeley": {
+  "descricao": "Um filósofo idealista irlandês",
+  "nasc": 1685,
+  "morte": 1753
+ },
+ "v:Costa Marques": {
+  "descricao": "município brasileiro no estado de Rondônia",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Ralf Schumacher": {
+  "descricao": "ex-automobilista alemão",
+  "nasc": 1975,
+  "morte": null
+ },
+ "v:Jodie Sweetin": {
+  "descricao": "atriz americana",
+  "nasc": 1982,
+  "morte": null
+ },
+ "p:Jodie Sweetin": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/WW_Chicago_2015_-_Jodie_Sweetin_01_%2821038113562%29.jpg/1280px-WW_Chicago_2015_-_Jodie_Sweetin_01_%2821038113562%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: GabboT / CC BY-SA 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:WW_Chicago_2015_-_Jodie_Sweetin_01_(21038113562).jpg"
  }
 }
