@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2026-12-30",
+  "dia": "2026-12-31",
   "n": 100
  },
  "v:Demi Moore": {
@@ -157138,5 +157138,40 @@
   "descricao": "filme de 2004 dirigido por Keenen Ivory Wayans",
   "nasc": null,
   "morte": null
+ },
+ "v:Pedro Osmar": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Peter Walker": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Houston Rockets": {
+  "descricao": "time de basquetebol norte-americano",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Fazenda Talismã": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Piratas do Caribe": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Margot Robbie": {
+  "descricao": "atriz e produtora australiana (nascida em 1990)",
+  "nasc": 1990,
+  "morte": null
+ },
+ "p:Margot Robbie": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Margot_Robbie_Wuthering_Heights_premiere.jpg/1280px-Margot_Robbie_Wuthering_Heights_premiere.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Ondine Goat / CC0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere.jpg"
  }
 }
