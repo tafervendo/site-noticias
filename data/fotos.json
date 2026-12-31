@@ -157173,5 +157173,55 @@
   "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Margot_Robbie_Wuthering_Heights_premiere.jpg/1280px-Margot_Robbie_Wuthering_Heights_premiere.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "credito": "Foto: Ondine Goat / CC0, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere.jpg"
+ },
+ "v:Emanuelle Araújo": {
+  "descricao": "atriz e cantora brasileira",
+  "nasc": 1976,
+  "morte": null
+ },
+ "p:Emanuelle Araújo": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Emanuelle_Ara%C3%BAjo_cropped.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: 26° Prêmio da Música Brasileira / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Emanuelle_Ara%C3%BAjo_cropped.jpg"
+ },
+ "v:Pablo Escobar": {
+  "descricao": "traficante e narcoterrorista colombiano (1949–1993)",
+  "nasc": 1949,
+  "morte": 1993
+ },
+ "v:Anielle Franco": {
+  "descricao": "política, educadora, jornalista e escritora brasileira (1984–)",
+  "nasc": 1984,
+  "morte": null
+ },
+ "p:Anielle Franco": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2023-01-26_Anielle_Franco.JPG?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Palácio do Planalto from Brasilia, Brasil / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:2023-01-26_Anielle_Franco.JPG"
+ },
+ "v:Miles Davis": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:José Mayer": {
+  "descricao": "ator brasileiro",
+  "nasc": 1949,
+  "morte": null
+ },
+ "p:José Mayer": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jos%C3%A9_Mayer_Foto_final.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Biaramsthaler / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mayer_Foto_final.jpg"
+ },
+ "v:Andrea Bocelli": {
+  "descricao": "tenor, cantor e compositor italiano",
+  "nasc": 1958,
+  "morte": null
+ },
+ "p:Andrea Bocelli": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: The White House / Public domain, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_(cropped).jpg"
  }
 }
