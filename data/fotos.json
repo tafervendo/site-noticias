@@ -157223,5 +157223,66 @@
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "credito": "Foto: The White House / Public domain, via Wikimedia Commons",
   "credito_link": "https://commons.wikimedia.org/wiki/File:2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_(cropped).jpg"
+ },
+ "v:Luiza Martins": {
+  "descricao": "cantora brasileira",
+  "nasc": 1991,
+  "morte": null
+ },
+ "p:Luiza Martins": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Luiza_Martins_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Record TV Goiás / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Luiza_Martins_2022.jpg"
+ },
+ "v:Mariely Santos": {
+  "descricao": "grupo brasileiro de brega funk",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Gêmeas Lacração": {
+  "descricao": "grupo brasileiro de brega funk",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Vale do Sinos": {
+  "descricao": "Vale que contém o Rio dos Sinos",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Tristan da Silva": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Woody Allen": {
+  "descricao": "cineasta, argumentista, escritor, actor e músico norte-americano",
+  "nasc": 1935,
+  "morte": null
+ },
+ "p:Woody Allen": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/89/Woody_Allen_Cannes_2016.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Georges Biard / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Woody_Allen_Cannes_2016.jpg"
+ },
+ "v:Sula Miranda": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Diógenes Vinicius": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Sônia Lima": {
+  "descricao": "atriz e apresentadora brasileira",
+  "nasc": 1959,
+  "morte": null
+ },
+ "p:Sônia Lima": null,
+ "v:Wagner Montes": {
+  "descricao": "apresentador, jornalista e político brasileiro (1954–2019)",
+  "nasc": 1954,
+  "morte": 2019
  }
 }
