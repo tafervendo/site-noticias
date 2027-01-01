@@ -157354,5 +157354,51 @@
   "descricao": "unidade federativa do Brasil",
   "nasc": null,
   "morte": null
+ },
+ "v:Luma Costa": {
+  "descricao": "socialite",
+  "nasc": 1988,
+  "morte": null
+ },
+ "p:Luma Costa": null,
+ "v:Grupo Especial do Rio de Janeiro": {
+  "descricao": "artigo de lista da Wikimedia",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Helen Mirren": {
+  "descricao": "atriz britânica",
+  "nasc": 1945,
+  "morte": null
+ },
+ "p:Helen Mirren": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg/1280px-Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Sarran Hamilton / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Helen_Mirren_-_Tribute_Awards_-_TIFF_2026-2.jpg"
+ },
+ "v:Venâncio Aires": {
+  "descricao": "município brasileiro no estado do Rio Grande do Sul",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Hugh Jackman": {
+  "descricao": "ator e produtor australiano",
+  "nasc": 1968,
+  "morte": null
+ },
+ "p:Hugh Jackman": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Hugh_Jackman_by_Gage_Skidmore_3.jpg/1280px-Hugh_Jackman_by_Gage_Skidmore_3.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Gage Skidmore / CC BY-SA 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_by_Gage_Skidmore_3.jpg"
+ },
+ "v:The Pitt": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:João Guilherme": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
  }
 }
