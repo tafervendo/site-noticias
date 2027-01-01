@@ -157284,5 +157284,60 @@
   "descricao": "apresentador, jornalista e político brasileiro (1954–2019)",
   "nasc": 1954,
   "morte": 2019
+ },
+ "v:Danilo Mesquita": {
+  "descricao": "Ator",
+  "nasc": 1992,
+  "morte": null
+ },
+ "p:Danilo Mesquita": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Danilo_Mesquita.jpg/1280px-Danilo_Mesquita.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Portal Arteblitz / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Danilo_Mesquita.jpg"
+ },
+ "v:Réveillon de Copacabana": {
+  "descricao": "show de fogos de artifício no Rio de Janeiro, no Brasil",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Ludus Magnus": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Marechal Deodoro": {
+  "descricao": "1.º presidente do Brasil (1889–1891)",
+  "nasc": 1827,
+  "morte": 1892
+ },
+ "v:Praia do Francês": {
+  "descricao": "Praia do Francês, uma atração turística do município de Marechal Deodoro",
+  "nasc": null,
+  "morte": null
+ },
+ "v:James Cameron": {
+  "descricao": "cineasta canadense",
+  "nasc": 1954,
+  "morte": null
+ },
+ "v:Henri Bergson": {
+  "descricao": "filósofo francês (1859-1941)",
+  "nasc": 1859,
+  "morte": 1941
+ },
+ "v:Os Simpsons": {
+  "descricao": "sitcom animada americana",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Maria Clara Coutinho": {
+  "descricao": "nadadora brasileira",
+  "nasc": 1998,
+  "morte": null
+ },
+ "p:Maria Clara Coutinho": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Maria_Clara_Lobo.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Satiro Sodré/rededoesporte.gov.br / CC BY 3.0 br, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Maria_Clara_Lobo.jpg"
  }
 }
