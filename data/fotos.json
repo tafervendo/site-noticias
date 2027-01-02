@@ -157515,5 +157515,71 @@
   "descricao": "clube de futebol espanhol",
   "nasc": null,
   "morte": null
+ },
+ "v:Ivo Meirelles": {
+  "descricao": "Cantor, compositor e instrumentalista brasileiro",
+  "nasc": 1962,
+  "morte": null
+ },
+ "p:Ivo Meirelles": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/69/Feijoada_na_Mangueira_%28Fot%C3%B3grafo_Henrique_Matos%29_11.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Fotógrafo Henrique Matos / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Feijoada_na_Mangueira_(Fot%C3%B3grafo_Henrique_Matos)_11.jpg"
+ },
+ "v:Vera Viel": {
+  "descricao": "apresentadora de televisão e modelo brasileira",
+  "nasc": 1975,
+  "morte": null
+ },
+ "p:Vera Viel": null,
+ "v:Marcelo Vieira": {
+  "descricao": "ex-futebolista brasileiro",
+  "nasc": 1988,
+  "morte": null
+ },
+ "p:Marcelo Vieira": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Marcelo_Vieira_in_2022.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Fotografías Archimadrid.es / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Marcelo_Vieira_in_2022.jpg"
+ },
+ "v:Thermas dos Laranjais": {
+  "descricao": "parque aquático em Olímpia, São Paulo",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Valentino Rossi": {
+  "descricao": "motociclista italiano",
+  "nasc": 1979,
+  "morte": null
+ },
+ "v:Posse de Lula": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Mano Walter": {
+  "descricao": "cantor e compositor brasileiro",
+  "nasc": 1986,
+  "morte": null
+ },
+ "p:Mano Walter": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mano_Walter.png?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Multishow / CC BY 3.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Mano_Walter.png"
+ },
+ "v:Guilhermina Guinle": {
+  "descricao": "atriz brasileira",
+  "nasc": 1974,
+  "morte": null
+ },
+ "v:Marcelo Pereira": {
+  "descricao": "futebolista hondurenho",
+  "nasc": 1995,
+  "morte": null
+ },
+ "p:Marcelo Pereira": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Marcelo_Pereira.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Hondureñodecorazon / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Marcelo_Pereira.jpg"
  }
 }
