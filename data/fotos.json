@@ -74479,7 +74479,7 @@
  },
  "p:Fabio Faria": null,
  "_conferidas_dia": {
-  "dia": "2027-01-01",
+  "dia": "2027-01-02",
   "n": 100
  },
  "v:Demi Moore": {
@@ -157465,5 +157465,50 @@
   "descricao": "franquia de videogame centrada nas aventuras da arqueóloga inglesa Lara Croft",
   "nasc": null,
   "morte": null
+ },
+ "v:Domenico Lancellotti": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Ilha de Comandatuba": {
+  "descricao": "município brasileiro do estado da Bahia",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Hildegarda de Bingen": {
+  "descricao": "Santa católica",
+  "nasc": 1098,
+  "morte": 1179
+ },
+ "v:Zygmunt Bauman": {
+  "descricao": "Sociólogo Polonês (1925-2017)",
+  "nasc": 1925,
+  "morte": 2017
+ },
+ "v:Noite Estrelada": {
+  "descricao": "pintura de Vincent van Gogh de 1889",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Santa Teresa": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Jameela Jamil": {
+  "descricao": "atriz, apresentadora e modelo britânica",
+  "nasc": 1986,
+  "morte": null
+ },
+ "p:Jameela Jamil": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/22/Jameela_Jamil_at_the_2018_Comic-Con_International_%2842913091955%29_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: aitchisons from United States / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Jameela_Jamil_at_the_2018_Comic-Con_International_(42913091955)_(cropped).jpg"
+ },
+ "p:Nadja Haddad": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Nadja_Haddad_Carnaval_Olinda.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Prefeitura de Olinda from Brasil / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Nadja_Haddad_Carnaval_Olinda.jpg"
  }
 }
