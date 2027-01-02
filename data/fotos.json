@@ -157400,5 +157400,70 @@
   "descricao": "",
   "nasc": null,
   "morte": null
+ },
+ "v:Zenão de Cítio": {
+  "descricao": "Filósofo fundador do estoicismo",
+  "nasc": 334,
+  "morte": 263
+ },
+ "v:Final Fantasy": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Caroline Francischini": {
+  "descricao": "modelo brasileira",
+  "nasc": 1989,
+  "morte": null
+ },
+ "p:Caroline Francischini": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/be/Caroline_Francischini_crop.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Peter Duhon from New York City, USA / CC BY 2.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Caroline_Francischini_crop.jpg"
+ },
+ "v:Nadja Haddad": {
+  "descricao": "jornalista e apresentadora de televisão brasileira",
+  "nasc": 1980,
+  "morte": null
+ },
+ "v:Danielle Souza": {
+  "descricao": "Assistentes de palco do programa Pânico",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Débora Duarte": {
+  "descricao": "atriz brasileira",
+  "nasc": 1950,
+  "morte": null
+ },
+ "p:Débora Duarte": {
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/24/D%C3%A9bora_Duarte.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "credito": "Foto: Cine Conhecimento / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:D%C3%A9bora_Duarte.jpg"
+ },
+ "v:Meryl Streep": {
+  "descricao": "atriz norte-americana",
+  "nasc": 1949,
+  "morte": null
+ },
+ "p:Meryl Streep": {
+  "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg/1280px-Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credito": "Foto: Ministry of culture, sports and Tourism- Lee Jeong-woo / CC BY-SA 4.0, via Wikimedia Commons",
+  "credito_link": "https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg"
+ },
+ "v:Anjo da Morte": {
+  "descricao": "Como a morte foi personificada em diversas culturas e sociedades",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Gisella Perl": {
+  "descricao": "",
+  "nasc": null,
+  "morte": null
+ },
+ "v:Tomb Raider": {
+  "descricao": "franquia de videogame centrada nas aventuras da arqueóloga inglesa Lara Croft",
+  "nasc": null,
+  "morte": null
  }
 }
